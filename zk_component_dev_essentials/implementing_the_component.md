@@ -20,8 +20,8 @@ class for HTML-based component.
 
 To implement a component class, we need to decide on
 
-- The class name. Let’s name it <mp>com.foo.SimpleLabel</mp>
-- The properties to support. In this case, we'd like to implement a
+- The class name. Let’s name it `com.foo.SimpleLabel`
+- The properties to support. In this case, we’d like to implement a
   property called value, which is the visual content at the client.
 
 Let’s investigate the component properties.

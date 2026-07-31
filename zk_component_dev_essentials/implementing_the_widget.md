@@ -57,14 +57,14 @@ com.foo.SimpleLabel = zk.$extends(zul.Widget, {
 
     // 3. Lifecycle: Attach to DOM
     bind_: function() {
-        this.$supers('com.foo.SimpleLabel', 'bind_', arguments);
+        this.$supers('bind_', arguments);
         // Initialize event listeners here
     },
 
     // 4. Lifecycle: Detach from DOM
     unbind_: function() {
         // Clean up event listeners here
-        this.$supers('com.foo.SimpleLabel', 'unbind_', arguments);
+        this.$supers('unbind_', arguments);
     }
 });
 ```
@@ -147,7 +147,7 @@ See [The Redraw Method](the_redraw_method) for more details, and
 
 ```javascript
 bind_: function() {
-    this.$supers('com.foo.SimpleLabel', 'bind_', arguments);
+    this.$supers('bind_', arguments);
     // Initialize event listeners
     this.domListen_(this.$n(), 'onClick', '_doClick');
 }
@@ -163,7 +163,7 @@ Called after `redraw()` completes and widget is inserted into the DOM. Use this 
 ```javascript
 unbind_: function() {
     this.domUnlisten_(this.$n(), 'onClick', '_doClick');
-    this.$supers('com.foo.SimpleLabel', 'unbind_', arguments);
+    this.$supers('unbind_', arguments);
 }
 ```
 
@@ -238,7 +238,7 @@ com.example.MyWidget = zk.$extends(zul.Widget, {
 
     // Setup when attached to DOM
     bind_: function() {
-        this.$supers('com.example.MyWidget', 'bind_', arguments);
+        this.$supers('bind_', arguments);
         // Register listeners
         this.domListen_(this.$n(), 'onClick', '_doClick');
         this.domListen_(this.$n(), 'onMouseover', '_doHover');
@@ -257,7 +257,7 @@ com.example.MyWidget = zk.$extends(zul.Widget, {
     unbind_: function() {
         this.domUnlisten_(this.$n(), 'onClick', '_doClick');
         this.domUnlisten_(this.$n(), 'onMouseover', '_doHover');
-        this.$supers('com.example.MyWidget', 'unbind_', arguments);
+        this.$supers('unbind_', arguments);
     }
 });
 ```
@@ -294,7 +294,7 @@ From a rendered widget like `<span id="z_xyz_3">content</span>`, `$n()` returns 
 ### Calling Parent Methods with `$supers()`
 
 ```javascript
-this.$supers('com.foo.SimpleLabel', 'methodName', arguments);
+this.$supers('methodName', arguments);
 ```
 
 Always call parent class methods for lifecycle functions to maintain proper inheritance chain.

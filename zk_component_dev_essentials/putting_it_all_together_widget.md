@@ -9,7 +9,9 @@ is SimpleLabel and the package name is com.foo, the file path is
 **/web/js/com/foo/SimpleLabel.js**.
 
 ```javascript
-com.foo.SimpleLabel = zk.$extends(zk.Widget, {
+zk.$package('com.foo');
+
+com.foo.SimpleLabel = zk.$extends(zul.Widget, {
     _value : '', // default value
 
     getValue : function() {

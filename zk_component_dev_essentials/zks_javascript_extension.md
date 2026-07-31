@@ -59,7 +59,7 @@ For ZK widget development, you typically extend `zk.Widget` or a specific widget
 zk.$package('mycomponent');
 
 // Define a widget class
-mycomponent.true = zk.$extends(zul.Widget, {
+mycomponent.MyWidget = zk.$extends(zul.Widget, {
     $define: {
         text: null
     },
@@ -96,7 +96,7 @@ mycomponent.true = zk.$extends(zul.Widget, {
 
 **Static Members** (optional):
 - Class-level utilities and constants
-- Called as: `mycomponent.true.getVersion()`
+- Called as: `mycomponent.MyWidget.getVersion()`
 
 ---
 
@@ -115,9 +115,10 @@ bind_: function() {
 ```
 
 **Usage Pattern:**
-- `this.$supers(className, methodName, arguments)` - Call parent method
+- `this.$supers(methodName, arguments)` - Call parent method (most common form)
 - Always call `$supers()` for lifecycle methods like `bind_()` and `unbind_()`
-- The first parameter can be the class name or omitted (uses current class)
+- A class can optionally be passed as the first parameter — `this.$supers(klass, methodName, arguments)` — only needed when the superclass call might re-invoke this same method; `klass` must be the actual class object (e.g. `mycomponent.MyWidget`), not a quoted string
+- Use `$supers(methodName, arguments)` to forward an `arguments` object (like `apply()`); use `$super(methodName, arg1, arg2, ...)` instead when passing individual arguments (like `call()`)
 
 ---
 
@@ -183,10 +184,10 @@ For custom widgets, typically extend `zul.Widget`:
 
 ```javascript
 // Most common - extends zul.Widget which extends zk.Widget
-mycomponent.true = zk.$extends(zul.Widget, { ... });
+mycomponent.MyWidget = zk.$extends(zul.Widget, { ... });
 
 // Alternative - extends a specific widget base
-mycomponent.advanced = zk.$extends(zul.XulElement, { ... });
+mycomponent.AdvancedWidget = zk.$extends(zul.XulElement, { ... });
 ```
 
 ---
@@ -214,7 +215,7 @@ mycomponent.MyWidget = zk.$extends(zul.Widget, {
 
     // Lifecycle: Attach to DOM
     bind_: function() {
-        this.$supers('mycomponent.MyWidget', 'bind_', arguments);
+        this.$supers('bind_', arguments);
         this.domListen_(this.$n(), "onClick", '_doClick');
     },
 
@@ -226,7 +227,7 @@ mycomponent.MyWidget = zk.$extends(zul.Widget, {
     // Lifecycle: Detach from DOM
     unbind_: function() {
         this.domUnlisten_(this.$n(), "onClick", '_doClick');
-        this.$supers('mycomponent.MyWidget', 'unbind_', arguments);
+        this.$supers('unbind_', arguments);
     },
 
     // Custom method

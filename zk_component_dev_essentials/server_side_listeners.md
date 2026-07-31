@@ -2,7 +2,7 @@
 title: "Server-side Listeners"
 ---
 
-Then we move on and fire the <mp>"onClear"</mp> event. To fully
+Then we move on and fire the `"onClear"` event. To fully
 understand what happens next we now need to investigate server side
 listeners which handle these events. A client event will not be sent to
 the server if it has not been registered. To give the developer the
@@ -37,8 +37,8 @@ public void service(org.zkoss.zk.au.AuRequest request, boolean everError) {
     }
 ```
 
-Notice that on the receipt of the <mp>ClearEvent</mp> we update the
-<mp>\_cleared</mp> property at the server side. Imagine if this event is
+Notice that on the receipt of the `ClearEvent` we update the
+`_cleared` property at the server side. Imagine if this event is
 not sent then we have a problem as the client and the server side will
 be out of sync. To get around this we can register the event as
 important.

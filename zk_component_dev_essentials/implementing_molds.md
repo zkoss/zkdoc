@@ -40,4 +40,17 @@ the redraw method directly.
 
 # Multiple Molds
 
-Need to declare each mold in [ language addon]({{site.baseurl}}/zk_component_dev_essentials/the_language_addon).
+Need to declare each mold in [the language addon]({{site.baseurl}}/zk_component_dev_essentials/the_language_addon).
+
+Once a second mold is declared this way, it is selected at runtime through
+the component's `mold` property, either declaratively in the ZUL page or
+programmatically in Java. For example, if `simplelabel` also declares a
+mold named `fancy`:
+
+```xml
+<simplelabel mold="fancy"/>
+```
+
+```java
+simplelabel.setMold("fancy");
+```

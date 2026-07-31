@@ -42,7 +42,7 @@ public void service(org.zkoss.zk.au.AuRequest request, boolean everError) {
 
 Here the ClearEvent is in fact a completely customized event created for
 the purposes of this component. The event created using its static
-method <mp>getClearEvent</mp> is shown below.
+method `getClearEvent` is shown below.
 
 ```java
 public static final ClearEvent getClearEvent(AuRequest request) {

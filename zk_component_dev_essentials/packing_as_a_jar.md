@@ -40,20 +40,20 @@ what do they look like, example from zul.jar
                         <ul>
                             <li>mesg/
                                 <ul>
-                                    <li>msg[jar name].properties**(optional)**</li>
-                                    <li>msg[jar name]_[locale].properties **(optional
-                                                    ...)**</li>
+                                    <li>msg[jar name].properties<strong>(optional)</strong></li>
+                                    <li>msg[jar name]_[locale].properties <strong>(optional
+                                                    ...)</strong></li>
                                 </ul>
                             </li>
                             <li>xml/
                                 <ul>
-                                    <li>[component-name].xsd **(optional)**</li>
+                                    <li>[component-name].xsd <strong>(optional)</strong></li>
                                 </ul>
                             </li>
                             <li>zk/
                                 <ul>
-                                    <li>lang.xml **(optional)**</li>
-                                    <li>lang-addon.xml **(optional)**</li>
+                                    <li>lang.xml <strong>(optional)</strong></li>
+                                    <li>lang-addon.xml <strong>(optional)</strong></li>
                                 </ul>
                             </li>
                         </ul>
@@ -65,7 +65,7 @@ what do they look like, example from zul.jar
                         <ul>
                             <li>MANIFEST.MF
                                 <ul>
-                                    <li><em>The file for jar defino</em></li>
+                                    <li><em>The file for jar definition</em></li>
                                 </ul>
                             </li>
                         </ul>
@@ -74,11 +74,11 @@ what do they look like, example from zul.jar
                         <ul>
                             <li>mesg/
                                 <ul>
-                                    <li>msg[jar name].properties`
+                                    <li><code>msg[jar name].properties</code>
                                             <ul>
                                                 <li>These files are i18n resource files,you can define with the
                                                         locale you want , the default file is
-                                                        msg `[JAR_NAME].properties` <br />
+                                                        msg <code>[JAR_NAME].properties</code> <br />
                                                     <a href="{{site.baseurl}}/zk_dev_ref/internationalization/warning_and_error_messages"
                                                         title="wikilink">ZK Internationalization</a>
                                                 </li>
@@ -112,7 +112,7 @@ what do they look like, example from zul.jar
                                             <li><em>The language add-on define components , and it defined the
                                                     component classes, javascript widget/mold/css.<br />
                                                     it should contains At least one lang.xml or lang-addon.xml
-                                                    **usually you will need a lang-addon.xml** .</em></li>
+                                                    <strong>usually you will need a lang-addon.xml</strong> .</em></li>
                                         </ul>
                                     </li>
                                     <li>lang.xml
@@ -130,8 +130,8 @@ what do they look like, example from zul.jar
                 </ul>
             </td>
             <td>
-                <p>**The example from zul.jar**
-                    ![Jar File configuration1](images{{site.baseurl}}/zk_component_dev_essentials/images/Jar_File_configuration1.jpg)
+                <p><strong>The example from zul.jar</strong>
+                    <img src="/zk_component_dev_essentials/images/Jar_File_configuration1.jpg" alt="Jar File configuration1" />
                 </p>
             </td>
         </tr>
@@ -165,8 +165,8 @@ what do they look like, example from zul.jar
                 </ul>
             </td>
             <td>
-                <p>**The example from zul.jar**
-                    ![Jar File component1](images{{site.baseurl}}/zk_component_dev_essentials/images/Jar_File_component1.jpg)
+                <p><strong>The example from zul.jar</strong>
+                    <img src="/zk_component_dev_essentials/images/Jar_File_component1.jpg" alt="Jar File component1" />
                 </p>
             </td>
         </tr>
@@ -198,8 +198,8 @@ what do they look like, example from zul.jar
 </ul></li>
 <li>css/
 <ul>
-<li>widget-css-dsp-file**(optional)**</li>
-<li>widget-css-file **(optional)**</li>
+<li>widget-css-dsp-file<strong>(optional)</strong></li>
+<li>widget-css-file <strong>(optional)</strong></li>
 </ul></li>
 <li>widget-class-js-file</li>
 <li>/zk.wpd</li>
@@ -248,8 +248,8 @@ dependency with other package.</em></li>
 </ul></li>
 </ul></li>
 </ul></td>
-<td><p>**Example for box from zul.jar** 
-![Jar File widget1](images{{site.baseurl}}/zk_component_dev_essentials/images/Jar_File_widget1.jpg)</p></td>
+<td><p><strong>Example for box from zul.jar</strong> 
+<img src="/zk_component_dev_essentials/images/Jar_File_widget1.jpg" alt="Jar File widget1" /></p></td>
 </tr>
 </tbody>
 </table>
@@ -269,16 +269,16 @@ dependency with other package.</em></li>
 <ul>
 <li>/web/
 <ul>
-<li>component-package / **(optional)**
+<li>component-package / <strong>(optional)</strong>
 <ul>
-<li>css /**(optional)**
+<li>css <strong>(optional)</strong>
 <ul>
-<li>css files **(optional)**</li>
-<li>zk.wcs**(optional)**</li>
+<li>css files <strong>(optional)</strong></li>
+<li>zk.wcs<strong>(optional)</strong></li>
 </ul></li>
-<li>img /**(optional)**
+<li>img <strong>(optional)</strong>
 <ul>
-<li>img files**(optional)**</li>
+<li>img files<strong>(optional)</strong></li>
 </ul></li>
 </ul></li>
 </ul></li>
@@ -313,8 +313,8 @@ in xxx.css.dsp files through
 </ul></li>
 </ul></li>
 </ul></td>
-<td><p>**Example from zul.jar**</p>
-![Jar File static resources1](images{{site.baseurl}}/zk_component_dev_essentials/images/Jar_File_static_resources1.jpg)</td>
+<td><p><strong>Example from zul.jar</strong></p>
+<img src="/zk_component_dev_essentials/images/Jar_File_static_resources1.jpg" alt="Jar File static resources1" /></td>
 </tr>
 </tbody>
 </table>

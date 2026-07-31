@@ -14,7 +14,7 @@ The `$define` property definition is the preferred and most concise way to imple
 The simplest form creates a property with automatic getter and setter methods:
 
 ```javascript
-mycomponent.true = zk.$extends(zul.Widget, {
+mycomponent.MyWidget = zk.$extends(zul.Widget, {
     $define: {
         value: null  // Creates: getValue(), setValue(), isValue()
     }
@@ -31,7 +31,7 @@ This single line automatically generates three methods:
 A post-processor function is called after the value is set. This is useful for updating the DOM when a property changes:
 
 ```javascript
-mycomponent.true = zk.$extends(zul.Widget, {
+mycomponent.MyWidget = zk.$extends(zul.Widget, {
     $define: {
         text: function (v) {
             if (this.desktop) {
@@ -56,7 +56,7 @@ mycomponent.true = zk.$extends(zul.Widget, {
 For more control, you can provide both a pre-processor and a post-processor:
 
 ```javascript
-mycomponent.true = zk.$extends(zul.Widget, {
+mycomponent.MyWidget = zk.$extends(zul.Widget, {
     $define: {
         value: [
             function(v) {
@@ -147,7 +147,7 @@ setValue: function(value) {
 Here's a complete widget implementation showing multiple property types:
 
 ```javascript
-mycomponent.mywidget = zk.$extends(zul.Widget, {
+mycomponent.MyWidget = zk.$extends(zul.Widget, {
     $define: {
         // Simple property
         text: null,

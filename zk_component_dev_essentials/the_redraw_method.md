@@ -5,7 +5,7 @@ title: "The Redraw Method"
 When a widget is attached to the DOM tree,
 [zk.Widget#redraw(_global_.Array)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#redraw(_global_.Array))
 is called to generate the HTML content. For example, assume you want to
-use <mp>HTML SPAN</mp> tag to house the content, we can do as follows.
+use HTML `SPAN` tag to house the content, we can do as follows.
 
 ```javascript
 redraw: function (out) {

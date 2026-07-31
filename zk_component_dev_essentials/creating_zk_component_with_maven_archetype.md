@@ -1,4 +1,8 @@
-# How to create a ZK Component Maven project
+---
+title: "Creating ZK Component with Maven Archetype"
+---
+
+{% include Notice.html text="The published archetype targets ZK 9.6 and Java 8. A ZK 10 archetype is not yet available." %}
 
 ## Create a Maven Project
 
@@ -12,30 +16,13 @@
   catalog dropdown list.
     
   ![Maven Create Component setp4](images/ZKComDevEss_Maven_CreateComponent_setp4.png)
-- Select the *zk-archetype-component* from the list. (At time of writing
-  this is at version **0.8.0**).
+- Select the *zk-archetype-component* from the list. (Latest version is **9.6.0**).
 - Next, fill in details for *group id, artifact id, version* number and
   *package* name.
     
   ![Maven Create Component setp5](images/ZKComDevEss_Maven_CreateComponent_setp5.png)
 
-  - If property *zk-version-since* or *component class* is
-    <font color="red">missing</font>.<ref>
-
-Users who are running this wizard for the first time, zk archetype would
-not have been downloaded into m2eclipse yet, and as a result may not
-populate the property *zk-version-since* correctly, leading to an error
-message as such:
-
-- Unable to create project from archetype
-  ? org.zkoss:zk-archetype-component:0.8.0 -\>
-  <http://mavensync.zkoss.org/maven2/>\], Archetype
-  org.zkoss:zk-archetype-component:0.8.0 is not configured property
-  *zk-version-since* is missing.
-
-The simple workaround for this problem is to just try again and the
-*zk-version-since* property should appear in the list. (The same apply
-to all other properties)
+  - If property *zk-version-since* or *component class* is missing[^2]
 
 - Click **Finish** and the Eclipse status bar should say ' *Creating
   zk-archetype-component* ' and ' *Updating Maven Dependencies* '. If
@@ -74,7 +61,7 @@ to all other properties)
   [Maven](http://maven.apache.org/guides/getting-started/maven-in-five-minutes.html).
 - Go to the folder in Eclipse workspace, then run the following command:
 - Calling *archetype:generate
-  -DarchetypeCatalog=<http://mavensync.zkoss.org/maven2/>* the plugin
+  -DarchetypeCatalog=<https://mavensync.zkoss.org/maven2/>* the plugin
   will first ask to choose the archetype from the zk catalog - just
   enter the number of the archetype.
 - It will then ask the user to enter the values for *groupId*, the
@@ -87,7 +74,7 @@ to all other properties)
   *version* to **1.0-SNAPSHOT** and *package* to **org.test.mycomps**.
 
 ```text
-$ mvn archetype:generate -DarchetypeCatalog=http://mavensync.zkoss.org/maven2/
+$ mvn archetype:generate -DarchetypeCatalog=https://mavensync.zkoss.org/maven2/
 [INFO] Scanning for projects...
 [INFO] Searching repository for plugin with prefix: 'archetype'.
 [INFO] ------------------------------------------------------------------------
@@ -100,20 +87,20 @@ $ mvn archetype:generate -DarchetypeCatalog=http://mavensync.zkoss.org/maven2/
 [INFO] Generating project in Interactive mode
 [INFO] No archetype defined. Using maven-archetype-quickstart (org.apache.maven.archetypes:maven-archetype-quickstart:1.0)
 Choose archetype:
-1: http://mavensync.zkoss.org/maven2/ -> zk-archetype-component (zk-archetype-component)
-2: http://mavensync.zkoss.org/maven2/ -> zk-archetype-webapp (zk-archetype-webapp)
+1: https://mavensync.zkoss.org/maven2/ -> zk-archetype-component (zk-archetype-component)
+2: https://mavensync.zkoss.org/maven2/ -> zk-archetype-webapp (zk-archetype-webapp)
 Choose a number: : 1
-Downloading: http://mavensync.zkoss.org/maven2//org/zkoss/zk-archetype-component/0.8.0/zk-archetype-component-0.8.0.jar
-20K downloaded  (zk-archetype-component-0.8.0.jar)
-Downloading: http://mavensync.zkoss.org/maven2//org/zkoss/zk-archetype-component/0.8.0/zk-archetype-component-0.8.0.pom
-1K downloaded  (zk-archetype-component-0.8.0.pom)
+Downloading: https://mavensync.zkoss.org/maven2//org/zkoss/zk-archetype-component/9.6.0/zk-archetype-component-9.6.0.jar
+20K downloaded  (zk-archetype-component-9.6.0.jar)
+Downloading: https://mavensync.zkoss.org/maven2//org/zkoss/zk-archetype-component/9.6.0/zk-archetype-component-9.6.0.pom
+1K downloaded  (zk-archetype-component-9.6.0.pom)
 Define value for property 'groupId': : org.test
 Define value for property 'artifactId': : mycomps
 Define value for property 'version': 1.0-SNAPSHOT:
 Define value for property 'package': org.test: org.test.mycomps
 Define value for property 'component-class': : Mylabel
 Define value for property 'component-name': : mylabel
-[INFO] Using property: zk-version-since = 5.0.6
+[INFO] Using property: zk-version-since = 9.6
 Confirm properties configuration:
 groupId: org.test
 artifactId: mycomps
@@ -121,7 +108,7 @@ version: 1.0-SNAPSHOT
 package: org.test.mycomps
 component-class: Mylabel
 component-name: mylabel
-zk-version-since: 5.0.6
+zk-version-since: 9.6
 Y:
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD SUCCESSFUL
@@ -145,3 +132,5 @@ Y:
 
 [^1]: To add a ZK archetype catalog, click **Configure** then refer to [ Create and Run Your First ZK Application with Eclipse and Maven]({{site.baseurl}}/zk_installation_guide/create_and_run_your_first_zk_application_with_eclipse_and_maven)
     for the complete instruction.
+
+[^2]: Users running this wizard for the first time may find that the zk archetype has not been downloaded into m2eclipse yet. This can cause the *zk-version-since* property to not populate correctly. The simple workaround is to try again and the property should appear in the list. The same applies to all other properties.

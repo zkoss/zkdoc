@@ -8,7 +8,7 @@ different. To accomplish our goal of a clear button we need to do two
 things:
 
 1.  Capture clicks on our "target"
-2.  Fire a custom <mp>onClear</mp> event when the target is clicked
+2.  Fire a custom `onClear` event when the target is clicked
 
 ### Capturing Clicks on our Target
 
@@ -30,20 +30,20 @@ unbind_ : function(evt) {
 ```
 
 The key to this is the domListen method which takes the target as the
-first parameter, in this case we pass it the <mp>lastChild</mp> which is
+first parameter, in this case we pass it the `lastChild` which is
 our target, the name of the event you want to listen for as the second
 parameter and finally the name of the callback.
 
-Please note that you also are required to call <mp>\$supers</mp> so that
+Please note that you also are required to call `$supers` so that
 parent classes can register and remove their events successfully. Now we
-need to move on to firing our custom <mp>"onClear"</mp> event. Let’s
+need to move on to firing our custom `"onClear"` event. Let’s
 take a look at how to do this.
 
 ### Firing a Custom Event (onClear)
 
 The key lies in the registering the callback of the event. In our case
-we registered a callback named <mp>"\_doClear"</mp>. In this
-<mp>\_doClear</mp> method we need to clear/restore the text depending on
+we registered a callback named `"_doClear"`. In this
+`_doClear` method we need to clear/restore the text depending on
 the widget state and fire the onClear method. The code is as follows:
 
 ```javascript
@@ -63,7 +63,7 @@ _doClear: function(evt) {
 
 We have a data member named \_cleared which contains the state of the
 application. Depending on the state the method either shows or clears
-the displayed value. The method <mp>onClear</mp> is then fired and the
+the displayed value. The method `onClear` is then fired and the
 cleared state is sent along with the instruction to fire the event.
 
 The client side widget will now communicate with the component at the

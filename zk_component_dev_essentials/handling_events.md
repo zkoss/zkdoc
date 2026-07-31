@@ -5,7 +5,7 @@ title: "Handling Events"
 The next logical step is to add an event to our ZK component. For this
 we are going to add some more functionality to the SimpleLabel. A new
 div will be added which when clicked should clear the displayed text and
-fire a custom event named <mp>onClear</mp>.
+fire a custom event named `onClear`.
 
 This means that firstly we need to change the mold of the label to
 include a div which can be used as a target. The code below satisfies

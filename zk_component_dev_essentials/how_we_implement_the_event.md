@@ -34,7 +34,7 @@ The implementation relies on these widget methods (from [`zk.Widget`](https://ww
 - `domUnlisten_(domElement, eventName, callbackMethod)` - Unregister DOM event listeners
 - `fire(eventName, data)` - Fire custom events that communicate to the server
 - [`$n()`](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#_n) - Get the root DOM element of the widget
-- [`$supers(className, methodName, arguments)`](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#_supers) - Call parent class method
+- [`$supers(methodName, arguments)`](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#_supers) - Call parent class method
 
 ## Step 2: Override `bind_()` and Register Event Listeners
 
@@ -47,7 +47,7 @@ bind_: function() {
 
     // Register event listener on DOM element
     // Parameters: domElement, eventName, callbackMethodName
-    this.domListen_(this.$n().lastChild, "onClick", 'doClear');
+    this.domListen_(this.$n().lastChild, "onClick", '_doClear');
 },
 ```
 
@@ -61,7 +61,7 @@ bind_: function() {
 Create the callback method that will be invoked when the DOM event occurs. This is where you update the widget state and fire custom events.
 
 ```javascript
-doClear: function(evt) {
+_doClear: function(evt) {
     // Update internal state
     this._cleared = !(this._cleared);
 
@@ -112,7 +112,9 @@ unbind_: function() {
 Here's a complete widget implementation that demonstrates event handling:
 
 ```javascript
-mycomponent.true = zk.$extends(zul.Widget, {
+zk.$package('mycomponent');
+
+mycomponent.MyWidget = zk.$extends(zul.Widget, {
     // Define properties using $define
     $define: {
         text: function() {
@@ -124,20 +126,20 @@ mycomponent.true = zk.$extends(zul.Widget, {
 
     // Bind event listeners when widget is attached to DOM
     bind_: function() {
-        this.$supers('mycomponent.true', 'bind_', arguments);
-        this.domListen_(this.$n(), "onClick", 'doClick');
+        this.$supers('bind_', arguments);
+        this.domListen_(this.$n(), "onClick", '_doClick');
     },
 
     // Handle the click event
-    doClick: function(evt) {
+    _doClick: function(evt) {
         // Fire custom event to server
         this.fire('onFoo', {foo: 'myData'});
     },
 
     // Clean up when widget is detached from DOM
     unbind_: function() {
-        this.domUnlisten_(this.$n(), "onClick", 'doClick');
-        this.$supers('mycomponent.true', 'unbind_', arguments);
+        this.domUnlisten_(this.$n(), "onClick", '_doClick');
+        this.$supers('unbind_', arguments);
     }
 });
 ```
