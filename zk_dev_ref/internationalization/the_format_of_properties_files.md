@@ -171,5 +171,5 @@ For more information, please refer to [ZK Configuration Reference]({{site.baseur
 [^1]: If it is used for internationalization labels, it will be loaded
     automatically. If you want to use it in other situations, you have
     to invoke
-    [org.zkoss.util.Maps#load(java.util.Map, java.io.InputStream, boolean)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/util/Maps.html#load(java.util.Map, java.io.InputStream, boolean))
+    [org.zkoss.util.Maps#load(java.util.Map, java.io.InputStream, boolean)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/util/Maps.html#load(java.util.Map,java.io.InputStream,boolean))
     or similar to load it manually.

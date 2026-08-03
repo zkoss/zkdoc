@@ -134,7 +134,7 @@ Then, the value of the `content` property will be retrieved from the
 inner HTML of the DOM element with the same UUID. Of course, the
 component has to render the value in the correct DOM element by the use
 of
-[org.zkoss.zul.impl.Utils#renderCrawlableA(java.lang.String, java.lang.String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/impl/Utils.html#renderCrawlableA(java.lang.String, java.lang.String))
+[org.zkoss.zul.impl.Utils#renderCrawlableA(java.lang.String, java.lang.String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/impl/Utils.html#renderCrawlableA(java.lang.String,java.lang.String))
 or
 [org.zkoss.zul.impl.Utils#renderCrawlableText(java.lang.String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/impl/Utils.html#renderCrawlableText(java.lang.String)).
 
@@ -167,7 +167,7 @@ widget at client will be lost if not preserved (or synchronized back) to
 the server.
 
 Also notice that
-[org.zkoss.zk.ui.Component#redraw(java.io.Writer)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Component.html#redraw(java.io.Writer))
+[org.zkoss.zk.ui.Component#redraw(java.io.Writer)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Component.html)
 won't be called immediately. Rather, ZK Update Engine will accumulate
 all updates, and then optimize the number of commands ([AU responses]({{site.baseurl}}/zk_client_side_ref/au_responses))
 that need to be sent.

@@ -331,7 +331,7 @@ Here is the sequence of wiring:
 
 The selector utility is implemented by a mixed strategy. In a selector
 sequence, the first few levels with ids specified are handled by
-[org.zkoss.zk.ui.Component#getFellow(Component)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Component.html#getFellow(Component)),
+[org.zkoss.zk.ui.Component#getFellow(Component)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Component.html#getFellow(java.lang.String)),
 and the rest are covered by depth first search (DFS). In brief, the more
 ids you specify in the **first few levels** of a selector string, the
 more boost you can obtain in component finding. For example,

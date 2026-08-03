@@ -33,7 +33,7 @@ if (someCondition())
 
 You could also ask the browser to open another browser window from a
 given URL by the use of
-[org.zkoss.zk.ui.Execution#sendRedirect(java.lang.String, java.lang.String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Execution.html#sendRedirect(java.lang.String, java.lang.String)).
+[org.zkoss.zk.ui.Execution#sendRedirect(java.lang.String, java.lang.String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Execution.html#sendRedirect(java.lang.String,java.lang.String)).
 
 ## Redirect When Loading
 

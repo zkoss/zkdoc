@@ -172,7 +172,7 @@ tree item.
 [org.zkoss.zul.DefaultTreeNode](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/DefaultTreeNode.html) provides
 [org.zkoss.zul.DefaultTreeNode#add(org.zkoss.zul.TreeNode)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/DefaultTreeNode.html#add(org.zkoss.zul.TreeNode))
 and
-[org.zkoss.zul.DefaultTreeNode#insert(org.zkoss.zul.TreeNode, int)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/DefaultTreeNode.html#insert(org.zkoss.zul.TreeNode, int))
+[org.zkoss.zul.DefaultTreeNode#insert(org.zkoss.zul.TreeNode, int)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/DefaultTreeNode.html#insert(org.zkoss.zul.TreeNode,int))
 that can manipulate the tree dynamically.
 
 Here we register onClick event to create Button in
@@ -219,7 +219,7 @@ public void onClick$create() {
 If index is not specified, we add a new node using
 [org.zkoss.zul.DefaultTreeNode#add(org.zkoss.zul.TreeNode)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/DefaultTreeNode.html#add(org.zkoss.zul.TreeNode))
 at the bottom of the parent node by default, or we can also use
-[org.zkoss.zul.DefaultTreeNode#insert(org.zkoss.zul.TreeNode, int)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/DefaultTreeNode.html#insert(org.zkoss.zul.TreeNode, int))
+[org.zkoss.zul.DefaultTreeNode#insert(org.zkoss.zul.TreeNode, int)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/DefaultTreeNode.html#insert(org.zkoss.zul.TreeNode,int))
 to insert a new node before the specified index.
 
 ## Update/Delete
@@ -286,10 +286,10 @@ Implementing all
 [org.zkoss.zul.TreeModel](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/TreeModel.html) directly
 provides the maximal flexibility, such as load-on-demand and caching.
 For example, you don't have to load a node until
-[org.zkoss.zul.TreeModel#getChild(java.lang.Object, int)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/TreeModel.html#getChild(java.lang.Object, int))
+[org.zkoss.zul.TreeModel#getChild(java.lang.Object, int)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/TreeModel.html#getChild(java.lang.Object,int))
 is called. In addition, you could load and cache all children of a given
 node when
-[org.zkoss.zul.TreeModel#getChild(java.lang.Object, int)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/TreeModel.html#getChild(java.lang.Object, int))
+[org.zkoss.zul.TreeModel#getChild(java.lang.Object, int)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/TreeModel.html#getChild(java.lang.Object,int))
 is called the first time against a particular node, and then return a
 child directly if it is in the cache.
 
@@ -308,12 +308,12 @@ public class MyModel extends AbstractTreeModel<Object> {
 
 By extending from [org.zkoss.zul.AbstractTreeModel](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/AbstractTreeModel.html),
 you have to implement three methods:
-[org.zkoss.zul.TreeModel#getChild(java.lang.Object, int)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/TreeModel.html#getChild(java.lang.Object, int)),
+[org.zkoss.zul.TreeModel#getChild(java.lang.Object, int)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/TreeModel.html#getChild(java.lang.Object,int)),
 [org.zkoss.zul.TreeModel#getChildCount(java.lang.Object)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/TreeModel.html#getChildCount(java.lang.Object)),
 and
 [org.zkoss.zul.TreeModel#isLeaf(java.lang.Object)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/TreeModel.html#isLeaf(java.lang.Object)).
 Optionally, you could implement
-[org.zkoss.zul.TreeModel#getIndexOfChild(java.lang.Object, java.langObject)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/TreeModel.html#getIndexOfChild(java.lang.Object, java.langObject))[^2],
+[org.zkoss.zul.TreeModel#getIndexOfChild(java.lang.Object, java.langObject)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/TreeModel.html)[^2],
 if you have a better algorithm than iterating through all children of a
 given parent.
 
@@ -384,7 +384,7 @@ And, the result looks like this:
 To support the sorting, the model must implement
 [org.zkoss.zul.ext.Sortable](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/ext/Sortable.html) too.
 Thus, when the end user clicks the header to request the sorting,
-[org.zkoss.zul.ext.Sortable#sort(java.util.Comparator, boolean)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/ext/Sortable.html#sort(java.util.Comparator, boolean))
+[org.zkoss.zul.ext.Sortable#sort(java.util.Comparator, boolean)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/ext/Sortable.html#sort(java.util.Comparator,boolean))
 will be called.
 
 For example, (pseudo code)
@@ -531,7 +531,7 @@ DefaultTreeModel model2 = new DefaultTreeModel(root, true);
     [org.zkoss.zul.SimpleModel](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/SimpleModel.html), which is similar
     except it assumes the tree structure is immutable
 
-[^2]: [org.zkoss.zul.TreeModel#getIndexOfChild(java.lang.Object, java.langObject)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/TreeModel.html#getIndexOfChild(java.lang.Object, java.langObject))
+[^2]: [org.zkoss.zul.TreeModel#getIndexOfChild(java.lang.Object, java.langObject)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/TreeModel.html)
     is available in 5.0.6 and later.
 
 [^3]: Don't worry. The component is smart enough to prevent the dead

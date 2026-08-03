@@ -32,7 +32,7 @@ For example:
 
 You can control the maximal allowed number of files, the maximal allowed
 size, and other options. Please refer to
-[org.zkoss.zul.Button.setUpload()](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Button.html#setUpload-java.lang.String-).
+[org.zkoss.zul.Button.setUpload()](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Button.html#setUpload(java.lang.String)).
 
 ```xml
 <menupopup>
@@ -44,7 +44,7 @@ size, and other options. Please refer to
 
 If you want the file upload on another component rather than those
 components above (Button, Toolbarbutton, Menu), you can call
-[FileUpload.get()](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Fileupload.html#get--)
+[FileUpload.get()](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Fileupload.html#get())
 in an event listener.
 
 Here is an example:

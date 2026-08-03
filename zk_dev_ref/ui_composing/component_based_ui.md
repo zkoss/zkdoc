@@ -89,7 +89,7 @@ cannot handle a set correctly.
 
 Thus, we have to copy the list to another list or array and then sort
 it.
-[org.zkoss.zk.ui.Components#sort(java.util.List, java.util.Comparator)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Components.html#sort(java.util.List, java.util.Comparator))
+[org.zkoss.zk.ui.Components#sort(java.util.List, java.util.Comparator)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Components.html#sort(java.util.List,java.util.Comparator))
 is a utility to simplify the job.
 
 # Desktop, Page and Component
@@ -108,9 +108,9 @@ independent HTTP request.
 
 A desktop is also a logic scope that an application can access in a
 request. Each time a request is sent from the client, it is associated
-with the desktop it belongs. The request is passed to [org.zkoss.zk.ui.sys.DesktopCtrl#service(org.zkoss.zk.au.AuRequest, boolean)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/sys/DesktopCtrl.html#service(org.zkoss.zk.au.AuRequest, boolean)) and then
+with the desktop it belongs. The request is passed to [org.zkoss.zk.ui.sys.DesktopCtrl#service(org.zkoss.zk.au.AuRequest, boolean)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/sys/DesktopCtrl.html#service(org.zkoss.zk.au.AuRequest,boolean)) and then
 forwarded to
-[org.zkoss.zk.ui.sys.ComponentCtrl#service(org.zkoss.zk.au.AuRequest, boolean)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/sys/ComponentCtrl.html#service(org.zkoss.zk.au.AuRequest, boolean)).
+[org.zkoss.zk.ui.sys.ComponentCtrl#service(org.zkoss.zk.au.AuRequest, boolean)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/sys/ComponentCtrl.html#service(org.zkoss.zk.au.AuRequest,boolean)).
 This also means that the application can not access components in
 multiple desktops at the same time.
 
@@ -172,7 +172,7 @@ There are two ways to attach a component to a page:
 1.  Append it as a child of another component that is already attached
     to a page
     ([org.zkoss.zk.ui.Component#appendChild(org.zkoss.zk.ui.Component)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Component.html#appendChild(org.zkoss.zk.ui.Component)),
-    [org.zkoss.zk.ui.Component#insertBefore(org.zkoss.zk.ui.Component, org.zkoss.zk.ui.Component)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Component.html#insertBefore(org.zkoss.zk.ui.Component, org.zkoss.zk.ui.Component)),
+    [org.zkoss.zk.ui.Component#insertBefore(org.zkoss.zk.ui.Component, org.zkoss.zk.ui.Component)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Component.html#insertBefore(org.zkoss.zk.ui.Component,org.zkoss.zk.ui.Component)),
     or
     [org.zkoss.zk.ui.Component#setParent(org.zkoss.zk.ui.Component)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Component.html#setParent(org.zkoss.zk.ui.Component))).
 2.  Invoke

@@ -7,7 +7,7 @@ registered variable resolvers.
 ## Wire from Implicit Objects
 
 Wiring from an implicit object is equivalent to calling
-[org.zkoss.zk.ui.Components#getImplicit(org.zkoss.zk.ui.Page, java.lang.String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Components.html#getImplicit(org.zkoss.zk.ui.Page, java.lang.String)),
+[org.zkoss.zk.ui.Components#getImplicit(org.zkoss.zk.ui.Page, java.lang.String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Components.html#getImplicit(org.zkoss.zk.ui.Page,java.lang.String)),
 by the name specified on `@WireVariable`. If the name is absent and the
 field or method parameter is of type
 [org.zkoss.zk.ui.Execution](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Execution.html),
@@ -213,7 +213,7 @@ and methods with the proper annotations will be wired automatically.
 Here is the sequence of wiring:
 
 - In
-  [org.zkoss.zk.ui.util.ComposerExt#doBeforeCompose(org.zkoss.zk.ui.Page, org.zkoss.zk.ui.Component, org.zkoss.zk.ui.metainfo.ComponentInfo)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/util/ComposerExt.html#doBeforeCompose(org.zkoss.zk.ui.Page, org.zkoss.zk.ui.Component, org.zkoss.zk.ui.metainfo.ComponentInfo)),
+  [org.zkoss.zk.ui.util.ComposerExt#doBeforeCompose(org.zkoss.zk.ui.Page, org.zkoss.zk.ui.Component, org.zkoss.zk.ui.metainfo.ComponentInfo)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/util/ComposerExt.html#doBeforeCompose(org.zkoss.zk.ui.Page,org.zkoss.zk.ui.Component,org.zkoss.zk.ui.metainfo.ComponentInfo)),
   it wires variables to the fields and methods annotated with the
   [org.zkoss.zk.ui.select.annotation.WireVariable](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/select/annotation/WireVariable.html)
   annotation. Here is the sequence of how it looks for the variable:

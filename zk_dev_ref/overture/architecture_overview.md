@@ -109,7 +109,7 @@ enhanced later as the project progresses.
     usually caused by the user's activity (or the application's
     requirement) and is done by posting a client-side event
     ([zk.Event](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Event.html)) to a widget
-    ([zk.Widget#fire(zk.Event,int)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#fire(zk.Event,int))).
+    ([zk.Widget#fire(zk.Event,int)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#fire)).
 2.  The event is then bubbled up to the widget's parent, parent's
     parent, and finally the ZK Client Engine[^2]. The ZK Client Engine
     then decides whether and when to send the event back to the server
@@ -170,7 +170,7 @@ applicable.
     running on an Android device.
 
 [^2]: A widget could choose to stop this bubble-up propagation by use of
-    [zk.Event#stop(_global_.Map)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Event.html#stop(_global_.Map))
+    [zk.Event#stop(_global_.Map)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Event.html#stop)
 
 [^3]: . From the server's viewpoint, an Ajax request is another type of
     HTTP request.

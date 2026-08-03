@@ -420,14 +420,14 @@ information, please refer to [ZK Developer's Reference: Performance Tips]({{site
 {% include supported-since.html version="5.0.7" %} Specifies whether to sort the model
 when the following cases:
 
-- [org.zkoss.zul.Grid#setModel(ListModel)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Grid.html#setModel(ListModel))is
+- [org.zkoss.zul.Grid#setModel(ListModel)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Grid.html)is
   called and
-  [org.zkoss.zul.Column#setSortDirection(String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Column.html#setSortDirection(String))
+  [org.zkoss.zul.Column#setSortDirection(String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Column.html#setSortDirection(java.lang.String))
   is set.
-- [org.zkoss.zul.Column#setSortDirection(String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Column.html#setSortDirection(String))
+- [org.zkoss.zul.Column#setSortDirection(String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Column.html#setSortDirection(java.lang.String))
   is called.
 - Model receives [org.zkoss.zul.event.ListDataEvent](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/event/ListDataEvent.html)and
-  [org.zkoss.zul.Column#setSortDirection(String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Column.html#setSortDirection(String))
+  [org.zkoss.zul.Column#setSortDirection(String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Column.html#setSortDirection(java.lang.String))
   is set.
 
 If you want to ignore sort when receiving
@@ -441,7 +441,7 @@ the value as **ignore.change**.
 
 {% include supported-since.html version="6.0.1" %} Specifies the number of rows to
 preload when receiving the rendering request from the client. It is used only if live data
-([org.zkoss.zul.Grid#setModel(ListModel)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Grid.html#setModel(ListModel))) and not paging
+([org.zkoss.zul.Grid#setModel(ListModel)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Grid.html)) and not paging
 ([org.zkoss.zul.Grid#getPagingChild()](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Grid.html#getPagingChild())).
 
 ## org.zkoss.zul.grid.initRodSize
@@ -451,7 +451,7 @@ preload when receiving the rendering request from the client. It is used only if
 
 {% include supported-since.html version="6.0.1" %} Specifies the number of rows rendered
 when the Grid first render. It is used only if live data
-([org.zkoss.zul.Grid#setModel(ListModel)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Grid.html#setModel(ListModel))) and
+([org.zkoss.zul.Grid#setModel(ListModel)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Grid.html)) and
 not paging
 ([org.zkoss.zul.Grid#getPagingChild()](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Grid.html#getPagingChild())).
 
@@ -684,7 +684,7 @@ grid.addEventListener(org.zkoss.zul.event.ZulEvents.ON_PAGING, new MyListener())
 {% include supported-since.html version="5.0.2" %}
 
 When using the paging mold and vflex, you could also turn on autopaging
-([org.zkoss.zul.Grid#setAutopaging(boolean)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Grid.html#setAutopaging(boolean)))
+([org.zkoss.zul.Grid#setAutopaging(boolean)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Grid.html))
 such that the page size will be adjusted automatically based on the
 available space.
 
@@ -1518,7 +1518,7 @@ Enables vertical flexibility so the grid grows and shrinks to fill its available
 
 | Name | Event Type | Description |
 |---|---|---|
-| `onPageSize` | **Event:** [org.zkoss.zul.event.PageSizeEvent](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/event/PageSizeEvent.html) | Notifies the paging size has been changed when the autopaging ([org.zkoss.zul.Grid#setAutopaging(boolean)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Grid.html#setAutopaging(boolean))) is enabled and user changed the size of the content. |
+| `onPageSize` | **Event:** [org.zkoss.zul.event.PageSizeEvent](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/event/PageSizeEvent.html) | Notifies the paging size has been changed when the autopaging ([org.zkoss.zul.Grid#setAutopaging(boolean)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Grid.html)) is enabled and user changed the size of the content. |
 | `onRender` | **Event:** [org.zkoss.zul.event.RenderEvent](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/event/RenderEvent.html) | Notifies the grid to render a set of rows that the client has requested. Used internally by the ROD (render-on-demand) mechanism; rarely handled by application code directly. |
 | `onInnerWidth` | **Event:** [org.zkoss.zk.ui.event.Event](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/event/Event.html) | Sent by the client when the user resizes a column, causing the inner table width to change. The grid updates its `innerWidth` field automatically; application code can listen to this event to persist the new width. |
 | `onScrollPos` | **Event:** [org.zkoss.zk.ui.event.Event](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/event/Event.html) | Sent by the client when the grid's scroll position changes. The grid updates its internal `currentTop` and `currentLeft` fields; application code rarely needs to handle this event directly. |

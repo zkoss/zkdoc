@@ -19,7 +19,7 @@ described in [the Model section]({{site.baseurl}}/zk_dev_ref/mvc/model). To impl
 model that supports sorting, you have to implement
 [org.zkoss.zul.ext.Sortable](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/ext/Sortable.html) too. Each
 time a user requires sorting,
-[org.zkoss.zul.ext.Sortable#sort(java.util.Comparator, boolean)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/ext/Sortable.html#sort(java.util.Comparator, boolean))
+[org.zkoss.zul.ext.Sortable#sort(java.util.Comparator, boolean)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/ext/Sortable.html#sort(java.util.Comparator,boolean))
 will be called and the implementation usually clears the cache and
 re-generates the SQL statement accordingly.
 
@@ -69,7 +69,7 @@ public class FooListModel extends AbstractListModel implements Sortable {
 ```
 
 The implementation of
-[org.zkoss.zul.ext.Sortable#sort(java.util.Comparator, boolean)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/ext/Sortable.html#sort(java.util.Comparator, boolean))
+[org.zkoss.zul.ext.Sortable#sort(java.util.Comparator, boolean)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/ext/Sortable.html#sort(java.util.Comparator,boolean))
 generally has to purge the cache, store the sorting direction and field,
 and then fire
 [org.zkoss.zul.event.ListDataEvent#CONTENTS_CHANGED](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/event/ListDataEvent.html#CONTENTS_CHANGED)
@@ -85,7 +85,7 @@ the field's name from
 
 If you'd like to use your own comparator, you have to carry the
 information in it and then retrieve it back when
-[org.zkoss.zul.ext.Sortable#sort(java.util.Comparator, boolean)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/ext/Sortable.html#sort(java.util.Comparator, boolean))
+[org.zkoss.zul.ext.Sortable#sort(java.util.Comparator, boolean)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/ext/Sortable.html#sort(java.util.Comparator,boolean))
 is called.
 
 Also notice that we cache the size to improve the performance, since

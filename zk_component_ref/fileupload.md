@@ -80,7 +80,7 @@ for details.
 
 Fileupload provides a set of static methods to simplify file uploading,
 such as [org.zkoss.zul.Fileupload#get()](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Fileupload.html#get()),
-[org.zkoss.zul.Fileupload#get(java.lang.String, java.lang.String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Fileupload.html#get(java.lang.String, java.lang.String)),
+[org.zkoss.zul.Fileupload#get(java.lang.String, java.lang.String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Fileupload.html#get(java.lang.String,java.lang.String)),
 and so on.
 
 The behavior is a little bit different depending on if the event thread

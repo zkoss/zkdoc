@@ -94,9 +94,9 @@ browser. It is the default mode since it is the most common appearance.
 
 An overlapped window is overlapped with other components, such that
 users could drag it around and developer could set its position by
-[org.zkoss.zul.Window#setLeft(java.lang.String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Window.html#setLeft(java.lang.String))
+[org.zkoss.zul.Window#setLeft(java.lang.String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Window.html)
 and
-[org.zkoss.zul.Window#setTop(java.lang.String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Window.html#setTop(java.lang.String))
+[org.zkoss.zul.Window#setTop(java.lang.String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Window.html)
 based on the entire scrollable area.
 
 ``` xml
@@ -146,7 +146,7 @@ point and the window is posited based on it.
 
 In additions to popup windows, you could use [Popup](/zk_component_ref/popup) for displaying a popup. The
 popup component has more control how to position it (by the use of
-[org.zkoss.zul.Popup#open(org.zkoss.zk.ui.Component, java.lang.String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Popup.html#open(org.zkoss.zk.ui.Component, java.lang.String))).
+[org.zkoss.zul.Popup#open(org.zkoss.zk.ui.Component, java.lang.String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Popup.html#open(org.zkoss.zk.ui.Component,java.lang.String))).
 
 ## Modal and Highlighted
 
@@ -182,9 +182,9 @@ By default, a modal window is positioned at the center of the viewport.
 You can change the position by
 [org.zkoss.zul.Window#setPosition(java.lang.String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Window.html#setPosition(java.lang.String))
 or
-[org.zkoss.zul.Window#setLeft(java.lang.String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Window.html#setLeft(java.lang.String))
+[org.zkoss.zul.Window#setLeft(java.lang.String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Window.html)
 and
-[org.zkoss.zul.Window#setTop(java.lang.String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Window.html#setTop(java.lang.String))
+[org.zkoss.zul.Window#setTop(java.lang.String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Window.html)
 based on the current viewport.
 
 ### Enforce Gaining the Focus

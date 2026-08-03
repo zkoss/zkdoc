@@ -16,7 +16,7 @@ This kind of listeners is called system-level initiators.
 
 Each time a ZK page is created, ZK will instantiate one instance for
 each registered system-level initiator and the invoke
-[org.zkoss.zk.ui.util.Initiator#doInit(org.zkoss.zk.ui.Page, java.util.Map)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/util/Initiator.html#doInit(org.zkoss.zk.ui.Page, java.util.Map))
+[org.zkoss.zk.ui.util.Initiator#doInit(org.zkoss.zk.ui.Page, java.util.Map)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/util/Initiator.html#doInit(org.zkoss.zk.ui.Page,java.util.Map))
 and other methods.
 
 If you want to process only certain pages, you can check the request

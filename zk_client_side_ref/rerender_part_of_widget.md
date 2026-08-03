@@ -21,7 +21,7 @@ setClosable: function (closable) {
 ```
 
 It invokes
-[zk.Widget#rerender(zk.Skipper)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#rerender(zk.Skipper))
+[zk.Widget#rerender(zk.Skipper)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#rerender)
 with a skipper (an instance of
 [zk.Skipper](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Skipper.html)). The skipper decides
 what to skip (i.e., not to rerender), detach the skipped portion(s), and
@@ -34,7 +34,7 @@ instance to do the job. It skips all child widgets except the one called
 caption (i.e., `child != this.caption`).
 
 In addition to passing a skipper to
-[zk.Widget#rerender(zk.Skipper)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#rerender(zk.Skipper)),
+[zk.Widget#rerender(zk.Skipper)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#rerender),
 the widget has to implement the mold method (redraw) to handle the
 skipper:
 

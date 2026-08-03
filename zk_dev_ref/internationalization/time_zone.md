@@ -49,7 +49,7 @@ example, you could specify the following in `WEB-INF/zk.xml`:
   `java.util.TimeZone.getTimeZone()`
 
 Alternatively, if you prefer to specify it in Java, you can invoke
-[org.zkoss.lang.Library#setProperty(java.lang.String, java.lang.String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/lang/Library.html#setProperty(java.lang.String, java.lang.String)).
+[org.zkoss.lang.Library#setProperty(java.lang.String, java.lang.String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/lang/Library.html#setProperty(java.lang.String,java.lang.String)).
 Furthermore, to avoid typos, you could use
 [org.zkoss.web.Attributes#PREFERRED_TIME_ZONE](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/web/Attributes.html#PREFERRED_TIME_ZONE)
 as follows.
@@ -78,7 +78,7 @@ For example, you can do this when a user logins.
 
 # Current Time Zone
 
-[TimeZones.getCurrent()](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/util/TimeZones.html#getCurrent--)
+[TimeZones.getCurrent()](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/util/TimeZones.html#getCurrent())
 returns the current (server) time zone determined by the sequence
 mentioned above.
 

@@ -81,7 +81,7 @@ model.setFieldType("Agent", PivotField.Type.ROW);
 model.setFieldType("Price", PivotField.Type.DATA);
 ```
 
-Here we don't set a Calculator, the [default calculator "sum or count"](https://www.zkoss.org/javadoc/latest/zkpvt/org/zkoss/pivot/impl/TabularPivotField.html#DEFAULT_CALCULATOR)
+Here we don't set a Calculator, the [default calculator "sum or count"](https://www.zkoss.org/javadoc/latest/zkpvt/org/zkoss/pivot/impl/TabularPivotField.html)
 will be used.
 
 This will result in a Pivottable that looks like

@@ -54,7 +54,7 @@ To retrieve widgets at the client, you can use one of the following
 JavaScript API:
 
 - [\_global\_.jq](https://www.zkoss.org/javadoc/latest/jsdoc/classes/\_global\_.jq.html)
-- [zk.Widget#$(zk.Object, _global_.Map)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#$(zk.Object, _global_.Map))
+- [zk.Widget#$(zk.Object, _global_.Map)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#_)
 
 [\_global\_.jq](https://www.zkoss.org/javadoc/latest/jsdoc/classes/\_global\_.jq.html) allows your test code
 to access the components directly, so the test code could depend on a
@@ -73,7 +73,7 @@ jq('$x $y'); //returns the widget whose ID is y and it is in an ID space owned b
 
 With this approach, you still can verify the DOM structure if you want,
 since it can be retrieved from a widget's
-[zk.Widget#$n()](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#$n()).
+[zk.Widget#$n()](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#_n).
 
 [ZTL](https://github.com/zkoss/ztl) is a typical example that takes
 this approach.

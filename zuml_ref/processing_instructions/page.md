@@ -206,7 +206,7 @@ Specifies the page viewport that will define the resolution and scale on
 browsers. ZK only generates this when it detects a mobile browser.
 
 It can be changed dynamically by
-[Page.setViewport()](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Page.html#setViewport-java.lang.String-).
+[Page.setViewport()](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Page.html#setViewport(java.lang.String)).
 
 ```xml
  <?page viewport="width=device-width,initial-scale=1.0,maximum-scale=5.0"?>

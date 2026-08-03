@@ -233,7 +233,7 @@ Finally we could group them together in a ZUML document as follows.
 ```
 
 If it is not the behavior you want, you could override
-[org.zkoss.zul.GroupsModelArray#sortGroupData(java.lang.Object, java.lang.Object[], java.util.Comparator, boolean, int)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/GroupsModelArray.html#sortGroupData(java.lang.Object, java.lang.Object[], java.util.Comparator, boolean, int)).
+[org.zkoss.zul.GroupsModelArray#sortGroupData(java.lang.Object, java.lang.Object[], java.util.Comparator, boolean, int)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/GroupsModelArray.html#sortGroupData(java.lang.Object,java.lang.Object[],java.util.Comparator,boolean,int)).
 Of course, you could extend from
 [org.zkoss.zul.AbstractGroupsModel](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/AbstractGroupsModel.html) to have total
 control.
@@ -243,7 +243,7 @@ control.
 Since 5.0.6, it is much easier to handle tabular data:
 
 First,
-[org.zkoss.zul.GroupsModelArray#createGroupHead(java.lang.Object[], int, int)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/GroupsModelArray.html#createGroupHead(java.lang.Object[], int, int))
+[org.zkoss.zul.GroupsModelArray#createGroupHead(java.lang.Object[], int, int)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/GroupsModelArray.html#createGroupHead(java.lang.Object[],int,int))
 will return the correct element, so you don't have to override it as
 shown above.
 
@@ -385,10 +385,10 @@ The retrieval of the field's value is a bit tricky: since we will use
 ZUML content listed below), we could retrieve the field's name by use of
 [org.zkoss.zul.FieldComparator#getOrderBy()](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/FieldComparator.html#getOrderBy()),
 which returns something like "name=category ASC". Then, use
-[org.zkoss.lang.reflect.Fields#get(java.lang.Object, java.lang.String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/lang/reflect/Fields.html#get(java.lang.Object, java.lang.String))
+[org.zkoss.lang.reflect.Fields#get(java.lang.Object, java.lang.String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/lang/reflect/Fields.html#get(java.lang.Object,java.lang.String))
 to retrieve it. If the field name is in a compound format, such as
 `something.yet.another`, you could use
-[org.zkoss.lang.reflect.Fields#getByCompound(java.lang.Object, java.lang.String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/lang/reflect/Fields.html#getByCompound(java.lang.Object, java.lang.String))
+[org.zkoss.lang.reflect.Fields#getByCompound(java.lang.Object, java.lang.String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/lang/reflect/Fields.html#getByCompound(java.lang.Object,java.lang.String))
 
 > ------------------------------------------------------------------------
 >
@@ -452,7 +452,7 @@ shall return an object representing the group).
 
 If you use [org.zkoss.zul.GroupsModelArray](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/GroupsModelArray.html), you could
 override
-[org.zkoss.zul.GroupsModelArray#createGroupFoot(java.lang.Object[], int, int)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/GroupsModelArray.html#createGroupFoot(java.lang.Object[], int, int)).
+[org.zkoss.zul.GroupsModelArray#createGroupFoot(java.lang.Object[], int, int)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/GroupsModelArray.html#createGroupFoot(java.lang.Object[],int,int)).
 For example,
 
 ```java

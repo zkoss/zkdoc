@@ -152,7 +152,7 @@ model is changed, the implementation must notify all the data listeners
 that are registered by
 [org.zkoss.zul.ListModel#addListDataListener(org.zkoss.zul.event.ListDataListener)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/ListModel.html#addListDataListener(org.zkoss.zul.event.ListDataListener)).
 It can be done by invoking
-[org.zkoss.zul.AbstractListModel#fireEvent(int, int, int)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/AbstractListModel.html#fireEvent(int, int, int))
+[org.zkoss.zul.AbstractListModel#fireEvent(int, int, int)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/AbstractListModel.html#fireEvent(int,int,int))
 if your implementation is extended from
 [org.zkoss.zul.AbstractListModel](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/AbstractListModel.html) or derived.
 
@@ -197,13 +197,13 @@ select data items via `ListModel` API**, and let the model notify the
 component what has been changed. For example, here are the most 2
 commonly used:
 
-- [addToSelection()](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/AbstractListModel.html#addToSelection-E-)
-- [removeFromSelection()](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/AbstractListModel.html#removeFromSelection-java.lang.Object-)
+- [addToSelection()](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/AbstractListModel.html#addToSelection(E))
+- [removeFromSelection()](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/AbstractListModel.html#removeFromSelection(java.lang.Object))
 
 ### Get Selection
 
 You can get selected objects by
-[getSelection()](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/AbstractListModel.html#getSelection--)
+[getSelection()](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/AbstractListModel.html#getSelection())
 
 ```java
 private ListModelList<Locale> listModel = new ListModelList<>(Locale.getAvailableLocales());
@@ -248,19 +248,19 @@ you shall also implement
 [org.zkoss.zul.ext.Selectable](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/ext/Selectable.html). When
 using with a component supporting the selection (such as
 [org.zkoss.zul.Listbox](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Listbox.html)), the component will invoke
-[org.zkoss.zul.ext.Selectable#isSelected(E)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/ext/Selectable.html#isSelected(E))
+[org.zkoss.zul.ext.Selectable#isSelected(E)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/ext/Selectable.html#isSelected(java.lang.Object))
 to display the selected elements correctly. In addition, if the end user
 selects or deselects an item,
-[org.zkoss.zul.ext.Selectable#addSelection(E)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/ext/Selectable.html#addSelection(E))
+[org.zkoss.zul.ext.Selectable#addSelection(E)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/ext/Selectable.html)
 and
-[org.zkoss.zul.ext.Selectable#removeSelection(java.lang.Object)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/ext/Selectable.html#removeSelection(java.lang.Object))
+[org.zkoss.zul.ext.Selectable#removeSelection(java.lang.Object)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/ext/Selectable.html)
 will be called by the component to notify the model that the selection
 is changed. Then, you can update the selection into the persistent layer
 (such as database) if necessary.
 
 On the other hand, when the model detects the selection is changed (such
 as
-[org.zkoss.zul.ext.Selectable#addSelection(E)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/ext/Selectable.html#addSelection(E))
+[org.zkoss.zul.ext.Selectable#addSelection(E)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/ext/Selectable.html)
 is called), it has to fire the event, such as
 [org.zkoss.zul.event.ListDataEvent#SELECTION_CHANGED](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/event/ListDataEvent.html#SELECTION_CHANGED) to notify the component. This causes the component to correct the selection. ZK is designed to automatically prevent dead loops in this process, even when the component invokes `addSelection` to notify the model while the model simultaneously fires an event to notify the component.
 
@@ -278,7 +278,7 @@ extends one of these classes.
 To support sorting, the model must implement
 [org.zkoss.zul.ext.Sortable](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/ext/Sortable.html) too.
 Thus, when the end user clicks the header to request sorting,
-[org.zkoss.zul.ext.Sortable#sort(java.util.Comparator, boolean)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/ext/Sortable.html#sort(java.util.Comparator, boolean))
+[org.zkoss.zul.ext.Sortable#sort(java.util.Comparator, boolean)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/ext/Sortable.html#sort(java.util.Comparator,boolean))
 will be called.
 
 For example, (pseudo code)

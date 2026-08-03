@@ -177,7 +177,7 @@ user key and displaying information accordingly.
 Notice that, when the `onChanging` event is received, the content of the
 bandbox has not changed. Therefore, you cannot get the `value` property
 of the bandbox. Instead, you should call
-[org.zkoss.zk.ui.event.InputEvent.getValue()](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/event/InputEvent.html#getValue--).
+[org.zkoss.zk.ui.event.InputEvent.getValue()](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/event/InputEvent.html#getValue()).
 
 ## Constraint
 

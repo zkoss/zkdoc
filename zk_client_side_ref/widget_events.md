@@ -29,10 +29,10 @@ elements belong to widgets. It then encapsulates them into widget
 events, and then invokes the corresponding method of
 [zk.Widget](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html). For example, when the
 user moves the mouse over a DOM element of a widget,
-[zk.Widget#doMouseOver_(zk.Event)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#doMouseOver_(zk.Event))
+[zk.Widget#doMouseOver_(zk.Event)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html)
 will be called. Similarly, when the user clicks a DOM element of a
 widget,
-[zk.Widget#doClick_(zk.Event)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#doClick_(zk.Event))
+[zk.Widget#doClick_(zk.Event)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html)
 will be called.
 
 ## Events and Corresponding Methods
@@ -41,19 +41,19 @@ will be called.
 
 | DOM Event Name | ZK Widget Event Name | Method to Override |
 |----------------|----------------------|-------------------|
-| blur | onBlur | [zk.Widget#doBlur_(zk.Event)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#doBlur_(zk.Event))<br/><br/>Note: unlike others, you have to register a listener with [zk.Widget#domListen_(_global_.DOMElement, _global_.String, zk.Object)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#domListen_(_global_.DOMElement, _global_.String, zk.Object)) as follows. Otherwise, doBlur_ won't be called.<br/><br/>```javascript<br/>this.domListen_(n, "onBlur");<br/>``` |
-| click | onClick | [zk.Widget#doClick_(zk.Event)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#doClick_(zk.Event)) |
-| dblclick | onDoubleClick | [zk.Widget#doDoubleClick_(zk.Event)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#doDoubleClick_(zk.Event)) |
-| contextmenu (aka., the right click) | onRightClick | [zk.Widget#doRightClick_(zk.Event)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#doRightClick_(zk.Event)) |
-| focus | onFocus | [zk.Widget#doFocus_(zk.Event)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#doFocus_(zk.Event))<br/><br/>Note: unlike others, you have to register a listener with [zk.Widget#domListen_(_global_.DOMElement, _global_.String, zk.Object)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#domListen_(_global_.DOMElement, _global_.String, zk.Object)) as follows. Otherwise, doFocus_ won't be called.<br/><br/>```javascript<br/>this.domListen_(n, "onFocus");<br/>``` |
-| mouseover | onMouseOver | [zk.Widget#doMouseOver_(zk.Event)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#doMouseOver_(zk.Event)) |
-| mouseout | onMouseOut | [zk.Widget#doMouseOut_(zk.Event)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#doMouseOut_(zk.Event)) |
-| mousedown | onMouseDown | [zk.Widget#doMouseDown_(zk.Event)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#doMouseDown_(zk.Event)) |
-| mouseup | onMouseUp | [zk.Widget#doMouseUp_(zk.Event)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#doMouseUp_(zk.Event)) |
-| mousemove | onMouseMove | [zk.Widget#doMouseMove_(zk.Event)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#doMouseMove_(zk.Event)) |
-| keydown | onKeyDown | [zk.Widget#doKeyDown_(zk.Event)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#doKeyDown_(zk.Event)) |
-| keyup | onKeyUp | [zk.Widget#doKeyUp_(zk.Event)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#doKeyUp_(zk.Event)) |
-| keypress | onKeyPress | [zk.Widget#doKeyPress_(zk.Event)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#doKeyPress_(zk.Event)) |
+| blur | onBlur | [zk.Widget#doBlur_(zk.Event)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html)<br/><br/>Note: unlike others, you have to register a listener with [zk.Widget#domListen_(_global_.DOMElement, _global_.String, zk.Object)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html) as follows. Otherwise, doBlur_ won't be called.<br/><br/>```javascript<br/>this.domListen_(n, "onBlur");<br/>``` |
+| click | onClick | [zk.Widget#doClick_(zk.Event)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html) |
+| dblclick | onDoubleClick | [zk.Widget#doDoubleClick_(zk.Event)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html) |
+| contextmenu (aka., the right click) | onRightClick | [zk.Widget#doRightClick_(zk.Event)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html) |
+| focus | onFocus | [zk.Widget#doFocus_(zk.Event)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html)<br/><br/>Note: unlike others, you have to register a listener with [zk.Widget#domListen_(_global_.DOMElement, _global_.String, zk.Object)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html) as follows. Otherwise, doFocus_ won't be called.<br/><br/>```javascript<br/>this.domListen_(n, "onFocus");<br/>``` |
+| mouseover | onMouseOver | [zk.Widget#doMouseOver_(zk.Event)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html) |
+| mouseout | onMouseOut | [zk.Widget#doMouseOut_(zk.Event)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html) |
+| mousedown | onMouseDown | [zk.Widget#doMouseDown_(zk.Event)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html) |
+| mouseup | onMouseUp | [zk.Widget#doMouseUp_(zk.Event)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html) |
+| mousemove | onMouseMove | [zk.Widget#doMouseMove_(zk.Event)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html) |
+| keydown | onKeyDown | [zk.Widget#doKeyDown_(zk.Event)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html) |
+| keyup | onKeyUp | [zk.Widget#doKeyUp_(zk.Event)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html) |
+| keypress | onKeyPress | [zk.Widget#doKeyPress_(zk.Event)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html) |
 | x | onBind | handle it by registering a listener according to [event Listening]({{site.baseurl}}/zk_client_side_ref/event_listening) ZK fires it in afterMount, starting from the inner-most child then its parent, and so on. |
 | x | onSize | handle it by registering a listener according to [event Listening]({{site.baseurl}}/zk_client_side_ref/event_listening) ZK fires it when you resize a widget and propagates this event to its children. |
 | x | onAfterSize | handle it by registering a listener according to [event Listening]({{site.baseurl}}/zk_client_side_ref/event_listening) ZK fires it when each time ZK completes rendering/re-rendering a widget and propagates this event to its children. |
@@ -104,7 +104,7 @@ The default implementation of the event methods (doXxxx\_ in
 [zk.Widget](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html)) propagates the event
 from the target widget to its parent, grandparent and so on. To stop the
 propagation, you can either invoke
-[zk.Event#stop(_global_.Map)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Event.html#stop(_global_.Map)),
+[zk.Event#stop(_global_.Map)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Event.html#stop),
 or not calling back the superclass's event method (the effect is the
 same). In other words, if the propagation is stopped, the parent's event
 method won't be called.
@@ -116,9 +116,9 @@ server[^1].
 
 In addition to the event propagation, the default implementation will
 invoke
-[zk.Widget#fireX(zk.Event, int)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#fireX(zk.Event, int))
+[zk.Widget#fireX(zk.Event, int)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#fireX)
 to inoke the application-level listeners, if any (registered with
-[zk.Widget#listen(_global_.Map, int)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#listen(_global_.Map, int)).
+[zk.Widget#listen(_global_.Map, int)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#listen).
 
 Notice that there are two kinds of propagation: widget-level and
 DOM-level. If you stop only the widget-level propagation (by calling
@@ -128,9 +128,9 @@ DOM-level event listeners and then trigger the browser default behavior.
 ## Capture the Mouse Event
 
 Sometime you want the following
-[zk.Widget#doMouseOver_(zk.Event)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#doMouseOver_(zk.Event))
+[zk.Widget#doMouseOver_(zk.Event)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html)
 and
-[zk.Widget#doMouseUp_(zk.Event)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#doMouseUp_(zk.Event))
+[zk.Widget#doMouseUp_(zk.Event)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html)
 are called against the same widget, no matter where the mouse-up event
 happens. This is also known as capturing. It can be done by setting
 [\_global\_.zk#mouseCapture](https://www.zkoss.org/javadoc/latest/jsdoc/classes/\_global\_.zk.html#mouseCapture)
@@ -144,15 +144,15 @@ doMouseDown_: function () {
 ```
 
 Notice that the mouse capture is reset automatically after
-[zk.Widget#doMouseUp_(zk.Event)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#doMouseUp_(zk.Event))
+[zk.Widget#doMouseUp_(zk.Event)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html)
 is called.
 
 ## Capture the Input Event
 
 Sometime you want the following
-[zk.Widget#onKeyPress_(zk.Event)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#onKeyPress_(zk.Event))
+[zk.Widget#onKeyPress_(zk.Event)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html)
 and
-[zk.Widget#onKeyUp_(zk.Event)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#onKeyUp_(zk.Event))
+[zk.Widget#onKeyUp_(zk.Event)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html)
 to be called against the same widget, no matter where the key-up event
 happens. It is also known as capturing. It can be done by setting
 [\_global\_.zk#keyCapture](https://www.zkoss.org/javadoc/latest/jsdoc/classes/\_global\_.zk.html#keyCapture)
@@ -166,15 +166,15 @@ doKeyDown_: function () {
 ```
 
 Notice that the key capture is reset automatically after
-[zk.Widget#onKeyUp_(zk.Event)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#onKeyUp_(zk.Event))
+[zk.Widget#onKeyUp_(zk.Event)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html)
 is called.
 
 # Event Listening for Application Developers
 
 To listen a widget event, you could invoke
-[zk.Widget#listen(_global_.Map, int)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#listen(_global_.Map, int))
+[zk.Widget#listen(_global_.Map, int)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#listen)
 to listen any widget event you want. However,
-[zk.Widget#listen(_global_.Map, int)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#listen(_global_.Map, int))
+[zk.Widget#listen(_global_.Map, int)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#listen)
 is designed for applications to listen events at the client. Thus, it is
 also called the application-level event listener.
 
@@ -191,19 +191,19 @@ function (event) { //an instance of zk.Event
 # Event Firing
 
 To fire a widget event, you could invoke
-[zk.Widget#fire(_global_.String, zk.Object, _global_.Map, int)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#fire(_global_.String, zk.Object, _global_.Map, int))
+[zk.Widget#fire(_global_.String, zk.Object, _global_.Map, int)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#fire)
 or
-[zk.Widget#fireX(zk.Event, int)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#fireX(zk.Event, int)).
+[zk.Widget#fireX(zk.Event, int)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#fireX).
 
 Then, the listeners registered with
-[zk.Widget#listen(_global_.Map, int)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#listen(_global_.Map, int))
+[zk.Widget#listen(_global_.Map, int)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#listen)
 will be invoked one-by-one. Then, it will be sent to the server, if an
 event listener has been registered at the server or it is an import
 event[^2].
 
 A client-side event listener could stop sending a widget event to the
 server by invoking
-[zk.Event#stop(_global_.Map)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Event.html#stop(_global_.Map))
+[zk.Event#stop(_global_.Map)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Event.html#stop)
 with `{au:true}`, such as
 
 ```javascript

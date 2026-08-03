@@ -11,25 +11,25 @@ Since ZK Client Engine can intercept most DOM events and encapsulate
 them into the widget events, it is suggested to listen the widget
 events, if possible, for better performance (by overriding the
 corresponding methods, such as
-[zk.Widget#doClick_(zk.Event)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#doClick_(zk.Event))).
+[zk.Widget#doClick_(zk.Event)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html)).
 For more information, please refer to [the previous section]({{site.baseurl}}/zk_client_side_ref/widget_events).
 
 # How to Listen and Unlisten
 
 There are two different approaches to listen a DOM event:
-[zk.Widget#domListen_(_global_.DOMElement, _global_.String, zk.Object)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#domListen_(_global_.DOMElement, _global_.String, zk.Object))
+[zk.Widget#domListen_(_global_.DOMElement, _global_.String, zk.Object)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html)
 and jQuery ([\_global\_.jq](https://www.zkoss.org/javadoc/latest/jsdoc/classes/\_global\_.jq.html)).
 
 ## Use domListen\_ and domUnlisten\_
 
-[zk.Widget#domListen_(_global_.DOMElement, _global_.String, zk.Object)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#domListen_(_global_.DOMElement, _global_.String, zk.Object))
+[zk.Widget#domListen_(_global_.DOMElement, _global_.String, zk.Object)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html)
 registers a DOM-level event listener. The registration should be done
 when a widget is bound to DOM elements, i.e., when
-[zk.Widget#bind_(zk.Desktop, zk.Skipper, _global_.Array)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#bind_(zk.Desktop, zk.Skipper, _global_.Array))
+[zk.Widget#bind_(zk.Desktop, zk.Skipper, _global_.Array)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html)
 is called. It is important to un-register by the use of
-[zk.Widget#domUnlisten_(_global_.DOMElement, _global_.String, zk.Object)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#domUnlisten_(_global_.DOMElement, _global_.String, zk.Object))
+[zk.Widget#domUnlisten_(_global_.DOMElement, _global_.String, zk.Object)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html)
 when a widget is un-bound from DOM elements, i.e., when
-[zk.Widget#unbind_(zk.Skipper, _global_.Array)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#unbind_(zk.Skipper, _global_.Array))
+[zk.Widget#unbind_(zk.Skipper, _global_.Array)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html)
 is called. For example,
 
 ```javascript
@@ -48,7 +48,7 @@ _doChange: function (evt) { //event listener
 
 Unlike jQuery's event listener
 ([\_global\_.jq](https://www.zkoss.org/javadoc/latest/jsdoc/classes/\_global\_.jq.html)),
-[zk.Widget#domListen_(_global_.DOMElement, _global_.String, zk.Object)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#domListen_(_global_.DOMElement, _global_.String, zk.Object))
+[zk.Widget#domListen_(_global_.DOMElement, _global_.String, zk.Object)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html)
 will be ignored if the widget is under control of ZK Weaver (a WYSIWYG
 editor), i.e., in the so-called *Design Mode*. In most cases, a widget
 should not register any event listeners when it is under control of ZK

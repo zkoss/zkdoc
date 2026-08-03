@@ -10,7 +10,7 @@ boolean testCurrent(String lang, String country);
 ```
 
 i.e.,
-[org.zkoss.util.Locales#testCurrent(java.lang.String, java.lang.String) ](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/util/Locales.html#testCurrent(java.lang.String, java.lang.String) )
+[org.zkoss.util.Locales#testCurrent(java.lang.String, java.lang.String) ](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/util/Locales.html)
 
 Returns whether the current locale
 ([getCurrentLocale()](/zuml_ref/getcurrentlocale))

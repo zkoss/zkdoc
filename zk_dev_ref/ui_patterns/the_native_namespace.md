@@ -127,7 +127,7 @@ public class TableCreator {
 ```
 
 As shown, the first argument of
-[org.zkoss.zk.ui.HtmlNativeComponent#HtmlNativeComponent(java.lang.String, java.lang.String, java.lang.String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/HtmlNativeComponent.html#HtmlNativeComponent(java.lang.String, java.lang.String, java.lang.String))
+[org.zkoss.zk.ui.HtmlNativeComponent#HtmlNativeComponent(java.lang.String, java.lang.String, java.lang.String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/HtmlNativeComponent.html)
 is the name of tag. The second argument specifies the content that will
 be generated right before the children, if any. The third specifies the
 content after the children, if any. In addition, the setDynamicProperty

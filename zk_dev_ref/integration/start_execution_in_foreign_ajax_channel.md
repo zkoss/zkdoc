@@ -8,7 +8,7 @@ update the browser in JSF's Ajax channel.
 
 Starting an execution in a foreign Ajax channel is straightforward:
 invoke
-[org.zkoss.zkplus.embed.Bridge#start(javax.servlet.ServletContext, javax.servlet.http.HttpServletRequest, javax.servlet.http.HttpServletResponse, org.zkoss.zk.ui.Desktop)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zkplus/embed/Bridge.html#start(javax.servlet.ServletContext, javax.servlet.http.HttpServletRequest, javax.servlet.http.HttpServletResponse, org.zkoss.zk.ui.Desktop)).
+[org.zkoss.zkplus.embed.Bridge#start(javax.servlet.ServletContext, javax.servlet.http.HttpServletRequest, javax.servlet.http.HttpServletResponse, org.zkoss.zk.ui.Desktop)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zkplus/embed/Bridge.html#start(javax.servlet.ServletContext,javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse,org.zkoss.zk.ui.Desktop)).
 Then, you are allowed to access the components, post events and do
 anything you like. At the end, you invoke
 [org.zkoss.zkplus.embed.Bridge#getResult()](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zkplus/embed/Bridge.html#getResult()) to

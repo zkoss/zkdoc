@@ -153,9 +153,9 @@ To instantiate a macro component in Java, you could do the followings.
 1.  Looks up the component definition
     ([org.zkoss.zk.ui.metainfo.ComponentDefinition](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/metainfo/ComponentDefinition.html))
     with the use of
-    [org.zkoss.zk.ui.Page#getComponentDefinition(java.lang.String, boolean)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Page.html#getComponentDefinition(java.lang.String, boolean)).
+    [org.zkoss.zk.ui.Page#getComponentDefinition(java.lang.String, boolean)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Page.html#getComponentDefinition(java.lang.String,boolean)).
 2.  Invokes
-    [org.zkoss.zk.ui.metainfo.ComponentDefinition#newInstance(org.zkoss.zk.ui.Page, java.lang.String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/metainfo/ComponentDefinition.html#newInstance(org.zkoss.zk.ui.Page, java.lang.String))
+    [org.zkoss.zk.ui.metainfo.ComponentDefinition#newInstance(org.zkoss.zk.ui.Page, java.lang.String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/metainfo/ComponentDefinition.html#newInstance(org.zkoss.zk.ui.Page,java.lang.String))
     to instantiate the component.
 3.  Invokes
     [org.zkoss.zk.ui.Component#setParent(org.zkoss.zk.ui.Component)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Component.html#setParent(org.zkoss.zk.ui.Component))
@@ -164,7 +164,7 @@ To instantiate a macro component in Java, you could do the followings.
     [org.zkoss.zk.ui.Component#applyProperties()](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Component.html#applyProperties())
     to apply the initial properties defined in the component definition.
 5.  Invokes
-    [org.zkoss.zk.ui.ext.DynamicPropertied#setDynamicProperty(java.lang.String, java.lang.Object)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/ext/DynamicPropertied.html#setDynamicProperty(java.lang.String, java.lang.Object))
+    [org.zkoss.zk.ui.ext.DynamicPropertied#setDynamicProperty(java.lang.String, java.lang.Object)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/ext/DynamicPropertied.html#setDynamicProperty(java.lang.String,java.lang.Object))
     to assign any properties you want.
 6.  Finally, invokes
     [org.zkoss.zk.ui.ext.AfterCompose#afterCompose()](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/ext/AfterCompose.html#afterCompose())

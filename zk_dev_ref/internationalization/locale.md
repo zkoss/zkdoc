@@ -16,7 +16,7 @@ profiles in the server.
 
 # Current Locale
 
-[Locales.getCurrent()](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/util/Locales.html#getCurrent--)
+[Locales.getCurrent()](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/util/Locales.html#getCurrent())
 returns the current locale that ZK detected in the below precedence.
 
 # The Decision Sequence of Locale
@@ -55,7 +55,7 @@ following in `WEB-INF/zk.xml`:
 ```
 
 Alternatively, if you prefer to specify it in Java, you could invoke
-[org.zkoss.lang.Library#setProperty(java.lang.String, java.lang.String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/lang/Library.html#setProperty(java.lang.String, java.lang.String)).
+[org.zkoss.lang.Library#setProperty(java.lang.String, java.lang.String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/lang/Library.html#setProperty(java.lang.String,java.lang.String)).
 Furthermore, to avoid typos, you could use
 [org.zkoss.web.Attributes#PREFERRED_LOCALE](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/web/Attributes.html#PREFERRED_LOCALE) as
 follows.

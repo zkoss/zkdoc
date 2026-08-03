@@ -13,15 +13,15 @@ Default: `false`
 
 Specifies whether to sort the model when the following cases:
 
-- [org.zkoss.zul.Tree#setModel (TreeModel)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Tree.html#setModel (TreeModel))is
+- [org.zkoss.zul.Tree#setModel (TreeModel)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Tree.html)is
   called and
-  [org.zkoss.zul.Treecol#setSortDirection(String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Treecol.html#setSortDirection(String))
+  [org.zkoss.zul.Treecol#setSortDirection(String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Treecol.html#setSortDirection(java.lang.String))
   is set.
-- [org.zkoss.zul.Treecol#setSortDirection(String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Treecol.html#setSortDirection(String))
+- [org.zkoss.zul.Treecol#setSortDirection(String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Treecol.html#setSortDirection(java.lang.String))
   is called.
 - Model receives `org.zkoss.zul.event.TreeDataEvent`
   and
-  [org.zkoss.zul.Treecol#setSortDirection(String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Treecol.html#setSortDirection(String))
+  [org.zkoss.zul.Treecol#setSortDirection(String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Treecol.html#setSortDirection(java.lang.String))
   is set.
 
 If you want to ignore sorting when receiving

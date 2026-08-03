@@ -50,7 +50,7 @@ Messagebox.show("Something is changed. Are you sure?",
 ```
 
 The invocation of
-[org.zkoss.zul.Messagebox#show(java.lang.String, java.lang.String, int, java.lang.String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Messagebox.html#show(java.lang.String, java.lang.String, int, java.lang.String))
+[org.zkoss.zul.Messagebox#show(java.lang.String, java.lang.String, int, java.lang.String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Messagebox.html#show(java.lang.String,java.lang.String,int,java.lang.String))
 will return immediately after the invocation[^2]. Then, if the user
 clicks a button, the event listener will be invoked. You could examine
 the event name to know which button is clicked. If the user clicked the
@@ -87,7 +87,7 @@ Messagebox.show("Something is changed. Are you sure?",
 {% include supported-since.html version="6.0.0" %}
 
 If you'd like to assign the order, you could use
-[org.zkoss.zul.Messagebox#show(java.lang.String, org.zkoss.zul.Messagebox.Button[], org.zkoss.zk.ui.event.EventListener listener)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Messagebox.html#show(java.lang.String, org.zkoss.zul.Messagebox.Button[], org.zkoss.zk.ui.event.EventListener listener))
+[org.zkoss.zul.Messagebox#show(java.lang.String, org.zkoss.zul.Messagebox.Button[], org.zkoss.zk.ui.event.EventListener listener)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Messagebox.html#show(java.lang.String,org.zkoss.zul.Messagebox.Button[],org.zkoss.zk.ui.event.EventListener))
 as follows.
 
 ```java
@@ -167,7 +167,7 @@ To implement a custom template, please take a look at [the default template](htt
 {% include supported-since.html version="6.0.0" %}
 
 The `params` argument in
-[org.zkoss.zul.Messagebox#show(java.lang.String, java.lang.String, org.zkoss.zul.Messagebox.Button[], java.lang.String[], java.lang.String, org.zkoss.zul.Messagebox.Button, org.zkoss.zk.ui.event.EventListener, java.util.Map)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Messagebox.html#show(java.lang.String, java.lang.String, org.zkoss.zul.Messagebox.Button[], java.lang.String[], java.lang.String, org.zkoss.zul.Messagebox.Button, org.zkoss.zk.ui.event.EventListener, java.util.Map))
+[org.zkoss.zul.Messagebox#show(java.lang.String, java.lang.String, org.zkoss.zul.Messagebox.Button[], java.lang.String[], java.lang.String, org.zkoss.zul.Messagebox.Button, org.zkoss.zk.ui.event.EventListener, java.util.Map)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Messagebox.html#show(java.lang.String,java.lang.String,org.zkoss.zul.Messagebox.Button[],java.lang.String[],java.lang.String,org.zkoss.zul.Messagebox.Button,org.zkoss.zk.ui.event.EventListener,java.util.Map))
 allows you to customize a message dialog further. For example, you could
 make the dialog wider with the parameter called `width` as shown below.
 
@@ -209,7 +209,7 @@ Messagebox.show("It's a customized style message box.",
 {% include supported-since.html version="6.5.1" %}
 
 If you'd like to show a non-buttons dialog, you could use
-[org.zkoss.zul.Messagebox#show(java.lang.String, org.zkoss.zul.Messagebox.Button[], org.zkoss.zk.ui.event.EventListener listener)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Messagebox.html#show(java.lang.String, org.zkoss.zul.Messagebox.Button[], org.zkoss.zk.ui.event.EventListener listener))
+[org.zkoss.zul.Messagebox#show(java.lang.String, org.zkoss.zul.Messagebox.Button[], org.zkoss.zk.ui.event.EventListener listener)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Messagebox.html#show(java.lang.String,org.zkoss.zul.Messagebox.Button[],org.zkoss.zk.ui.event.EventListener))
 with an empty array as follows.
 
 ```java

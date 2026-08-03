@@ -14,7 +14,7 @@ description: "org.zkoss.zul.grid.initRodSize: Specifies the number of rows rende
 
 Specifies the number of rows rendered when the Grid first render. It is
 used only for live data
-([org.zkoss.zul.Grid#setModel(ListModel)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Grid.html#setModel(ListModel))) but
+([org.zkoss.zul.Grid#setModel(ListModel)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Grid.html)) but
 not paging
 ([org.zkoss.zul.Grid#getPagingChild()](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Grid.html#getPagingChild())).
 

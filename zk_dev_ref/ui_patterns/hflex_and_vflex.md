@@ -167,7 +167,7 @@ borderlayout, in this example, is determined by the height of its west
 child region.
 
 Also notice that the flex property
-([org.zkoss.zul.LayoutRegion#setFlex(boolean)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/LayoutRegion.html#setFlex(boolean)))
+([org.zkoss.zul.LayoutRegion#setFlex(boolean)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/LayoutRegion.html))
 is unique to borderlayout
 ([north]({{site.baseurl}}/zk_component_ref/north)
 and others). Don't confuse it with hflex or vflex.

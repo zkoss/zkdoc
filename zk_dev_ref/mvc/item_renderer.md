@@ -8,9 +8,9 @@ renderers will directly wrap your data into an HTML snippet. Hence if your
 model data contains
 [those characters that need to be escaped](https://www.w3.org/International/questions/qa-escapes#use)
 like `<`, `>`, `&`, you must escape them. You can call ZK's
-[XMLs.escapeXML()](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/xml/XMLs.html#escapeXML-java.lang.String-)
+[XMLs.escapeXML()](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/xml/XMLs.html#escapeXML(java.lang.String))
 or
-[Strings.escapeJavaScript()](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/lang/Strings.html#escapeJavaScript-java.lang.String-).
+[Strings.escapeJavaScript()](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/lang/Strings.html#escapeJavaScript(java.lang.String)).
 
 Implementing your own
 ([org.zkoss.zul.ItemRenderer](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/ItemRenderer.html))

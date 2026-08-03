@@ -322,7 +322,7 @@ public class MyComposer<T extends Component> extends SelectorComposer<T> {
 ```
 
 For involving the life cycle, you could override
-[org.zkoss.zk.ui.util.ComposerExt#doBeforeCompose(org.zkoss.zk.ui.Page, org.zkoss.zk.ui.Component, org.zkoss.zk.ui.metainfo.ComponentInfo)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/util/ComposerExt.html#doBeforeCompose(org.zkoss.zk.ui.Page, org.zkoss.zk.ui.Component, org.zkoss.zk.ui.metainfo.ComponentInfo))
+[org.zkoss.zk.ui.util.ComposerExt#doBeforeCompose(org.zkoss.zk.ui.Page, org.zkoss.zk.ui.Component, org.zkoss.zk.ui.metainfo.ComponentInfo)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/util/ComposerExt.html#doBeforeCompose(org.zkoss.zk.ui.Page,org.zkoss.zk.ui.Component,org.zkoss.zk.ui.metainfo.ComponentInfo))
 and/or
 [org.zkoss.zk.ui.util.ComposerExt#doBeforeComposeChildren(T)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/util/ComposerExt.html#doBeforeComposeChildren(T)).
 
@@ -446,7 +446,7 @@ called only for root components.
 | 5.0.8   | June, 2011 | [org.zkoss.zk.ui.util.GenericAutowireComposer](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/util/GenericAutowireComposer.html) and its derives allow developers to specify a custom name by use of a component attribute called `composerName`. |
 
 [^1]: It can be done by invoking
-    [org.zkoss.zk.ui.Component#setAttribute(java.lang.String, java.lang.Object)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Component.html#setAttribute(java.lang.String, java.lang.Object)),
+    [org.zkoss.zk.ui.Component#setAttribute(java.lang.String, java.lang.Object)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Component.html#setAttribute(java.lang.String,java.lang.Object)),
     because the component's attribute can be referenced directly in EL
     expressions. Notice that if you want to reference it in EL
     expressions, you'd set the attribute in

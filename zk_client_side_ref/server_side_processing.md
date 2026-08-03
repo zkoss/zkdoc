@@ -7,15 +7,15 @@ converted to an AU request and then sent to the server. When the event
 arrives at the server, it is converted to be an instance of
 [org.zkoss.zk.au.AuRequest](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/au/AuRequest.html)), and then pass to the
 desktop for serving by invoking
-[org.zkoss.zk.ui.sys.DesktopCtrl#service(org.zkoss.zk.au.AuRequest, boolean)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/sys/DesktopCtrl.html#service(org.zkoss.zk.au.AuRequest, boolean)).
+[org.zkoss.zk.ui.sys.DesktopCtrl#service(org.zkoss.zk.au.AuRequest, boolean)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/sys/DesktopCtrl.html#service(org.zkoss.zk.au.AuRequest,boolean)).
 If the request is targeting a component, the component's
-[org.zkoss.zk.ui.sys.ComponentCtrl#service(org.zkoss.zk.au.AuRequest, boolean)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/sys/ComponentCtrl.html#service(org.zkoss.zk.au.AuRequest, boolean))
+[org.zkoss.zk.ui.sys.ComponentCtrl#service(org.zkoss.zk.au.AuRequest, boolean)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/sys/ComponentCtrl.html#service(org.zkoss.zk.au.AuRequest,boolean))
 will then be called to serve it.
 
 ## Component State Synchronization
 
 Thus, if you implement a component, you could override
-[org.zkoss.zk.ui.sys.ComponentCtrl#service(org.zkoss.zk.au.AuRequest, boolean)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/sys/ComponentCtrl.html#service(org.zkoss.zk.au.AuRequest, boolean))
+[org.zkoss.zk.ui.sys.ComponentCtrl#service(org.zkoss.zk.au.AuRequest, boolean)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/sys/ComponentCtrl.html#service(org.zkoss.zk.au.AuRequest,boolean))
 to handle it.
 
 Here is an example (from [org.zkoss.zul.Radio](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Radio.html)):
@@ -99,7 +99,7 @@ a widget event ([zk.Event](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk
 sent to the server, only if *the server needs it*.
 
 To declare an event that a server *might* need it, you have to invoke
-[org.zkoss.zk.ui.AbstractComponent#addClientEvent(java.lang.Class, java.lang.String, int)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/AbstractComponent.html#addClientEvent(java.lang.Class, java.lang.String, int)).
+[org.zkoss.zk.ui.AbstractComponent#addClientEvent(java.lang.Class, java.lang.String, int)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/AbstractComponent.html#addClientEvent(java.lang.Class,java.lang.String,int)).
 It is a static method and usually called in a static clause as shown
 below.
 
@@ -143,7 +143,7 @@ if it does not have any non-deferrable event listener at the server[^1].
 
 ## Force Event to Send Back
 
-[org.zkoss.zk.ui.AbstractComponent#addClientEvent(java.lang.Class, java.lang.String, int)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/AbstractComponent.html#addClientEvent(java.lang.Class, java.lang.String, int))
+[org.zkoss.zk.ui.AbstractComponent#addClientEvent(java.lang.Class, java.lang.String, int)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/AbstractComponent.html#addClientEvent(java.lang.Class,java.lang.String,int))
 is usually used by a component developer since the first argument must
 be the component's class. For application developers, it is more
 straightforward by specifying the `toServer` option in

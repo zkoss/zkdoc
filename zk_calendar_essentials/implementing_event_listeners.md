@@ -8,22 +8,22 @@ ZK supports to add an event listener on zul or in Java, please refer to
 
 The ZK Calendar will fire events below:
 
-## [CalendarsEvent.ON_ITEM_CREATE](https://www.zkoss.org/javadoc/latest/zkcal/org/zkoss/calendar/event/CalendarsEvent.html#ON_ITEM_CREATE)
+## [CalendarsEvent.ON_ITEM_CREATE](https://www.zkoss.org/javadoc/latest/zkcal/org/zkoss/calendar/event/CalendarsEvent.html)
 
 This event is triggered when a user clicks an empty cell in the time
 cell.
 
 ![ center](images/onitemcreate.gif) Event name in 2.1:
-[ON_EVENT_CREATE (onEventCreate)](https://www.zkoss.org/javadoc/zkcal/2.1.5/org/zkoss/calendar/event/CalendarsEvent.html#ON_EVENT_CREATE)
+[ON_EVENT_CREATE (onEventCreate)](https://www.zkoss.org/javadoc/zkcal/2.1.5/org/zkoss/calendar/event/CalendarsEvent.html)
 
-## [CalendarsEvent.ON_ITEM_EDIT](https://www.zkoss.org/javadoc/latest/zkcal/org/zkoss/calendar/event/CalendarsEvent.html#ON_ITEM_EDIT)
+## [CalendarsEvent.ON_ITEM_EDIT](https://www.zkoss.org/javadoc/latest/zkcal/org/zkoss/calendar/event/CalendarsEvent.html)
 
 This event is triggered when a user clicks on an existing calendar item.
 
 ![Onitemedit](/zk_calendar_essentials/images/onitemedit.gif) Event name in 2.1:
-[ON_EVENT_EDIT(onEventEdit)](https://www.zkoss.org/javadoc/zkcal/2.1.5/org/zkoss/calendar/event/CalendarsEvent.html#ON_EVENT_EDIT)
+[ON_EVENT_EDIT(onEventEdit)](https://www.zkoss.org/javadoc/zkcal/2.1.5/org/zkoss/calendar/event/CalendarsEvent.html)
 
-## [CalendarsEvent.ON_ITEM_UPDATE](https://www.zkoss.org/javadoc/latest/zkcal/org/zkoss/calendar/event/CalendarsEvent.html#ON_ITEM_UPDATE)
+## [CalendarsEvent.ON_ITEM_UPDATE](https://www.zkoss.org/javadoc/latest/zkcal/org/zkoss/calendar/event/CalendarsEvent.html)
 
 This event is triggered when a user drags to change a calendar item's
 time span or drags to move the item to a different date.
@@ -33,9 +33,9 @@ time span or drags to move the item to a different date.
 ![Onitemupdate2](/zk_calendar_essentials/images/onitemupdate2.gif)
 
 Event name in 2.1:
-[`ON_EVENT_UPDATE(onEventUpdate)`](https://www.zkoss.org/javadoc/zkcal/2.1.5/org/zkoss/calendar/event/CalendarsEvent.html#ON_EVENT_UPDATE)
+[`ON_EVENT_UPDATE(onEventUpdate)`](https://www.zkoss.org/javadoc/zkcal/2.1.5/org/zkoss/calendar/event/CalendarsEvent.html)
 
-## [CalendarsEvent.ON_ITEM_TOOLTIP](https://www.zkoss.org/javadoc/latest/zkcal/org/zkoss/calendar/event/CalendarsEvent.html#ON_ITEM_TOOLTIP)
+## [CalendarsEvent.ON_ITEM_TOOLTIP](https://www.zkoss.org/javadoc/latest/zkcal/org/zkoss/calendar/event/CalendarsEvent.html)
 
 It's fired when you hover a mouse on a calendar item. Listen to this
 event to show a tooltip for an item.
@@ -49,7 +49,7 @@ event to show a tooltip for an item.
     }
 ```
 
-## [CalendarsEvent.ON_WEEK_CLICK](https://www.zkoss.org/javadoc/latest/zkcal/org/zkoss/calendar/event/CalendarsEvent.html#ON_WEEK_CLICK)
+## [CalendarsEvent.ON_WEEK_CLICK](https://www.zkoss.org/javadoc/latest/zkcal/org/zkoss/calendar/event/CalendarsEvent.html)
 
 Calendars fires this event when you click the week number of the year on
 the left-hand side when you set [ weekOfYear="true"]({{site.baseurl}}/zk_calendar_essentials/component_attributes#weekOfYear).
@@ -58,7 +58,7 @@ the left-hand side when you set [ weekOfYear="true"]({{site.baseurl}}/zk_calenda
 
 An Event object is passed to your event listener.
 
-## [CalendarsEvent.ON_DAY_CLICK](https://www.zkoss.org/javadoc/latest/zkcal/org/zkoss/calendar/event/CalendarsEvent.html#ON_DAY_CLICK)
+## [CalendarsEvent.ON_DAY_CLICK](https://www.zkoss.org/javadoc/latest/zkcal/org/zkoss/calendar/event/CalendarsEvent.html)
 
 Calendars fires this event when you click when a user clicks on the date
 texts (TUE 10/3) on the top of the component.

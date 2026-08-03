@@ -175,7 +175,7 @@ deprecated because designs are changed.
 ## Autopaging
 
 When using the paging mold and vflex, you could also turn on autopaging
-([org.zkoss.zul.Tree#setAutopaging( boolean)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Tree.html#setAutopaging( boolean)))
+([org.zkoss.zul.Tree#setAutopaging( boolean)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Tree.html))
 such that the page size will be adjusted automatically based on the
 available space. {% include supported-since.html version="5.0.2" %}
 
@@ -699,7 +699,7 @@ might have. If you want to have the minimal width (that fit the
 content), you could specify `hflex="min"` at the column (not the tree).
 
 However, the tree has a special mode called sized-by-content
-([org.zkoss.zul.Tree#setSizedByContent(boolean)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Tree.html#setSizedByContent(boolean))).
+([org.zkoss.zul.Tree#setSizedByContent(boolean)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Tree.html)).
 By specifying it to true, the column width will be adjusted
 automatically. However, it is controlled by the browser, so you have no
 100% control of it. For example, if a user resized a column, the final
@@ -917,15 +917,15 @@ turned off, right clicking on an item will change its selection state.
 {% include supported-since.html version="5.0.7" %} It specifies whether to sort the model
 when the following cases:
 
-- [org.zkoss.zul.Tree#setModel (TreeModel)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Tree.html#setModel (TreeModel))is
+- [org.zkoss.zul.Tree#setModel (TreeModel)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Tree.html)is
   called and
-  [org.zkoss.zul.Treecol#setSortDirection(String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Treecol.html#setSortDirection(String))
+  [org.zkoss.zul.Treecol#setSortDirection(String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Treecol.html#setSortDirection(java.lang.String))
   is set.
-- [org.zkoss.zul.Treecol#setSortDirection(String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Treecol.html#setSortDirection(String))
+- [org.zkoss.zul.Treecol#setSortDirection(String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Treecol.html#setSortDirection(java.lang.String))
   is called.
 - Model receives [org.zkoss.zul.event.TreeDataEvent](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/event/TreeDataEvent.html)
   and
-  [org.zkoss.zul.Treecol#setSortDirection(String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Treecol.html#setSortDirection(String))
+  [org.zkoss.zul.Treecol#setSortDirection(String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Treecol.html#setSortDirection(java.lang.String))
   is set.
 
 If you want to ignore sort when receiving
@@ -949,7 +949,7 @@ component.
 | `onSelect` | [org.zkoss.zk.ui.event.SelectEvent](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/event/SelectEvent.html) | Notifies one that the user has selected a new item in the tree. |
 | `onFocus` | [org.zkoss.zk.ui.event.Event](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/event/Event.html) | Denotes when a component gets the focus. Remember event listeners execute at the server, so the focus at the client might be changed when the event listener for onFocus got executed. |
 | `onBlur` | [org.zkoss.zk.ui.event.Event](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/event/Event.html) | Denotes when a component loses the focus. Remember event listeners execute at the server, so the focus at the client might be changed when the event listener for onBlur got executed. |
-| `onPageSize` | [org.zkoss.zul.event.PageSizeEvent](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/event/PageSizeEvent.html) | Notifies the paging size has been changed when the autopaging ([org.zkoss.zul.Tree#setAutopaging(boolean)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Tree.html#setAutopaging(boolean))) is enabled and user changed the size of the content. |
+| `onPageSize` | [org.zkoss.zul.event.PageSizeEvent](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/event/PageSizeEvent.html) | Notifies the paging size has been changed when the autopaging ([org.zkoss.zul.Tree#setAutopaging(boolean)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Tree.html)) is enabled and user changed the size of the content. |
 | `onRender` | [org.zkoss.zul.event.RenderEvent](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/event/RenderEvent.html) | Notifies the tree that a set of items needs to be rendered. Fired as a client AU request; carries the set of `Treeitem` instances that require rendering. |
 | `onInnerWidth` | [org.zkoss.zk.ui.event.Event](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/event/Event.html) | Notifies the server that the browser has updated the inner width of the tree's content area. The server-side `innerWidth` field is updated accordingly. |
 | `onScrollPos` | [org.zkoss.zk.ui.event.Event](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/event/Event.html) | Notifies the server of the current scroll position (top/left offsets) of the tree's content area. The server stores these values to restore scroll position after updates. |

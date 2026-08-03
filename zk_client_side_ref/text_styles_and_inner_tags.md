@@ -8,9 +8,9 @@ tags.
 # Issue
 
 In general, the styles
-([zk.Widget#setStyle(_global_.String)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#setStyle(_global_.String)))
+([zk.Widget#setStyle(_global_.String)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#setStyle))
 are generated directly to the outer DOM element by the use of
-[zk.Widget#domAttrs_(_global_.Map)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#domAttrs_(_global_.Map)).
+[zk.Widget#domAttrs_(_global_.Map)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html).
 
 However, for some DOM structure, the text-related styles must be
 specified in some of the inner tags that contain the text. Otherwise, it
@@ -34,7 +34,7 @@ out.push('<label', this.domTextStyleAttr_(), '>',...);
 ```
 
 Second, override
-[zk.Widget#getTextNode_()](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#getTextNode_())
+[zk.Widget#getTextNode_()](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html)
 to return the DOM element that embeds the text.
 
 ```javascript

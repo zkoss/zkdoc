@@ -175,7 +175,7 @@ ID generator can handle it well.
 However, if you use a customized
 [org.zkoss.zk.ui.sys.IdGenerator](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/sys/IdGenerator.html), you
 have to generate component's UUID
-([org.zkoss.zk.ui.sys.IdGenerator#nextComponentUuid(org.zkoss.zk.ui.Desktop, org.zkoss.zk.ui.Component)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/sys/IdGenerator.html#nextComponentUuid(org.zkoss.zk.ui.Desktop, org.zkoss.zk.ui.Component)))
+([org.zkoss.zk.ui.sys.IdGenerator#nextComponentUuid(org.zkoss.zk.ui.Desktop, org.zkoss.zk.ui.Component)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/sys/IdGenerator.html))
 correctly. A typical trick is to encode desktop's ID as part of
 component's UUID.
 

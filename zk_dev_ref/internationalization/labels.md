@@ -171,7 +171,7 @@ fullname.format=full name is {0}
 - We assume `fullname` is a string array (such as
   `new String[] {"Jimmy", "Shiau"}`).
 
-[org.zkoss.util.resource.Labels#getLabel(java.lang.String, java.lang.Object[])](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/util/resource/Labels.html#getLabel(java.lang.String, java.lang.Object[]))
+[org.zkoss.util.resource.Labels#getLabel(java.lang.String, java.lang.Object[])](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/util/resource/Labels.html#getLabel(java.lang.String,java.lang.Object[]))
 assumes the content is a valid pattern accepted by
 [MessageFormat](http://download.oracle.com/javase/6/docs/api/java/text/MessageFormat.html),
 such as `"{1}, {0}"`.
@@ -184,7 +184,7 @@ single quotes" according to
 
 To access labels in Java code (including zscript), you could use
 [org.zkoss.util.resource.Labels#getLabel(java.lang.String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/util/resource/Labels.html#getLabel(java.lang.String)),
-[org.zkoss.util.resource.Labels#getLabel(java.lang.String, java.lang.Object[])](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/util/resource/Labels.html#getLabel(java.lang.String, java.lang.Object[]))
+[org.zkoss.util.resource.Labels#getLabel(java.lang.String, java.lang.Object[])](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/util/resource/Labels.html#getLabel(java.lang.String,java.lang.Object[]))
 and others.
 
 ```java
@@ -193,7 +193,7 @@ String username = Labels.getLabel("username");
 
 Here is a more complex example. Let us assume we want to generate a full
 name based on the Locale, then we could use
-[org.zkoss.util.resource.Labels#getLabel(java.lang.String, java.lang.Object[])](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/util/resource/Labels.html#getLabel(java.lang.String, java.lang.Object[]))
+[org.zkoss.util.resource.Labels#getLabel(java.lang.String, java.lang.Object[])](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/util/resource/Labels.html#getLabel(java.lang.String,java.lang.Object[]))
 to generate concatenated messages as follows.
 
 ```java
@@ -202,7 +202,7 @@ public String getFullName(String firstName, String lastName) {
 }
 ```
 
-[org.zkoss.util.resource.Labels#getLabel(java.lang.String, java.lang.Object[])](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/util/resource/Labels.html#getLabel(java.lang.String, java.lang.Object[]))
+[org.zkoss.util.resource.Labels#getLabel(java.lang.String, java.lang.Object[])](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/util/resource/Labels.html#getLabel(java.lang.String,java.lang.Object[]))
 assumes the content is a valid pattern accepted by
 [MessageFormat](http://download.oracle.com/javase/6/docs/api/java/text/MessageFormat.html),
 such as `"{1}, {0}"`.

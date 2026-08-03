@@ -43,7 +43,7 @@ The following minimal example shows `<anchornav>` watching the full-page scroll.
 </zk>
 ```
 
-The `$sec1` notation is a ZK widget selector that resolves to the widget whose component ID is `sec1`. See [Widget selector](https://www.zkoss.org/javadoc/latest/jsdoc/zk/Widget.html#Z:Z:D-zk.Object-_global_.Map-) for the full selector syntax.
+The `$sec1` notation is a ZK widget selector that resolves to the widget whose component ID is `sec1`. See [Widget selector](https://www.zkoss.org/javadoc/latest/jsdoc/zk/Widget.html) for the full selector syntax.
 
 # Scroll a Page
 
@@ -73,7 +73,7 @@ By default, the Anchornav will watch the scroll position of a page.
 ```
 
 - Line 4~6: `$win1` is an ID selector which means the widget of the
-  component whose ID is `win1`. Please see [Widget selector](https://www.zkoss.org/javadoc/latest/jsdoc/zk/Widget.html#Z:Z:D-zk.Object-_global_.Map-)
+  component whose ID is `win1`. Please see [Widget selector](https://www.zkoss.org/javadoc/latest/jsdoc/zk/Widget.html)
   for details.
 
 A or Button components can be used as anchor links, and targets are

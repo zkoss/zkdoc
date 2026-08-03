@@ -152,16 +152,16 @@ provide the option to retrieve the user input value as:
 
 - [LocalDate](https://docs.oracle.com/javase/8/docs/api/java/time/LocalDate.html)
   with
-  [DateTimeFormatInputElement#getValueInLocalDate](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/impl/DateTimeFormatInputElement.html#getValueInLocalDate--)
+  [DateTimeFormatInputElement#getValueInLocalDate](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/impl/DateTimeFormatInputElement.html#getValueInLocalDate())
 - [LocalTime](https://docs.oracle.com/javase/8/docs/api/java/time/LocalTime.html)
   with
-  [DateTimeFormatInputElement#getValueInLocalTime](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/impl/DateTimeFormatInputElement.html#getValueInLocalTime--)
+  [DateTimeFormatInputElement#getValueInLocalTime](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/impl/DateTimeFormatInputElement.html#getValueInLocalTime())
 - [LocalDateTime](https://docs.oracle.com/javase/8/docs/api/java/time/LocalDateTime.html)
   with
-  [DateTimeFormatInputElement#getValueInLocalDateTime](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/impl/DateTimeFormatInputElement.html#getValueInLocalDateTime--)
+  [DateTimeFormatInputElement#getValueInLocalDateTime](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/impl/DateTimeFormatInputElement.html#getValueInLocalDateTime())
 - [ZonedDateTime](https://docs.oracle.com/javase/8/docs/api/java/time/ZonedDateTime.html)
   with
-  [DateTimeFormatInputElement#getValueInZonedDateTime](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/impl/DateTimeFormatInputElement.html#getValueInZonedDateTime--)
+  [DateTimeFormatInputElement#getValueInZonedDateTime](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/impl/DateTimeFormatInputElement.html#getValueInZonedDateTime())
 
 Important note: These values should not be considered reliable options
 to compare two points in time. Of these 4 options, only ZonedDateTime

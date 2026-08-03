@@ -142,4 +142,4 @@ and configure the custom ThemeResolver in **WEB-INF/zk.xml**.
 To access the current theme resolver, please refer to
 [org.zkoss.web.fn.ThemeFns#getThemeResolver()](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/web/fn/ThemeFns.html#getThemeResolver())
 and
-[org.zkoss.web.fn.ThemeFns#setThemeResolver(org.zkoss.web.theme.ThemeRegistry)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/web/fn/ThemeFns.html#setThemeResolver(org.zkoss.web.theme.ThemeRegistry)).
+[org.zkoss.web.fn.ThemeFns#setThemeResolver(org.zkoss.web.theme.ThemeRegistry)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/web/fn/ThemeFns.html#setThemeResolver(org.zkoss.web.theme.ThemeResolver)).

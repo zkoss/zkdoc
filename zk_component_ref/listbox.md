@@ -180,7 +180,7 @@ details.
 ## Autopaging
 
 When using the paging mold and vflex, you can also turn on autopaging
-([org.zkoss.zul.Listbox#setAutopaging(boolean)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Listbox.html#setAutopaging(boolean)))
+([org.zkoss.zul.Listbox#setAutopaging(boolean)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Listbox.html))
 such that Listbox will determine the page size automatically based on
 the available height.
 
@@ -835,7 +835,7 @@ model changes.
 
 When a Listbox is scrollable, if you want to scroll a Listitem out of
 the visible area into the current view (visible area), you can call
-[scrollToIndex()](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Listbox.html#scrollToIndex-int-).
+[scrollToIndex()](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Listbox.html#scrollToIndex(int)).
 
 # Columns Menu
 
@@ -1535,14 +1535,14 @@ will be in effect for the whole application.)
 
 Specifies whether to sort the model when the following cases:
 
-- [org.zkoss.zul.Listbox#setModel(ListModel)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Listbox.html#setModel(ListModel))
+- [org.zkoss.zul.Listbox#setModel(ListModel)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Listbox.html)
   is called and
-  [org.zkoss.zul.Listheader#setSortDirection(String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Listheader.html#setSortDirection(String))
+  [org.zkoss.zul.Listheader#setSortDirection(String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Listheader.html#setSortDirection(java.lang.String))
   is set.
-- [org.zkoss.zul.Listheader#setSortDirection(String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Listheader.html#setSortDirection(String))
+- [org.zkoss.zul.Listheader#setSortDirection(String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Listheader.html#setSortDirection(java.lang.String))
   is called.
 - Model receives [org.zkoss.zul.event.ListDataEvent](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/event/ListDataEvent.html)and
-  [org.zkoss.zul.Listheader#setSortDirection(String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Listheader.html#setSortDirection(String))
+  [org.zkoss.zul.Listheader#setSortDirection(String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Listheader.html#setSortDirection(java.lang.String))
   is set.
 
 If you want to ignore sort when receiving
@@ -1566,7 +1566,7 @@ information, please refer to [ZK Developer's Reference: Performance Tips]({{site
 
 It specifies the number of items to preload when receiving the rendering
 request from the client. It is used only if live data
-([org.zkoss.zul.Listbox#setModel(ListModel)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Listbox.html#setModel(ListModel)))
+([org.zkoss.zul.Listbox#setModel(ListModel)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Listbox.html))
 and not paging
 ([org.zkoss.zul.Listbox#getPagingChild()](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Listbox.html#getPagingChild())).
 
@@ -1579,7 +1579,7 @@ and not paging
 
 Specifies the number of items rendered when the Listbox first render. It
 is used only if live data
-([org.zkoss.zul.Listbox#setModel(ListModel)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Listbox.html#setModel(ListModel)))
+([org.zkoss.zul.Listbox#setModel(ListModel)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Listbox.html))
 and not paging
 ([org.zkoss.zul.Listbox#getPagingChild()](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Listbox.html#getPagingChild())).
 
@@ -1600,7 +1600,7 @@ component.
 | `onSelect` | [org.zkoss.zk.ui.event.SelectEvent](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/event/SelectEvent.html) | Notifies one that the user has selected or deselected an item in the listbox. |
 | `onFocus` | [org.zkoss.zk.ui.event.Event](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/event/Event.html) | Denotes when a component gets the focus. Remember event listeners execute at the server, so the focus at the client might be changed when the event listener for onFocus got executed. |
 | `onBlur` | [org.zkoss.zk.ui.event.Event](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/event/Event.html) | Denotes when a component loses the focus. Remember event listeners execute at the server, so the focus at the client might be changed when the event listener for onBlur got executed. |
-| `onPageSize` | [org.zkoss.zul.event.PageSizeEvent](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/event/PageSizeEvent.html) | Notifies the paging size has been changed when the autopaging ([org.zkoss.zul.Listbox#setAutopaging(boolean)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Listbox.html#setAutopaging(boolean))) is enabled and user changed the size of the content. |
+| `onPageSize` | [org.zkoss.zul.event.PageSizeEvent](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/event/PageSizeEvent.html) | Notifies the paging size has been changed when the autopaging ([org.zkoss.zul.Listbox#setAutopaging(boolean)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Listbox.html)) is enabled and user changed the size of the content. |
 | `onCheckSelectAll` | [org.zkoss.zk.ui.event.CheckEvent](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/event/CheckEvent.html) | (Since 6.5.6) Notifies the checkbox on a listheader is checked to select all checkable items. |
 | `onRender` | [org.zkoss.zk.ui.event.Event](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/event/Event.html) | An AU request sent by the client to ask the server to render list items that are currently in the visible viewport (used internally for ROD; no associated event data). |
 | `onInnerWidth` | [org.zkoss.zk.ui.event.Event](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/event/Event.html) | Fired when the user resizes the inner width of the listbox (e.g. by dragging a column border). Used internally to keep server and client state in sync. |

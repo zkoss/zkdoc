@@ -46,9 +46,9 @@ example, you could specify the following in `WEB-INF/zk.xml`:
 ```
 
 Alternatively, if you prefer to specify it in Java, you could invoke
-[org.zkoss.lang.Library#setProperty(java.lang.String, java.lang.String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/lang/Library.html#setProperty(java.lang.String, java.lang.String)).
+[org.zkoss.lang.Library#setProperty(java.lang.String, java.lang.String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/lang/Library.html#setProperty(java.lang.String,java.lang.String)).
 Furthermore, to avoid typos, you could use
-[org.zkoss.zk.ui.WebApp#setAttribute(java.lang.String, java.lang.Object)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/WebApp.html#setAttribute(java.lang.String, java.lang.Object))
+[org.zkoss.zk.ui.WebApp#setAttribute(java.lang.String, java.lang.Object)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/WebApp.html#setAttribute(java.lang.String,java.lang.Object))
 and
 [org.zkoss.web.Attributes#PREFERRED_FIRST_DAY_OF_WEEK](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/web/Attributes.html#PREFERRED_FIRST_DAY_OF_WEEK)
 as follows.
@@ -58,7 +58,7 @@ webApp.setAttribute(org.zkoss.web.Attributes.PREFERRED_FIRST_DAY_OF_WEEK, java.u
 ```
 
 As shown above, the allowed values of
-[org.zkoss.zk.ui.WebApp#setAttribute(java.lang.String, java.lang.Object)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/WebApp.html#setAttribute(java.lang.String, java.lang.Object))
+[org.zkoss.zk.ui.WebApp#setAttribute(java.lang.String, java.lang.Object)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/WebApp.html#setAttribute(java.lang.String,java.lang.Object))
 include Calendar.SUNDAY, Calendar.MONDAY and so on.
 
 ## Per-user first-day-of-week

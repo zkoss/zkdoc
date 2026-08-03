@@ -12,7 +12,7 @@ description: "org.zkoss.zul.listbox.initRodSize: Specifies the number of items r
 
 Specifies the number of items rendered when the Listbox first render. It
 is used only if live data
-([org.zkoss.zul.Listbox#setModel(ListModel)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Listbox.html#setModel(ListModel)))
+([org.zkoss.zul.Listbox#setModel(ListModel)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Listbox.html))
 and not paging
 ([org.zkoss.zul.Listbox#getPagingChild()](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Listbox.html#getPagingChild())).
 

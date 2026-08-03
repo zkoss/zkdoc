@@ -9,7 +9,7 @@ These utilities provide a bridge between ZK's component-based architecture and t
 [org.zkoss.zk.ui.Executions](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Executions.html)
 
 ## getCurrent
-[Executions.getCurrent()](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Executions.html#getCurrent)
+[Executions.getCurrent()](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Executions.html)
 
 Retrieves the current execution which contains HTTP request/response.
 
@@ -25,7 +25,7 @@ Retrieves the current execution which contains HTTP request/response.
 HttpServletRequest req = (HttpServletRequest)Executions.getCurrent().getNativeRequest();
 ```
 
-[getNativeRequest()](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Execution.html#getNativeRequest)
+[getNativeRequest()](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Execution.html)
 
 # Sessions
 
@@ -33,7 +33,7 @@ HttpServletRequest req = (HttpServletRequest)Executions.getCurrent().getNativeRe
 
 ## Get Current Session
 
-[Sessions.getCurrent()](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Sessions.html#getCurrent)
+[Sessions.getCurrent()](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Sessions.html)
 
 Retrieves the current ZK-wrapped session.
 

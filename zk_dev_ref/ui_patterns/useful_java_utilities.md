@@ -18,14 +18,14 @@ Retrieves the current execution (request/response).
 
 ### createComponents
 
-[Executions.createComponents()](http://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Executions.html#createComponents-java.lang.String-org.zkoss.zk.ui.Component-java.util.Map)
+[Executions.createComponents()](http://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Executions.html)
 
 Creates components defined in another zul file and attaches them to the
 current page.
 
 ### sendRedirect
 
-[Executions.sendRedirect()](http://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Executions.html#sendRedirect-java.lang.String)
+[Executions.sendRedirect()](http://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Executions.html)
 
 Redirects to another URL. If the parameter is left null, it will
 redirect to the current page.
@@ -49,7 +49,7 @@ The Clients class provides a comprehensive set of utility methods for client-sid
 
 ## evalJavaScript
 
-[Clients.evalJavaScript()](http://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/util/Clients.html#evalJavaScript-java.lang.String)
+[Clients.evalJavaScript()](http://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/util/Clients.html)
 
 This method sends an AU Response to execute the given JavaScript on
 client side, which is the standard way of calling JavaScript from server
@@ -68,14 +68,14 @@ is provided.
 
 {% include supported-since.html version="9.5.0" %}
 
-[Clients.focus(Component component)](http://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/util/Clients.html#focus-org.zkoss.zk.ui.Component) for MVC
+[Clients.focus(Component component)](http://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/util/Clients.html) for MVC
 
-[Clients.focus(String selector)](http://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/util/Clients.html#focus-java.lang.String) for MVVM.
+[Clients.focus(String selector)](http://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/util/Clients.html) for MVVM.
 
 Focus the given component or the selector-matched component.
 
 ## Scroll Components Into View
-[Clients.scrollIntoView(Component cmp)](http://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/util/Clients.html#scrollIntoView-org.zkoss.zk.ui.Component)
+[Clients.scrollIntoView(Component cmp)](http://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/util/Clients.html)
 
 Scroll a component into viewport. It scrolls the parent component of the given component, so the given one becomes visible in the view.
 
@@ -88,7 +88,7 @@ Clients.scrollIntoView(myComponent);
 ```
 
 {% include supported-since.html version="9.5.0" %}
-[Clients.scrollIntoView(String selector)](http://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/util/Clients.html#scrollIntoView-java.lang.String)
+[Clients.scrollIntoView(String selector)](http://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/util/Clients.html)
 
 Scrolls the parent of the selector matched component, so the given one
 becomes visible in the view.
@@ -100,8 +100,8 @@ Clients.scrollIntoView(".myField");
 
 ## Show Busy Message / Block Users Interaction
 
-[Clients.showBusy()](http://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/util/Clients.html#showBusy-java.lang.String)
-[Clients.clearBusy()](http://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/util/Clients.html#clearBusy)
+[Clients.showBusy()](http://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/util/Clients.html)
+[Clients.clearBusy()](http://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/util/Clients.html)
 
 Display/dismiss a busy message which can cover a component or the whole
 page. So you can block all interaction to components and let users know
@@ -116,7 +116,7 @@ Clients.showBusy(window, "Waiting for server...");
 ## showNotification
 
 {% include supported-since.html version="6.0.1" %}
-[Clients.showNotification()](http://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/util/Clients.html#showNotification-java.lang.String) {% include supported-since.html version="9.0.0" %} It is
+[Clients.showNotification()](http://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/util/Clients.html) {% include supported-since.html version="9.0.0" %} It is
 advised to use [Notification class](http://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/util/Notification.html) which was introduced in ZK 9 instead.
 
 Shows a notification box, which is dismissed upon left click (like a

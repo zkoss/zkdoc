@@ -37,7 +37,7 @@ be some whitespace shown at the right side of the grid.
 
 If you prefer to make each column's width a bit wider to cover the whole
 grid, you could specify `span="true"` in grid/listbox/tree (such as
-[org.zkoss.zul.Grid#setSpan(java.lang.String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Grid.html#setSpan(java.lang.String))).
+[org.zkoss.zul.Grid#setSpan(java.lang.String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Grid.html)).
 If you want to make a particular column larger to cover the whole grid,
 you could specify a number, such as `span="2"` to expand the third
 column.
@@ -47,7 +47,7 @@ column.
 If you want to make each column as minimal as possible, you could
 specify `hflex="min"` for each column. Alternatively, you could specify
 `sizedByContent="true"` in the grid/listbox/tree
-([org.zkoss.zul.Grid#setSizedByContent(boolean)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Grid.html#setSizedByContent(boolean))).
+([org.zkoss.zul.Grid#setSizedByContent(boolean)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Grid.html)).
 In other words, it implies the width of a column that is *not* assigned
 with width and hflex shall be minimal.
 

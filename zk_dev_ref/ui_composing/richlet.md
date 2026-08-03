@@ -86,7 +86,7 @@ support specific child components. We recommend you to read [ZK Component Refere
 to build.
 
 As shown above (line 27), we have to invoke
-[org.zkoss.zk.ui.Component#setPage(Page page)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Component.html#setPage(Page page))
+[org.zkoss.zk.ui.Component#setPage(Page page)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Component.html#setPage(org.zkoss.zk.ui.Page))
 explicitly to attach a root component to a page so it will be available
 at the client.
 
@@ -256,7 +256,7 @@ returned by the `getRequestPath` method of the current page.
 
 [org.zkoss.zk.ui.Execution](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Execution.html) provides a collection of
 methods, such as
-[org.zkoss.zk.ui.Execution#createComponents(java.lang.String, org.zkoss.zk.ui.Component, java.util.Map)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Execution.html#createComponents(java.lang.String, org.zkoss.zk.ui.Component, java.util.Map)),
+[org.zkoss.zk.ui.Execution#createComponents(java.lang.String, org.zkoss.zk.ui.Component, java.util.Map)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Execution.html#createComponents(java.lang.String,org.zkoss.zk.ui.Component,java.util.Map)),
 allowing developers to load ZUML documents dynamically. You could load a
 ZUML document from any source you like, such as database. Please refer
 to the [Load ZUML in Java]({{site.baseurl}}/zk_dev_ref/ui_composing/load_zuml_in_java)

@@ -88,7 +88,7 @@ it to *middle* by specifying `valign="middle"`, and
 ## IE6 Limitation
 
 Notice that, since the vertical alignment is specified in the CSS class
-([org.zkoss.zk.ui.Component#setSclass(java.lang.String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Component.html#setSclass(java.lang.String))),
+([org.zkoss.zk.ui.Component#setSclass(java.lang.String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Component.html)),
 there are some limitations for IE6. First, the vertical alignment is
 inherited to the inner hlayout. Thus, you have to specify the middle
 alignment explicitly in the inner hlayout if needed. For example,

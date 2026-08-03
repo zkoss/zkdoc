@@ -27,9 +27,9 @@ happening at the client.
 A component and a widget work hand-in-hand to deliver UI to an user and
 to notify the application about a user's activity, such as clicking and
 dragging. For example, when an application invokes
-[org.zkoss.zul.Button#setLabel(java.lang.String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Button.html#setLabel(java.lang.String))
+[org.zkoss.zul.Button#setLabel(java.lang.String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Button.html)
 to change the label of a button component, the
-[zul.wgt.Button#setLabel(_global_.String)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zul.wgt.Button.html#setLabel(_global_.String))
+[zul.wgt.Button#setLabel(_global_.String)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zul.wgt.Button.html#setLabel)
 of corresponding button widget (aka., peer widget) will be invoked at
 the client to change the visual appearance, as shown right. When the
 user clicks the button widget, the onClick event will be sent back to
@@ -100,12 +100,12 @@ it to the DOM tree (of the browser).
 There are several ways to attach a widget to the DOM tree
 
 1.  Invoke
-    [zk.Widget#replaceHTML(zk.Object, zk.Desktop, zk.Skipper)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#replaceHTML(zk.Object, zk.Desktop, zk.Skipper))
+    [zk.Widget#replaceHTML(zk.Object, zk.Desktop, zk.Skipper)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#replaceHTML)
     to replace an existent DOM element with the DOM element(s) of the
     widget (aka., the DOM content).
 2.  Invoke
-    [zk.Widget#appendChild(zk.Widget)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#appendChild(zk.Widget))
+    [zk.Widget#appendChild(zk.Widget)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#appendChild)
     or
-    [zk.Widget#insertBefore(zk.Widget, zk.Widget)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#insertBefore(zk.Widget, zk.Widget))
+    [zk.Widget#insertBefore(zk.Widget, zk.Widget)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#insertBefore)
     to make a widget a child of another widget that are already attached
     to the DOM tree.

@@ -100,7 +100,7 @@ refers to the label.
 ```
 
 To retrieve a fellow[^2], you could use
-[zk.Widget#$f(_global_.String)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#$f(_global_.String)).
+[zk.Widget#$f(_global_.String)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#_f).
 It works in a similar manner as
 [org.zkoss.zk.ui.Component#getFellow(java.lang.String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Component.html#getFellow(java.lang.String)).
 For example,
@@ -111,7 +111,7 @@ this.$().foo.setValue('found'); //equivalent to the above statement
 ```
 
 If you don't have a widget as a reference, you could use
-[zk.Widget#$(zk.Object, _global_.Map)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#$(zk.Object, _global_.Map)).
+[zk.Widget#$(zk.Object, _global_.Map)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#_).
 Notice it assumes there is only one widget with the given ID in all ID
 spaces of the desktop. For example,
 
@@ -216,9 +216,9 @@ tree to make it visible to users[^4]. It can be done in one of two ways:
 2.  Replace or insert it to a DOM element
 
 You could use
-[zk.Widget#appendChild(zk.Widget)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#appendChild(zk.Widget))
+[zk.Widget#appendChild(zk.Widget)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#appendChild)
 or
-[zk.Widget#insertBefore(zk.Widget, zk.Widget)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#insertBefore(zk.Widget, zk.Widget)).
+[zk.Widget#insertBefore(zk.Widget, zk.Widget)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#insertBefore).
 For example,
 
 ```xml

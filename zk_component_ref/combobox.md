@@ -215,7 +215,7 @@ public class MyAutoCompleteComposer extends SelectorComposer<Component> {
 By default, it shows the first 15 items whose prefix starts with the
 user input. If you want to have a different value or a different
 comparator to find out matched items, you can invoke
-[org.zkoss.zul.ListModels#toListSubModel(org.zkoss.zul.ListModel, java.util.Comparator, int)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/ListModels.html#toListSubModel(org.zkoss.zul.ListModel, java.util.Comparator, int))
+[org.zkoss.zul.ListModels#toListSubModel(org.zkoss.zul.ListModel, java.util.Comparator, int)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/ListModels.html#toListSubModel(org.zkoss.zul.ListModel,java.util.Comparator,int))
 instead.
 
 > ------------------------------------------------------------------------

@@ -72,7 +72,7 @@ i.e. you have to set one of the following attributes:
 
 Specifies the minimum number of rows rendered on the client. It is only
 considered if Grid is using live data
-([org.zkoss.zul.Grid#setModel(ListModel)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Grid.html#setModel(ListModel))) and
+([org.zkoss.zul.Grid#setModel(ListModel)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Grid.html)) and
 not using paging mold
 ([org.zkoss.zul.Grid#getPagingChild()](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Grid.html#getPagingChild())).
 
@@ -141,7 +141,7 @@ listitems; i.e. you have to set one of the following attributes:
 
 Specifies the number of items rendered when the Listbox first renders.
 It is used only if live data
-([org.zkoss.zul.Listbox#setModel(ListModel)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Listbox.html#setModel(ListModel)))
+([org.zkoss.zul.Listbox#setModel(ListModel)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Listbox.html))
 and not paging (`mold="paging"`).
 
 ```xml

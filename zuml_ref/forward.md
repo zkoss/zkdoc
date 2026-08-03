@@ -26,7 +26,7 @@ condition by surrounding it with the parenthesis as shown below.
 ```
 
 Then, the application-specific data can be retrieved by the use of
-[org.zkoss.zk.ui.event.ForwardEvent#getData()](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/event/ForwardEvent.html#getData()).
+[org.zkoss.zk.ui.event.ForwardEvent#getData()](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/event/ForwardEvent.html).
 
 ## Multiple forwarding
 

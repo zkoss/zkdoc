@@ -67,7 +67,7 @@ sections.
 
 Also notice that the `arg` variable is still available to the template
 so as to represent properties set by
-[org.zkoss.zk.ui.ext.DynamicPropertied#setDynamicProperty(java.lang.String, java.lang.Object)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/ext/DynamicPropertied.html#setDynamicProperty(java.lang.String, java.lang.Object)),
+[org.zkoss.zk.ui.ext.DynamicPropertied#setDynamicProperty(java.lang.String, java.lang.Object)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/ext/DynamicPropertied.html#setDynamicProperty(java.lang.String,java.lang.Object)),
 though it is more useful if a custom implementation is provided.
 
 # Declare Macro with Custom Java Class
@@ -93,7 +93,7 @@ is the same as other macro components.
 The main purpose of introducing a custom Java class is to simplify the
 use of a macro component in Java. For example, you could invoke a more
 meaningful setter, say, setWho, directly rather than
-[org.zkoss.zk.ui.ext.DynamicPropertied#setDynamicProperty(java.lang.String, java.lang.Object)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/ext/DynamicPropertied.html#setDynamicProperty(java.lang.String, java.lang.Object)).
+[org.zkoss.zk.ui.ext.DynamicPropertied#setDynamicProperty(java.lang.String, java.lang.Object)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/ext/DynamicPropertied.html#setDynamicProperty(java.lang.String,java.lang.Object)).
 In addition, the instantiation could be as simple as follows:
 
 ```java

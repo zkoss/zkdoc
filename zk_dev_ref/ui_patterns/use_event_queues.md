@@ -111,7 +111,7 @@ to publish an event.
 While subscribing the asynchronous and synchronous event listeners
 separately is generic, as illustrated above, the event queue provides a
 simple method to allow you to register them in one invocation:
-[org.zkoss.zk.ui.event.EventQueue#subscribe(org.zkoss.zk.ui.event.EventListener, org.zkoss.zk.ui.event.EventListener)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/event/EventQueue.html#subscribe(org.zkoss.zk.ui.event.EventListener, org.zkoss.zk.ui.event.EventListener)).
+[org.zkoss.zk.ui.event.EventQueue#subscribe(org.zkoss.zk.ui.event.EventListener, org.zkoss.zk.ui.event.EventListener)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/event/EventQueue.html#subscribe(org.zkoss.zk.ui.event.EventListener,org.zkoss.zk.ui.event.EventListener)).
 In addition, you don't need to publish an event at the end of the
 asynchronous event listener -- the synchronous event listener is invoked
 automatically.

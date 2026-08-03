@@ -30,7 +30,7 @@ declaring a server-side listener, the steps are:
 
 - `this` references to the event target widget.
 - Use `this.$f()` to reference fellow widgets
-  ([zk.Widget#$f()](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#$f()))
+  ([zk.Widget#$f()](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#_f))
 - `event` is referenced to
   [zk.Event](https://www.zkoss.org/javadoc/latest/jsdoc/zk/Event.html).
 
@@ -73,7 +73,7 @@ example,
 
 If you want to stop the event propagation such that the server won't
 receive the event, you could invoke
-[zk.Event#stop(_global_.Map)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Event.html#stop(_global_.Map)).
+[zk.Event#stop(_global_.Map)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Event.html#stop).
 For example, the server-side listener won't be invoked in the following
 example:
 
@@ -90,7 +90,7 @@ to affect event firing behavior.
 # Declare a Client-side Listener in Java
 
 The other way to declare a client-side listener at the server is
-[org.zkoss.zk.ui.Component#setWidgetListener(java.lang.String, java.lang.String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Component.html#setWidgetListener(java.lang.String, java.lang.String)).
+[org.zkoss.zk.ui.Component#setWidgetListener(java.lang.String, java.lang.String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Component.html#setWidgetListener(java.lang.String,java.lang.String)).
 For example,
 
 ```java
@@ -107,7 +107,7 @@ string to any content you want with Java.
 # Register a Client-side Listener in Client-Side JavaScript
 
 Listening an event at the client could be done by calling
-[zk.Widget#listen(_global_.Map, int)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#listen(_global_.Map, int)).
+[zk.Widget#listen(_global_.Map, int)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#listen).
 For example,
 
 ```xml
@@ -126,7 +126,7 @@ where
     is not able to retreive the bandbox (`bb`).
 2.  `script` is a widget (unlike `zscript`), so `this` references to the
     `script` widget, rather than the parent.
-3.  [zk.Widget#$f(_global_.String)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#$f(_global_.String))
+3.  [zk.Widget#$f(_global_.String)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#_f)
     is equivalent to
     [org.zkoss.zk.ui.Component#getFellow(java.lang.String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Component.html#getFellow(java.lang.String)),
     except it is a JavaScript method (accessible at the client).

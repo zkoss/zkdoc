@@ -10,7 +10,7 @@ full details and examples.
 
 | Variable | Type | Description |
 |---|---|---|
-| [applicationScope](/zuml_ref/applicationscope) | `java.util.Map` | Custom attributes shared across the whole web application (WAR); same as [WebApp.getAttributes](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/WebApp.html#getAttributes--). |
+| [applicationScope](/zuml_ref/applicationscope) | `java.util.Map` | Custom attributes shared across the whole web application (WAR); same as [WebApp.getAttributes](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/WebApp.html#getAttributes()). |
 | [arg](/zuml_ref/arg) | `java.util.Map` | The `arg` map passed to `Executions.createComponents`; available only while creating the included page. |
 | [componentScope](/zuml_ref/componentscope) | `java.util.Map` | Custom attributes of the current component ([Component.getAttributes](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Component.html)). |
 | [cookie](/zuml_ref/cookie) | `java.util.Map` | The request's cookies, as a `(String, Cookie)` map. |

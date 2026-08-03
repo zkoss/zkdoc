@@ -127,7 +127,7 @@ as follows.
 ```
 
 In additions, you could specify them in the constructor:
-[org.zkoss.zk.ui.impl.PollingServerPush#PollingServerPush(int, int, int)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/impl/PollingServerPush.html#PollingServerPush(int, int, int)).
+[org.zkoss.zk.ui.impl.PollingServerPush#PollingServerPush(int, int, int)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/impl/PollingServerPush.html).
 For example,
 
 ```java

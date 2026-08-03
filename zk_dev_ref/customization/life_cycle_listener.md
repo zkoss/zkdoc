@@ -29,7 +29,7 @@ There are two steps:
 
 Notice that ZK will instantiate an object from the class you registered
 for each callback. For example, an object is instantiated to invoke
-[org.zkoss.zk.ui.util.DesktopInit#init(org.zkoss.zk.ui.Desktop, java.lnag.Object)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/util/DesktopInit.html#init(org.zkoss.zk.ui.Desktop, java.lnag.Object)),
+[org.zkoss.zk.ui.util.DesktopInit#init(org.zkoss.zk.ui.Desktop, java.lnag.Object)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/util/DesktopInit.html#init(org.zkoss.zk.ui.Desktop,java.lang.Object)),
 and another object instantiated to invoke
 [org.zkoss.zk.ui.util.DesktopCleanup#cleanup(org.zkoss.zk.ui.Desktop)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/util/DesktopCleanup.html#cleanup(org.zkoss.zk.ui.Desktop)),
 even if you register a class that implements both
@@ -40,7 +40,7 @@ If you have something that is initialized in the init callback and have
 to clean it up in the cleanup callback, you cannot store it as a data
 member. Rather, you have to maintain it by yourself, such as storing it
 in the desktop's attributes
-([org.zkoss.zk.ui.Desktop#setAttribute(java.lang.String, java.lang.Object)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Desktop.html#setAttribute(java.lang.String, java.lang.Object))),
+([org.zkoss.zk.ui.Desktop#setAttribute(java.lang.String, java.lang.Object)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Desktop.html#setAttribute(java.lang.String,java.lang.Object))),
 session's attributes or application's attributes.
 
 # Registration

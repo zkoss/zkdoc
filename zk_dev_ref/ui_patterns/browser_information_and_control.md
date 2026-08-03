@@ -124,7 +124,7 @@ yourselves. Then call this API in a proper timing.
 Sometimes a request may take a long time to process, and it is better to
 notify the user that it is under processing. It can be done by the use
 of
-[org.zkoss.zk.ui.util.Clients#showBusy(org.zkoss.zk.ui.Component, java.lang.String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/util/Clients.html#showBusy(org.zkoss.zk.ui.Component, java.lang.String))
+[org.zkoss.zk.ui.util.Clients#showBusy(org.zkoss.zk.ui.Component, java.lang.String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/util/Clients.html#showBusy(org.zkoss.zk.ui.Component,java.lang.String))
 if only a component is not accessible, or
 [org.zkoss.zk.ui.util.Clients#showBusy(java.lang.String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/util/Clients.html#showBusy(java.lang.String))
 if the whole browser is not accessible. For example,

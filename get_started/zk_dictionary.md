@@ -189,10 +189,10 @@ javax.servlet.http.HttpSession object to track client's session. ZK's
 [org.zkoss.zk.ui.Session](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Session.html) is a wrapper of HttpSession.
 
 - Get current ZK session:
-  [Sessions.getCurrent()](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Sessions#getCurrent-boolean-).
+  [Sessions.getCurrent()](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Sessions.html#getCurrent(boolean)).
 
 - Get current HttpSession:
-  [Sessions.getCurrent().getNativeSession()](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Session#getNativeSession--)
+  [Sessions.getCurrent().getNativeSession()](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Session.html#getNativeSession())
 
 ## [Shadow Component](/zk_essentials/shadow_components/)
 

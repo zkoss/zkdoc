@@ -8,15 +8,15 @@ to the server. This happens when the widget event targets a widget that
 is created at the server, or with the `toServer` option (specified in
 [zk.Event#opts](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Event.html#opts)). In
 addition, you could invoke
-[zk.Widget#fire(_global_.String, zk.Object, _global_.Map, int)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#fire(_global_.String, zk.Object, _global_.Map, int))
+[zk.Widget#fire(_global_.String, zk.Object, _global_.Map, int)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#fire)
 explicitly to fire an AU request to the server.
 
 # Fire Event to Widget
 
 An event can be fired to a widget by the use of
-[zk.Widget#fire(_global_.String, zk.Object, _global_.Map, int)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#fire(_global_.String, zk.Object, _global_.Map, int))
+[zk.Widget#fire(_global_.String, zk.Object, _global_.Map, int)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#fire)
 and
-[zk.Widget#fireX(zk.Event, int)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#fireX(zk.Event, int)).
+[zk.Widget#fireX(zk.Event, int)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#fireX).
 For example,
 
 ```javascript
@@ -28,7 +28,7 @@ onCloseClick: function () {
 The event will be *propagated* to the widget's parent, parent's parent
 and so on, until all ancestors are notified, or the propagation has been
 stopped by
-[zk.Event#stop(_global_.Map)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Event.html#stop(_global_.Map)).
+[zk.Event#stop(_global_.Map)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Event.html#stop).
 
 After the widget and all of its ancestors are notified, this event is
 converted to an AU request and sent to the server, if
@@ -66,7 +66,7 @@ next section.
 # Fire Event Directly to Server
 
 If you would like to fire an event to the server directly, you could
-invoke [zAu.send(Event, int)](https://www.zkoss.org/javadoc/latest/jsdoc/_global_/zAu.html#send-zk.Event-int-).
+invoke [zAu.send(Event, int)](https://www.zkoss.org/javadoc/latest/jsdoc/_global_/zAu.html).
 In other words, the event won't go through the target widget's listeners
 and will be sent to the server, no matter if it has a peer component or
 anything else.

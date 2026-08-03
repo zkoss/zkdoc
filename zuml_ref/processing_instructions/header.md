@@ -7,7 +7,7 @@
 
 {% include supported-since.html version="5.0.2" %}
 Specifies a response header. It has the same effect as the invocation of
-[org.zkoss.zk.ui.Execution#setResponseHeader(java.lang.String, java.lang.String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Execution.html#setResponseHeader(java.lang.String, java.lang.String)).
+[org.zkoss.zk.ui.Execution#setResponseHeader(java.lang.String, java.lang.String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Execution.html#setResponseHeader(java.lang.String,java.lang.String)).
 
 # name
 

@@ -29,7 +29,7 @@ Event echoing for a long operation basically takes three steps
       [org.zkoss.zk.ui.util.Clients#showBusy(java.lang.String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/util/Clients.html#showBusy(java.lang.String))
       is yet a built-in approach for showing the busy message.
 2.  Invoke
-    [org.zkoss.zk.ui.event.Events#echoEvent(java.lang.String, org.zkoss.zk.ui.Component, java.lang.Object)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/event/Events.html#echoEvent(java.lang.String, org.zkoss.zk.ui.Component, java.lang.Object))
+    [org.zkoss.zk.ui.event.Events#echoEvent(java.lang.String, org.zkoss.zk.ui.Component, java.lang.Object)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/event/Events.html#echoEvent(java.lang.String,org.zkoss.zk.ui.Component,java.lang.Object))
     to echo an event
 3.  Listen to the event being echoed and do the long operation in the
     listener

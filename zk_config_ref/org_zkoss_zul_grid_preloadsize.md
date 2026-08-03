@@ -16,7 +16,7 @@ description: "org.zkoss.zul.grid.preloadSize: Specifies the number of rows to pr
 
 Specifies the number of rows to preload when receiving the rendering
 request from the client. It is used only for live data
-([org.zkoss.zul.Grid#setModel(ListModel)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Grid.html#setModel(ListModel))) but
+([org.zkoss.zul.Grid#setModel(ListModel)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Grid.html)) but
 not paging
 ([org.zkoss.zul.Grid#getPagingChild()](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Grid.html#getPagingChild())).
 
