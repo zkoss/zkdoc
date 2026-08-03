@@ -7,7 +7,7 @@ Widget and Component.
 
 ![Fire event](images/ZKComDevEss_fire_event.png)
 
-[zk.Widget#fire(_global_.String, zk.Object, _global_.Map, int)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#fire(_global_.String, zk.Object, _global_.Map, int))
+[zk.Widget#fire()](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#fire)
 fires a client event (an instance of
 [zk.Event](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Event.html)), and the client event is
 converted to an AU request if all the following conditions are
@@ -17,10 +17,10 @@ satisfied.
   automatically to represent a component. Notice that the Server states
   whether a widget is a peer of a component.
 - The event propagation is not stopped (i.e.,
-  [zk.Widget#fire(_global_.String, zk.Object, _global_.Map, int)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#fire(_global_.String, zk.Object, _global_.Map, int))
-  and not set.
+  [zk.Event#stop()](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Event.html#stop)
+  was not called).
 - The event is listened by a server-side
-  [org.zkoss.zk.ui.Listener](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Listener.html), or it must be an
+  [org.zkoss.zk.ui.event.EventListener](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/event/EventListener.html), or it must be an
   important event.
 
 The above image demonstrates that the onClear event is sent to the
@@ -60,7 +60,7 @@ ClearEvent(String name, Component target, boolean cleared)**. The only
 custom information is the Boolean cleared which is the state we sent
 back when the event was fired. As demonstrated in the above code this is
 easily acquired using the
-[org.zkoss.zk.au.AuRequests#getBoolean(java.util.Map, java.lang.String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/au/AuRequests.html#getBoolean(java.util.Map, java.lang.String)).
+[org.zkoss.zk.au.AuRequests#getBoolean(java.util.Map, java.lang.String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/au/AuRequests.html#getBoolean(java.util.Map,java.lang.String)).
 
 We have now followed the process of how data is transferred between the
 client and the server. Of course when building component we also need to
