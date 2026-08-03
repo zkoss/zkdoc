@@ -181,23 +181,48 @@ The site uses a customized version of Minimal Mistakes:
 
 ## ZK Source Knowledge Graph (Graphify)
 
-The ZK framework source (CE + EE) is indexed in a machine-wide Graphify
-knowledge graph at `~/.graphify/global-graph.json` (repos tagged `zk` and `zkcml`).
+The ZK framework source is indexed as Graphify knowledge graphs, **one per repo**.
+Use these two — they are rebuilt from the working trees and are the current ones:
+
+    ZK_GRAPH=/Users/hawk/Documents/workspace/ZK10/zk/graphify-out/graph.json      # CE
+    CML_GRAPH=/Users/hawk/Documents/workspace/ZK10/zkcml/graphify-out/graph.json  # EE/PE
 
 When answering questions about ZK framework internals — components, widgets,
 MVVM binding, event handling, server/client architecture — even when working in
-a DIFFERENT repository, query this graph FIRST instead of guessing or asking
-where files are:
+a DIFFERENT repository, query the graph FIRST instead of guessing or asking
+where files are. Pick the graph by edition; query both if unsure:
 
-- `graphify query "<question>" --graph ~/.graphify/global-graph.json`
-- `graphify explain "<symbol>" --graph ~/.graphify/global-graph.json`
-- `graphify path "<A>" "<B>" --graph ~/.graphify/global-graph.json`
+- `graphify query    "<question>" --graph $ZK_GRAPH [--budget N]`
+- `graphify explain  "<symbol>"   --graph $ZK_GRAPH`
+- `graphify path     "<A>" "<B>"  --graph $ZK_GRAPH`
+- `graphify affected "<X>"        --graph $ZK_GRAPH --depth 2`  ← reverse: "what READS this?"
+
+A query costs ~2.5s and is capped at ~2000 tokens (`--budget`), versus millions of
+tokens sweeping these trees by hand. Refresh a graph with `graphify update <repo root>`
+(AST-only, ~1 min, no API cost).
+
+`~/.graphify/global-graph.json` is a **merged** copy of the two, and is only
+regenerated on demand (`graphify merge-graphs`) — so it is usually stale. Do not
+query it for internals. It is still the graph that `tool/component-facts/*` resolves
+against and that `component-facts.json` records in `provenance.graphify`, so do not
+delete it either; regenerate it if those tools need to run.
 
 Resolving file paths: results use MODULE-relative paths (e.g. `zul/src/...`,
 `zkbind/src/...`, `stateless/src/...`) with no repo prefix. To open the actual
-file, resolve against BOTH repo roots:
+file, resolve against the root of the repo whose graph you queried:
   /Users/hawk/Documents/workspace/ZK10/zk/<path>
   /Users/hawk/Documents/workspace/ZK10/zkcml/<path>
 
-The graph is AST-only (structural) — use it to locate and relate code, then read
-the real source file for exact implementation.
+The graph is AST-only (structural) — **it locates, it does not cite.** Use it to find
+and relate code, then open the real source file with `sed -n` and quote that. Never
+copy a `loc=Lnnnn` from graph output into an answer or a doc without opening it.
+
+Three traps:
+- **`GRAPH_REPORT.md`'s "Built from commit" is meaningless** — it records the git HEAD
+  of whatever directory `graphify` ran in, not the repo analyzed. Judge freshness by
+  the mtime of `graph.json` against the newest source file.
+- **A node with an empty `source_file` is not in the repo** — the extractor materializes
+  external type references (`org.w3c.dom` and friends) as nodes. Cite the referring file.
+- `graphify explain "<label>"` collides on bare labels (ZK reuses simple class names
+  across modules/editions). Disambiguate by `source_file` with `jq`, or include the
+  module path in the query.
