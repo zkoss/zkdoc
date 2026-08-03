@@ -829,6 +829,17 @@ zk_component_dev_essentials:
         url: /zk_component_dev_essentials/the_language_addon
       - title: The Widget Package Descriptor
         url: /zk_component_dev_essentials/the_widget_package_descriptor
+  - title: Styling and DOM Conventions
+    url: /zk_component_dev_essentials/styling_and_dom_conventions
+    children:
+      - title: The Mold File Form
+        url: /zk_component_dev_essentials/the_mold_file_form
+      - title: zclass and Scoped Class Names
+        url: /zk_component_dev_essentials/zclass_and_scoped_class_names
+      - title: Addressing Sub-Elements
+        url: /zk_component_dev_essentials/addressing_sub_elements
+      - title: Delivering Your Component's Stylesheet
+        url: /zk_component_dev_essentials/delivering_your_component_stylesheet
   - title: Handling Events
     url: /zk_component_dev_essentials/handling_events
     children:
