@@ -42,8 +42,9 @@ mold's rule:
 ```
 
 Nesting in a preprocessor produces the same names: ZK's own `signature`
-component writes `&-toolbar` and `&-tool-button-undo` inside `.z-signature` to
-match its mold's `$s('toolbar')` and `$s('tool-button-undo')`.
+component writes `&-toolbar` inside `.z-signature`, and nests `&-undo` inside
+`&-tool-button` so that it composes `z-signature-tool-button-undo` — matching
+the two names its mold asks for as `$s('toolbar')` and `$s('tool-button-undo')`.
 
 # Give the server the matching default
 
@@ -127,9 +128,11 @@ at all.
 # When a literal z- class is acceptable
 
 Rarely. Of the 107 mold files under ZK 10's `zul` widget packages, 43 call `$s(`
-and only 12 contain a literal `z-` class — and every one of those 12 is a
+and only 18 contain a literal `z-` class — and every literal in those 18 is a
 framework-global utility that is deliberately *not* scoped to a zclass:
-`z-icon-times`, `z-icon-angle-left`, `z-clear`, `z-paging-icon`.
+`z-icon-times`, `z-icon-angle-left`, `z-clear`, `z-paging-icon`, `z-focus-a`.
+Those three counts are a hand survey of ZK's source tree, re-verified on
+2026-08-04; the lab's suite can only scan the lab's own molds.
 
 The rule to apply: a class that must follow the widget's zclass goes through
 `$s()`; a literal is acceptable only for a class defined once for the whole

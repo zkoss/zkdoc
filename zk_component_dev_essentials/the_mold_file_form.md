@@ -58,7 +58,9 @@ The name has no meaning to ZK — nothing ever looks it up — and its only job 
 to make a stack trace readable. That is still worth the six characters: 83 of
 the 98 mold files in the released ZK 10.3.0.1 `zul` jar use the
 `function <something>$mold$(out)` form, and not one of the 162 mold files in the
-ZK 10 and zkcml source trees uses the anonymous `function (out)` form.
+ZK 10 and zkcml source trees uses the anonymous `function (out)` form. Both counts
+are a hand survey of ZK's own artifacts, re-verified on 2026-08-03; the lab's
+suite cannot reach them — it observes only the lab's own molds.
 
 The anonymous form does still work. The lab installs one at runtime and asserts
 that it renders DOM identical to the named form's, down to the class attribute

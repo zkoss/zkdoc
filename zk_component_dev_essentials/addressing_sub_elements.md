@@ -46,9 +46,13 @@ instead of re-rendering:
 		}
 ```
 
-Patching a sub-node this way is far cheaper than `this.rerender()` and it
-preserves focus and scroll position — the reason to bother emitting sub-element
-ids in the first place.
+Patching a sub-node this way leaves the rest of the widget's DOM in place: after a
+value change the root element is still the same node object, and still
+`document.activeElement` if it had the focus. `this.rerender()` replaces the whole
+subtree instead. The lab asserts both halves on a focusable fixture — a marker
+written on the root survives a `setValue()` and is gone after a `rerender()` —
+and that difference is the reason to bother emitting sub-element ids in the first
+place.
 
 # A miss is cached, so never look too early
 
@@ -93,8 +97,8 @@ uuid once the widget is bound: the sub-nodes already carry it.
 
 - Write sub-elements as `id="<uuid>-<subId>"`; capture `this.uuid` once at the
   top of the mold.
-- `$n(subId)` is the only supported lookup, and it patches cheaply where
-  `rerender()` would rebuild.
+- `$n(subId)` is the only supported lookup, and it patches a node in place where
+  `rerender()` would replace the whole subtree.
 - A missed lookup is cached as `'n/a'`, so make the first call in `bind_()` or
   later; `$n_(subId)` throws instead of returning `undefined`.
 - `jq("$id")` reaches widget roots only. Address a sub-element by its real DOM

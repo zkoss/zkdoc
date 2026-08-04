@@ -29,7 +29,14 @@ A relative value is rewritten to `~./js/` plus your **widget** package as a path
 plus the value — so `css/simplelabel.css.dsp` on widget package `com.foo` resolves
 to `~./js/com/foo/css/simplelabel.css.dsp`, which is classpath
 `/web/js/com/foo/css/simplelabel.css.dsp`. Put the file there and no further
-configuration is needed. The element accepts no EL.
+configuration is needed.
+
+The element accepts no EL. A `${...}` in a `<css-uri>` value is not ignored and
+not reported to the browser: it aborts the parse of that language-addon at that
+point, so the declaration and everything after it in the file silently never
+load, and the only trace is a line in the server log. The lab feeds such an addon
+to ZK's own loader and asserts that asymmetry — the component declared before the
+bad value is registered, the one declared after it is not.
 
 # css-uri is language-wide, not mold-scoped
 
@@ -43,8 +50,8 @@ whose mold declares no `<css-uri>` whatsoever; the rules still apply.
 Two practical consequences. Scope every selector under your zclass, because your
 CSS is present even where your component is not. And do not worry about
 declaring the same URI on several molds or components: the list is a set, so
-duplicates collapse — ZK's own `zul` language declares 85 `<css-uri>` elements
-that resolve to 39 distinct URIs.
+duplicates collapse — ZK's own `zul` language declares 78 `<css-uri>` elements
+that resolve to 32 distinct URIs.
 
 # One request, many stylesheets
 
@@ -67,13 +74,23 @@ and `.z-simplelabel-fancy` inside it, next to ZK's own `--zk-*` definitions.
 
 The link's href shows the `~./` URL shape:
 `<contextpath>/zkau/web/<cache-segment>/zul/css/zk.wcs`. The opaque middle
-segment is a cache-busting hash derived from the ZK build, which is why upgrading
-ZK does not leave browsers on a stale stylesheet.
+segment is one cache-busting hash per deployment: the lab asserts that it is 1-8
+hex characters, that it is not the ZK version string, and that a second `~./` URL
+on the same page — one the server emits through a different code path — carries
+the identical segment. ZK recomputes it from the running build, so an upgrade
+cannot leave browsers on a stale stylesheet; that last step is read from ZK's own
+code rather than measured, because no test can upgrade ZK underneath itself.
 
 Because your CSS rides inside that response, it inherits its caching. During
-development set the library property `org.zkoss.zk.WCS.cache` to `false`: it
-clears the aggregation's cache and the `.css.dsp` interpreter's cache at once, so
-editing your stylesheet on disk and reloading is enough.
+development set the library property `org.zkoss.zk.WCS.cache` to `false`: one
+switch covers both server-side caches — the `.wcs` aggregation and the `.css.dsp`
+interpretation — so the running server serves the edited file with no restart. It
+does not change what the browser was told: the aggregated response still goes out
+with a year-scale `Cache-Control` — `public, max-age=31536000` under the default
+configuration, from `hours = 8760` in `WcsExtendlet`, which a `ThemeProvider` can
+override. So set `org.zkoss.web.classWebResource.cache` to `false` as well (or
+reload with the browser cache bypassed), or you will keep looking at the copy the
+browser already has.
 
 # Choose a plain .css unless you need EL
 
@@ -89,9 +106,11 @@ Three forms are available, and ZK does not validate the extension of a
 Start with a plain `.css`. A resource whose extension has no interpreter is
 streamed verbatim into the aggregated response, so the delivery path and the
 resulting rules are the same as for a `.css.dsp` whose content is plain CSS.
-Every rule in the lab's stylesheet is plain CSS for that reason, and the file's
-own comment records that pointing `<css-uri>` at a plain `.css` produced
-byte-identical output.
+Every rule in the lab's stylesheet is plain CSS except the one that genuinely
+needs the server: `.z-simplelabel-fancy` resolves its `background-image` through
+`c:encodeThemeURL`. The lab's test fixtures also declare a second `<css-uri>` that
+points at a plain `.css`, and it arrives in the same aggregated response byte for
+byte as written, its rule applying exactly as the `.css.dsp`'s do.
 
 Reach for `.css.dsp` when a declaration genuinely needs the server. The one case
 that recurs is a resource shipped inside your own jar, where hard-coding a URL
@@ -106,6 +125,17 @@ the core taglib declared at the top of the file:
 The need is narrower than it looks: of the 35 `.css.dsp` files in the released ZK
 10.3.0.1 `zul` jar, only 9 contain any `${...}` at all, and almost every
 expression in those is an `encodeThemeURL` call.
+
+Every figure on this page that counts ZK's own artifacts was measured against the
+released ZK 10.3.0.1 `zul` jar: that one, the 78 `<css-uri>` elements above, and
+the 842 `--zk-*` properties below. So were its statements about what ZK ships —
+that no shipped component calls `zk.loadCSS`, that nothing in ZK 10's own
+stylesheets reads the ZK 5 theme variables, and that the jar's `.css.dsp` files
+are generated from `less/` sources that have no `.css.dsp` counterpart in the
+source tree. None of that is covered by the lab's suite, which observes only the
+lab's own component. Counting the working source tree instead gives different
+numbers — 85 `<css-uri>` elements over 39 URIs — so check which corpus a figure
+names before you rely on it.
 
 One trap if you do use EL. An unresolved expression writes **nothing** rather
 than failing, so `font-family: ${fontFamilyC};` is served as `font-family: ;` —
@@ -170,4 +200,6 @@ it as an escape hatch: no component ZK ships uses it.
   copy the ZK 5 theme variables.
 - Read `var(--zk-*)` custom properties to follow the application's theme without
   a build step.
-- Set `org.zkoss.zk.WCS.cache` to `false` while developing.
+- While developing, set `org.zkoss.zk.WCS.cache` to `false` so the server rebuilds
+  the response, and `org.zkoss.web.classWebResource.cache` to `false` so the
+  browser is not told to keep it for a year.
