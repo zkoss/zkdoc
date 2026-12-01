@@ -122,7 +122,7 @@ reference only.
 
 {% include supported-since.html version="11.0.0" %}
 
-Each new ZK release provides a CycloneDX JSON inventory for dependency auditing. Use the document that matches the deployed edition and version. See [Software Bill of Materials]({{site.baseurl}}/zk_installation_guide/software_bill_of_materials) for its scope and source-build tasks.
+The ZK 11.0.0-Beta binary release build includes `doc/sbom.cdx.json`, a CycloneDX inventory of the contents of the archive. Use the archive that matches your edition and version. [SBOM scope and Maven downloads]({{site.baseurl}}/zk_installation_guide/software_bill_of_materials#obtaining-the-json-document).
 
 # Version History
 

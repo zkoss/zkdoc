@@ -25,11 +25,25 @@ Use the SBOM belonging to the exact ZK edition and version deployed by your appl
 
 # Obtaining the JSON Document
 
-An SBOM is a separate JSON document. Adding a normal ZK runtime dependency to `pom.xml` does not generate an application SBOM or automatically download a release SBOM.
+## Binary Archives
 
-The current source build generates `build/reports/bom.json` (and `bom-pe.json` for the PE task below). These tasks write standalone files: they do not embed those files in each runtime JAR or configure a Maven SBOM classifier. Do not assume that a `-bom.json` URL or an embedded `META-INF` path exists for a release.
+The ZK 11.0.0-Beta release build puts `doc/sbom.cdx.json` in each CE, PE, EE, and PE/EE Eval binary archive. Extract the JSON from the archive for your edition and version. It inventories the contents of that archive. Runtime JARs carry license information in `META-INF/LICENSE`. The SBOM JSON is supplied separately from those JARs. [Beta release packaging configuration](https://github.com/zkoss/zk/blob/v11.0.0-Beta/release.gradle#L991-L1009).
 
-For a supplied release SBOM, use the JSON distributed with that exact edition and version. If the release download does not identify an SBOM file, request the matching release document from ZK support, or generate it from the matching source checkout using the tasks below. A build-generated report path is not itself a public download URL.
+## Maven Artifacts
+
+When an edition's SBOM is published to Maven, the JSON appears alongside the runtime JAR as `<artifactId>-<version>-sbom-cyclonedx.json`. To fetch it through Maven, request type `json` and classifier `sbom-cyclonedx` explicitly. A standard ZK runtime dependency resolves the JAR.
+
+### ZK 11.0.0-Beta Eval Downloads
+
+Choose the SBOM for your edition and servlet variant. These files are available from the ZK Maven Eval repository under group ID `org.zkoss.zk`.
+
+| SBOM scope | `11.0.0-Beta-Eval` | `11.0.0-Beta-jakarta-Eval` |
+|---|---|---|
+| CE (`zk`) | [CE JSON](https://mavensync.zkoss.org/eval/org/zkoss/zk/zk/11.0.0-Beta-Eval/zk-11.0.0-Beta-Eval-sbom-cyclonedx.json) | [CE Jakarta JSON](https://mavensync.zkoss.org/eval/org/zkoss/zk/zk/11.0.0-Beta-jakarta-Eval/zk-11.0.0-Beta-jakarta-Eval-sbom-cyclonedx.json) |
+| PE (`zkex`) | [PE JSON](https://mavensync.zkoss.org/eval/org/zkoss/zk/zkex/11.0.0-Beta-Eval/zkex-11.0.0-Beta-Eval-sbom-cyclonedx.json) | [PE Jakarta JSON](https://mavensync.zkoss.org/eval/org/zkoss/zk/zkex/11.0.0-Beta-jakarta-Eval/zkex-11.0.0-Beta-jakarta-Eval-sbom-cyclonedx.json) |
+| EE (`zkmax`) | [EE JSON](https://mavensync.zkoss.org/eval/org/zkoss/zk/zkmax/11.0.0-Beta-Eval/zkmax-11.0.0-Beta-Eval-sbom-cyclonedx.json) | [EE Jakarta JSON](https://mavensync.zkoss.org/eval/org/zkoss/zk/zkmax/11.0.0-Beta-jakarta-Eval/zkmax-11.0.0-Beta-jakarta-Eval-sbom-cyclonedx.json) |
+
+For a version without the `-Eval` suffix, check the binary archive or Maven repository for the exact edition and version. The licensed PE/EE repository requires authentication. [ZK Maven repositories]({{site.baseurl}}/zk_installation_guide/maven_setup#add-zk-maven-repository-to-your-projects).
 
 # Building an SBOM from Source
 
