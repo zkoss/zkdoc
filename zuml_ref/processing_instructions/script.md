@@ -1,4 +1,5 @@
 ---
+title: "script"
 redirect_from:
   - /zuml_ref/script
 ---

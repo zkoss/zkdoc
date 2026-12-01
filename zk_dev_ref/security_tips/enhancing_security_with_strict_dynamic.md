@@ -1,4 +1,5 @@
 ---
+title: "Enhancing Security with Strict-Dynamic"
 redirect_from:
   - /zk_dev_ref/security_tips/securing_zk_without_unsafe_eval_and_unsafe_inline_csp
 ---
