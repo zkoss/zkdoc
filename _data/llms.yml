@@ -1,0 +1,50 @@
+# Sections of the site-root /llms.txt (https://llmstxt.org/).
+# An item with `book` links to that book's own /<book>/llms.txt; its title and
+# description are read from that file's front matter and _config.yml defaults.
+# An item with `url` is an external or non-book link and carries its own title/desc.
+sections:
+  - title: Getting Started
+    items:
+      - book: get_started
+      - book: zk_essentials
+      - book: zk_installation_guide
+  - title: Core References
+    items:
+      - book: zk_dev_ref
+      - book: zk_mvvm_ref
+      - book: zk_component_ref
+      - book: zuml_ref
+      - book: zk_config_ref
+      - book: zk_client_side_ref
+      - book: zk_style_customization_guide
+  - title: Add-ons, Integrations and Testing
+    items:
+      - book: zk_component_dev_essentials
+      - book: zk_charts_essentials
+      - book: zk_pivottable_essentials
+      - book: zk_calendar_essentials
+      - book: zk_spring_essentials
+      - book: zats_essentials
+      - book: zk_webdriver
+      - book: zk_jsp_tags_essentials
+      - book: zk_studio_essentials
+  - title: API Documentation
+    items:
+      - title: ZK Java API (Javadoc)
+        url: https://www.zkoss.org/javadoc/latest/zk/
+        desc: Javadoc of the latest ZK release.
+      - title: ZK JavaScript API
+        url: https://www.zkoss.org/javadoc/latest/jsdoc/
+        desc: API documentation of the client-side ZK widgets and utilities.
+  - title: Optional
+    items:
+      - book: eval_guide
+      - title: Small Talks
+        url: /categories/#small-talk
+        desc: Articles by ZK developers on new releases, specific features and experimental add-ons.
+      - title: Keikai
+        url: https://doc.keikai.io/
+        desc: Documentation of Keikai, the web spreadsheet component built on ZK.
+      - title: Deprecated Documentations
+        url: /deprecated_doc
+        desc: Legacy wiki-style documents that are no longer maintained.

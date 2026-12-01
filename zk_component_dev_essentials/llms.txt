@@ -1,0 +1,8 @@
+---
+layout: null
+title: "ZK Component Development Essentials"
+permalink: /zk_component_dev_essentials/llms.txt
+sitemap: false
+llms_nav: zk_component_dev_essentials
+---
+{% include llms/book.txt %}

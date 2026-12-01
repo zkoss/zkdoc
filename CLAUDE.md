@@ -87,6 +87,10 @@ npm run lint-docs-fix
 
 # Validate rendered HTML tables after jekyll build (thorough, requires _site/)
 npm run lint-rendered
+
+# Validate built llms.txt files (format + link targets; requires _site/); add -live to also fetch every link
+npm run validate-llms
+npm run validate-llms-live
 ```
 All tool scripts should have header comments to explain their purpose and usage.
 

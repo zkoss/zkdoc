@@ -1,0 +1,8 @@
+---
+layout: null
+title: "ZK Pivottable Essentials"
+permalink: /zk_pivottable_essentials/llms.txt
+sitemap: false
+llms_nav: zk_pivottable_essentials
+---
+{% include llms/book.txt %}

@@ -1,0 +1,48 @@
+---
+layout: null
+permalink: /llms.txt
+sitemap: false
+---
+{%- comment -%}
+Site-root llms.txt (https://llmstxt.org/). Sections come from _data/llms.yml;
+each book links to its own /<book>/llms.txt, which lists every page of the book.
+site.url is set by GitHub Pages; the fallback keeps links absolute in local builds.
+{%- endcomment -%}
+{%- assign llms_origin = site.url | default: 'https://docs.zkoss.org' -%}
+{%- comment -%} One pass over site.pages: "|@<url>@|<title>|#<description>" per book llms.txt {%- endcomment -%}
+{%- capture llms_books -%}
+{%- for llms_p in site.pages -%}
+{%- if llms_p.llms_nav -%}
+|@{{ llms_p.url }}@|{{ llms_p.title }}|#{{ llms_p.description | strip_newlines | strip }}
+{%- endif -%}
+{%- endfor -%}
+|@
+{%- endcapture -%}
+# ZK Documentation
+
+> Official documentation for ZK, a Java web UI framework for building enterprise web applications with server-side Java, ZUL markup and the MVC or MVVM pattern.
+
+Each book below links to its own llms.txt, which lists the pages of that book. Pages mark the release that introduced a feature with "since X.Y.Z", and features limited to the commercial PE or EE editions with a CE/PE/EE badge.
+{%- for llms_section in site.data.llms.sections %}
+
+## {{ llms_section.title }}
+{%- for llms_item in llms_section.items -%}
+{%- if llms_item.book -%}
+{%- assign llms_book_url = '/' | append: llms_item.book | append: '/llms.txt' -%}
+{%- assign llms_key = llms_book_url | prepend: '|@' | append: '@|' -%}
+{%- assign llms_entry = llms_books | split: llms_key | last | split: '|@' | first | split: '|#' -%}
+{%- assign llms_line_title = llms_entry[0] -%}
+{%- assign llms_line_url = llms_origin | append: llms_book_url -%}
+{%- assign llms_line_desc = llms_entry[1] -%}
+{%- else -%}
+{%- assign llms_line_title = llms_item.title -%}
+{%- if llms_item.url contains '://' -%}
+{%- assign llms_line_url = llms_item.url -%}
+{%- else -%}
+{%- assign llms_line_url = llms_origin | append: llms_item.url -%}
+{%- endif -%}
+{%- assign llms_line_desc = llms_item.desc -%}
+{%- endif %}
+- [{{ llms_line_title }}]({{ llms_line_url }}): {{ llms_line_desc }}
+{%- endfor -%}
+{%- endfor %}
