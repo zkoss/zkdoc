@@ -10,7 +10,7 @@ browser-dependent resources including JavaScript, CSS, and images.
 ZK can handle this for you automatically by specifying a URL with
 **asterisk** `*`. This feature is supported by all components that
 accept a URL, e.g. the src of [ \<script\>](/zk_component_ref/script)
-or [ \<?script?\>](/zuml_ref/script).
+or [ \<?script?\>](/zuml_ref/processing_instructions/script).
 The algorithm is as follows.
 
 ## Absolute or Relative Path

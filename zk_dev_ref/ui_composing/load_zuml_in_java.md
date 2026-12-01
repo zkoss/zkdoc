@@ -152,7 +152,7 @@ ZUML document directly[^2].
 
 1.  The
     [\<?page?\>](/zuml_ref/page),
-    [\<?script?\>](/zuml_ref/script),
+    [\<?script?\>](/zuml_ref/processing_instructions/script),
     [\<?link?\>](/zuml_ref/link),
     [\<?header?\>](/zuml_ref/header)
     and other directives controlling a page

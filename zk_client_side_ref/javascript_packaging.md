@@ -27,7 +27,7 @@ Alternatively, you could use [the script component]({{site.baseurl}}/zk_componen
 ## Reference a Separate JavaScript File
 
 If there are a lot of JavaScript code, it is better to package them in a
-separate file, and then use [the script directive]({{site.baseurl}}/zuml_ref/script)
+separate file, and then use [the script directive]({{site.baseurl}}/zuml_ref/processing_instructions/script)
 to reference the file in every ZUML page.
 
 ```xml
