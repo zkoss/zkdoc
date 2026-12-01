@@ -11,7 +11,7 @@ description: "Explore ZK 11 Beta: the Marble theme, modern UI components, respon
 
 ZK 11 Beta is now available. It introduces the Marble theme with built-in styling utilities, new UI components, and responsive Grid and Listbox layouts. It also updates accessibility support for WCAG 2.2 AA, improves CSP support, and provides a Software Bill of Materials (SBOM) for dependency reviews.
 
-<a class="btn btn--primary" href="https://zkoss.org/zkdemo11">Explore the New Demo</a>
+<a class="btn btn--primary" href="https://www.zkoss.org/zkdemo11/" target="_blank" rel="noopener">Explore the New Demo</a>
 <a class="btn btn--primary" href="https://www.zkoss.org/product/zk/releasenote/11.0.0-Beta">View Release Notes</a>
 <a class="btn btn--primary" href="https://www.zkoss.org/download/zk">Try ZK 11 Beta</a>
 
@@ -75,6 +75,8 @@ The za11y module updates ZK's accessibility support for WCAG 2.2 Level AA. Valid
 
 *PortalLayout panels can be rearranged through a destination and position menu.*
 
+[See more examples of the WCAG 2.2 AA updates](https://docs.zkoss.org/small-talk/2026/11/29/zk_11_sneak_peek_enhanced_accessibility_for_wcag_2_2_aa.html).
+
 ## Improved CSP Support
 
 {% include edition-availability.html edition="ce" %}
@@ -89,7 +91,7 @@ ZK 11 builds on the CSP configuration introduced in ZK 10.3. In strict-dynamic m
 
 {% include edition-availability.html edition="ce" %}
 
-ZK 11 generates a separate CycloneDX JSON Software Bill of Materials (SBOM) for dependency and license reviews. Use the file matching your edition and version, or generate it from the matching source checkout. The source-build tasks produce standalone JSON reports; adding a normal ZK Maven dependency does not automatically retrieve an SBOM. Include your application's dependencies when building its inventory. [See how to obtain and use the SBOM](/zk_installation_guide/software_bill_of_materials).
+ZK 11 provides a CycloneDX JSON Software Bill of Materials (SBOM) for dependency and license reviews. The Beta binary archive includes it at `doc/sbom.cdx.json`. The ZK Maven Eval repository also provides it as a separate JSON artifact with the `sbom-cyclonedx` classifier. [Download the Beta Eval SBOM for your edition and servlet variant](/zk_installation_guide/software_bill_of_materials#zk-1100-beta-eval-downloads).
 
 ## Additional Enhancements
 
