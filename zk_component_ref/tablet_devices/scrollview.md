@@ -1,75 +1,94 @@
+---
+title: "Scrollview"
+description: "Scrollview: The following example creates a vertically scrolling container and a horizontally scrolling container, each holding several labels:"
+---
 
-# Scrollview
+- **Demonstration:** [Scrollview](https://www.zkoss.org/zkdemo/...)
+- **Java API:** [org.zkoss.zkmax.zul.Scrollview](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zkmax/zul/Scrollview.html)
+- **JavaScript API:** [zkmax.layout.Scrollview](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zkmax.layout.Scrollview.html)
 
-- Java API: [org.zkoss.zkmax.zul.Scrollview](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zkmax/zul/Scrollview.html)
-- JavaScript API:
-  [zkmax.layout.Scrollview](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zkmax.layout.Scrollview.html)
-
+{% include supported-since.html version="6.5.0" %}
+<!--REQUIRED ZK EDITION: EE -->
 {% include edition-availability.html edition="ee" %}
 
 # Employment/Purpose
 
-{% include supported-since.html version=6.5 %} Applications exceeding a browser's
-viewport relies on desktop browsers to automatically generates
-scrollbars by using CSS **overflow** attribute so users can view the
-entire page but this feature, unfortunately, is not available on tablet
-or mobile browsers.
+`Scrollview` is a container that scrolls its child components. The scrolling direction is controlled by the `orient` attribute — either `"vertical"` (default) or `"horizontal"`. On touch devices it provides touch-based scrolling with a bounce effect. On non-touch devices it uses native browser scrolling (`overflow: auto`), so scrollbars and the mouse wheel work. Only scrolling along the axis set by `orient` fires its events.
 
-Scrollview is a container that makes its content scrollable on
-tablet/mobile device with a **rubber band** effect you see on
-iPhone/iPad. When you attempt to scroll past the end of the content
-area, the area still moves slowly with your fingers. Since there is no
-more content, then the area will bounce back to the correct position
-after your fingers leave the screen.
+To get scrolling, set a `height` (vertical) or `width` (horizontal) that is smaller than the content. Without one, the `scrollview` grows with its content.
 
-When end users access your application via a tablet or any mobile
-devices, Scrollview detects and triggers this feature. Oppositely, if
-the application is accessed via a desktop browser, Scrollview remains
-un-triggered while desktop browser will automatically generate
-scrollbars when needed just like before.
+## Common Use Cases
+
+- Wrapping a long list of items in a mobile application so users can scroll through the content.
+- Creating a horizontally scrollable photo strip or card carousel.
+- Nesting a `scrollview` inside a fixed-height region to confine scrolling to a specific area without affecting the page layout.
 
 # Example
 
-You can scroll up/down to see other window components with the following
-sample ZUL.
-[image:ScrollviewExample_Update.png](image:ScrollviewExample_Update.png)
+The following example creates a vertically scrolling container and a horizontally scrolling container, each holding several labels:
 
 ```xml
-<scrollview vflex="1" hflex="1">
-    <zk forEach="1,2,3,4,5">
-        <window title="window ${each}" border="normal" >
-        This is Window ${each}
-        </window>
-    </zk>
-</scrollview>
+<zk>
+    <!-- Vertical scroll (default orient) -->
+    <scrollview height="200px">
+        <vlayout>
+            <label value="Item 1"/>
+            <label value="Item 2"/>
+            <label value="Item 3"/>
+            <label value="Item 4"/>
+            <label value="Item 5"/>
+        </vlayout>
+    </scrollview>
+
+    <!-- Horizontal scroll -->
+    <scrollview orient="horizontal" width="300px">
+        <hlayout>
+            <div width="150px"><label value="Panel A"/></div>
+            <div width="150px"><label value="Panel B"/></div>
+            <div width="150px"><label value="Panel C"/></div>
+        </hlayout>
+    </scrollview>
+</zk>
 ```
 
 # Properties
 
 ## Orient
 
-The default orient of child components inside Scrollview is
-**`vertical`**. You can also change it to **`horizontal`**.
+**Default Value:** `"vertical"`
+
+Sets the scroll direction of the `scrollview`. Only the two values listed below are accepted; any other value throws a `WrongValueException`.
+
+| Value | Meaning |
+|---|---|
+| `"vertical"` | (default) Children scroll top-to-bottom. |
+| `"horizontal"` | Children scroll left-to-right. |
 
 ```xml
-<scrollview vflex="1" hflex="1" orient="horizontal" />
+<!-- Vertical scrollview (default) -->
+<scrollview height="200px">
+    <vlayout>
+        <label value="Row 1"/>
+        <label value="Row 2"/>
+    </vlayout>
+</scrollview>
+
+<!-- Horizontal scrollview -->
+<scrollview orient="horizontal" width="300px">
+    <hlayout>
+        <div width="200px"><label value="Col A"/></div>
+        <div width="200px"><label value="Col B"/></div>
+    </hlayout>
+</scrollview>
 ```
 
 # Supported Events
 
-| Name | Event Type |
-|---|---|
-| `onScroll` | **Event:** [org.zkoss.zk.ui.event.ScrollEvent](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/event/ScrollEvent.html) **In mobile devices:** Denotes that the content of a scrollable component has been scrolled by the user. Notice that you can check if it is scrolled outside/inside boundaries by invoking `getOutOfBound` method in the ScrollEvent. **In desktop:** This event will be triggered when users scroll all the way to the top or to the end of the page. |
-| `onScrolling` | **Event:** [org.zkoss.zk.ui.event.ScrollEvent](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/event/ScrollEvent.html) Denotes that the user is scrolling a scrollable component. |
-
-- Inherited Supported Events: [ XulElement]({{site.baseurl}}/zk_component_ref/xulelement#supported-events)
+| Name | Event Type | Description |
+|---|---|---|
+| `onScroll` | [org.zkoss.zk.ui.event.ScrollEvent](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/event/ScrollEvent.html) | On a touch device, fired after the user finishes scrolling; `isOutOfBound()` is `true` when the position is outside the component boundary (bounce effect). On a non-touch device, fired when the scroll position reaches either end (start or end) of the scroll range, and `isOutOfBound()` is `true` at that point. The `ScrollEvent` carries the new scroll position (`getPos()` / `getPosInDouble()`). |
+| `onScrolling` | [org.zkoss.zk.ui.event.ScrollEvent](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/event/ScrollEvent.html) | Fired while the user is scrolling, on both touch and non-touch devices (scroll in progress). Carries the same position data as `onScroll`. Use this event for live feedback; use `onScroll` for the final position. |
 
 # Supported Children
 
-`*ALL`
-
-# Version History
-
-| Version | Date         | Content             |
-|---------|--------------|---------------------|
-| 6.5.0   | August, 2012 | new added component |
+`*ALL`: Any ZK component may be placed inside a `scrollview`.

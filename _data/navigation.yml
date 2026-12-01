@@ -260,7 +260,7 @@ zk_mvvm_ref:
       - title: Using NavigationModel
         url: /zk_mvvm_ref/advanced/using_navigationmodel
       - title: Performance Tips
-        url: /zk_mvvm_ref/advanced/performance_tips
+        url: /zk_mvvm_ref/advanced/performance-tips
   - title: Configuration
     url: /zk_mvvm_ref/configuration/index
   - title: Annotations in ViewModel
@@ -302,6 +302,8 @@ zk_mvvm_ref:
         url: /zk_mvvm_ref/syntax/smartnotifychange
       - title: "@AutoNotifyChange"
         url: /zk_mvvm_ref/syntax/autonotifychange
+      - title: "@ClientCommand"
+        url: /zk_mvvm_ref/syntax/clientcommand
       - title: "@ToClientCommand"
         url: /zk_mvvm_ref/syntax/toclientcommand
       - title: "@ToServerCommand"
@@ -1151,6 +1153,8 @@ zk_config_ref:
             url: /zk_config_ref/org_zkoss_bind_viewmodel_autonotifychange_enable
           - title: org.zkoss.lang.contextClassLoader.class
             url: /zk_config_ref/org_zkoss_lang_contextclassloader_class
+          - title: org.zkoss.model.selectiveComponentUpdate.enable
+            url: /zk_config_ref/org_zkoss_model_selectivecomponentupdate_enable
           - title: org.zkoss.theme.atlantic.useGoogleFont.disabled
             url: /zk_config_ref/org_zkoss_theme_atlantic_usegooglefont_disabled
           - title: org.zkoss.theme.marble.brand
@@ -1243,6 +1247,8 @@ zk_config_ref:
             url: /zk_config_ref/org_zkoss_zk_wcs_cache
           - title: org.zkoss.zk.ZUML.cache
             url: /zk_config_ref/org_zkoss_zk_zuml_cache
+          - title: org.zkoss.zkex.ui.comet.modernEvent
+            url: /zk_config_ref/org_zkoss_zkex_ui_comet_modernevent
           - title: org.zkoss.zkex.ui.comet.smartconnection.disabled
             url: /zk_config_ref/org_zkoss_zkex_ui_comet_smartconnection_disabled
           - title: org.zkoss.zkplus.cdi.beanManager.jndiName
@@ -1699,6 +1705,8 @@ zk_dev_ref:
             url: /zk_dev_ref/mvc/searchbox_template
           - title: Renderer
             url: /zk_dev_ref/mvc/renderer
+          - title: Grid Renderer
+            url: /zk_dev_ref/mvc/grid_renderer
           - title: Listbox Renderer
             url: /zk_dev_ref/mvc/listbox_renderer
           - title: Tree Renderer
@@ -2119,7 +2127,7 @@ zk_dev_ref:
       - title: Intellij IDEA ZK Plugin
         url: /zk_dev_ref/zkidea
       - title: eclipse puling - ZK Studio
-        url: /zk_studio_essentials/
+        url: /zk_studio_essentials/introduction
       - title: Visual Studio (VS) Code Plugin
         url: /zk_installation_guide/create_and_run_your_first_zk_application_with_visual_studio_code
 zk_component_ref:

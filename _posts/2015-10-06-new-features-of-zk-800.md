@@ -357,7 +357,7 @@ triggered when users scroll all the way to the top or to the end of the
 page. The onScrolling event remains the same as before.
 
 For more information, please consult the [ZK Component
-Reference](/zk_component_ref/tablet_devices/scrollview#scrollview).
+Reference](/zk_component_ref/tablet_devices/scrollview).
 
 ## Rowlayout
 
