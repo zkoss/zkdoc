@@ -3159,3 +3159,10 @@ eval_guide:
         url: /eval-guide/zk-in-ai-driven-development
   - title: "Note"
     url: /eval-guide/note
+  - title: "Practical Selection Guides"
+    url: /eval-guide/selection-guides
+    children:
+      - title: "Java Web UI Frameworks"
+        url: /eval-guide/java-web-ui-frameworks-for-java-teams
+      - title: "UI Frameworks for Spring Boot"
+        url: /eval-guide/choosing-ui-framework-spring-boot-application
