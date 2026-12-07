@@ -5,6 +5,8 @@ toc: true
 
 {% include supported-since.html version="11.0.0" %}
 
+**Scope:** This page applies to the IceBlue theme line (`iceblue` and `iceblue_c`) and to custom themes built on it. Marble, the default theme since ZK 11.0, declares its own variable set. For Marble, see [Marble theme variables]({{site.baseurl}}/zk_style_customization_guide/marble_theme#component-theme-variables).
+
 ZK 11 renames CSS variables whose old names did not describe their purpose consistently. Values remain unchanged unless noted below. If a custom theme overrides an old name, replace it with the new name when upgrading.
 
 # Direct Renames
