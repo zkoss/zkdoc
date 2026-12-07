@@ -212,3 +212,4 @@ the real source file for exact implementation.
 - **Supported Children 只列子元件**：這一節只列出可接受的子元件（或 `*ALL`／`None`），不要寫描述元件本身的句子（如「X accepts only Y」），也不要寫子元件自己的規則；那些內容放到該子元件的章節或頁面。
 - **Small Talk 的外部連結開新分頁**：`_posts/` 內文連到站外（非 `docs.zkoss.org`）的連結一律加 `{:target="_blank"}`，避免訪客離開本站；`redirect_to` 指向站外的文章，由 `_includes/archive-single.html` 在列表上直接以新分頁開啟。
 - **整頁新功能只標一個 since**：整頁介紹某版本新增的功能時，只在頁首放一個 `supported-since.html`；頁內段落不要再重複同一版本的標籤。比整頁更晚才加入的段落才另外標。
+- **Version Upgrade Guide 只列不相容變更**：`zk_dev_ref/upgrade_tips/version_upgrade.md` 的 Breaking Changes 表比照 ZK repo release note，每點只寫「什麼壞了、要做什麼」。新功能或特殊用法（如局部 density）不在此重述，連到專屬頁面；不要寫使用者本來就不必做的事（例如自行載入圖示字型），也不要提已停止支援的主題。
