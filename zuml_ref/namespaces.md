@@ -24,3 +24,64 @@ functionality to ZUML.
 
 For more information of XHTML, ZUL and other component sets, please
 refer to [ the Languages section](/zuml_ref/languages).
+
+# Namespace Parser
+
+{% include supported-since.html version="7.0.3" %}
+
+By default, ZK turns an attribute with your own namespace into a plain
+component property. For example, `u:value` below sets the `value`
+property with the value `hello`. A
+[NamespaceParser](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/metainfo/NamespaceParser.html)
+lets you decide how such an attribute is applied instead.
+
+```xml
+<window xmlns:u="http://example.com/ns/upper">
+    <label u:value="hello"/>
+</window>
+```
+
+Write a class that implements `NamespaceParser` and register it in
+[zk.xml](/zk_config_ref/zk_xml) with a
+[listener](/zk_config_ref/the_listener_element) element.
+
+```java
+public class UpperCaseParser implements NamespaceParser {
+	public boolean isMatched(String nsURI) {
+		return "http://example.com/ns/upper".equals(nsURI);
+	}
+
+	public boolean parse(Attribute attr, ComponentInfo compInfo, PageDefinition pgdef) throws Exception {
+		compInfo.addProperty(attr.getLocalName(), attr.getValue().toUpperCase(), null);
+		return true;
+	}
+
+	public int getPriority() {
+		return 0;
+	}
+}
+```
+
+```xml
+<zk>
+    <listener>
+        <listener-class>com.example.ns.UpperCaseParser</listener-class>
+    </listener>
+</zk>
+```
+
+ZK consults the parsers for attributes in a custom namespace. Attributes
+that ZK processes itself, such as the `zk` namespace's `if` and `forEach`,
+are handled before any parser runs. The methods work as follows:
+
+- `isMatched(nsURI)` returns `true` for each namespace URI the parser handles.
+- `parse(attr, compInfo, pgdef)` applies the attribute to the component.
+  Return `true` if the attribute is handled. Return `false` to let the next
+  parser try it. If no parser handles the attribute, ZK adds it as a plain
+  property.
+- `getPriority()` sets the order in which parsers run. A higher value runs
+  first.
+
+ZK Binder registers its own parser, `ClientBinderCommandParser`. For event
+attributes on native elements or in the client namespace, it turns
+`@command(...)` and `@global-command(...)` values into client-side calls.
