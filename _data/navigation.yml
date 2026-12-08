@@ -1040,6 +1040,8 @@ zk_style_customization_guide:
         url: /zk_style_customization_guide/migration_guides/color-variable-reference
       - title: Component-level variable reference
         url: /zk_style_customization_guide/migration_guides/component-level-variable-reference
+      - title: Theme Pack themes with IceBlue variables
+        url: /zk_style_customization_guide/migration_guides/theme_pack_to_iceblue_css_variables
 zk_config_ref:
   - title: The Library Properties
     url: /zk_config_ref/the_library_properties

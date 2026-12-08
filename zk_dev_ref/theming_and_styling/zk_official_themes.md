@@ -8,7 +8,7 @@ ZK includes a default theme with the framework. Use the table to find the defaul
 
 | ZK version | Default theme | Add-on themes |
 |---|---|---|
-| ZK 11 and later | [Marble](#marble) | IceBlue, IceBlue Compact, ZK Theme Pack, ZK Theme Pack Compact |
+| ZK 11 and later | [Marble](#marble) | IceBlue, IceBlue Compact |
 | ZK 10.x | IceBlue | IceBlue Compact, ZK Theme Pack, ZK Theme Pack Compact |
 | ZK 8.6–9.x | IceBlue | IceBlue Compact, Sapphire, Silvertail, Atlantic, ZK Theme Pack, ZK Theme Pack Compact |
 | ZK 8.5 | IceBlue | Sapphire, Silvertail, Atlantic, ZK Theme Pack |
@@ -24,6 +24,8 @@ If you upgrade from ZK 8.5–10.x and want to keep the IceBlue appearance, add t
 # ZK Theme Pack
 
 ZK Theme Pack provides light, dark, and mix-and-match palettes based on IceBlue. Use a Theme Pack version that matches your ZK release. [Theme Pack live demo](https://www.zkoss.org/zkthemepackdemo/).
+
+**Note:** ZK Theme Pack is no longer maintained as of ZK 11. ZK 11 uses Marble as its default theme, which supports CSS variables. If you keep IceBlue and want the look of a Theme Pack theme, see [Theme Pack Themes with IceBlue CSS Variables]({{site.baseurl}}/zk_style_customization_guide/migration_guides/theme_pack_to_iceblue_css_variables).
 
 ## How to Apply
 
