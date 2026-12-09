@@ -115,7 +115,7 @@ async function main() {
   warnings.forEach(w => console.log(`WARN  ${w}`));
   errors.forEach(e => console.log(`ERROR ${e}`));
   console.log(`${errors.length} error(s), ${warnings.length} warning(s).`);
-  process.exit(errors.length ? 1 : 0);
+  process.exitCode = errors.length ? 1 : 0; // not process.exit(): it can cut off piped stdout
 }
 
 main();

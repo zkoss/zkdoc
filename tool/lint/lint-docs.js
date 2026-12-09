@@ -13,6 +13,10 @@
  *   ZK002  blank-line-issues     — blank lines inside tables, missing around fences, 2+ consecutive blanks
  *   ZK003  missing-alt-text      — Markdown image with empty/whitespace alt text
  *   ZK004  anchor-case           — internal link fragment that kramdown never generates
+ *   ZK005  small-talk-external-blank — _posts/ external link without {:target="_blank"} (only rule run on _posts/)
+ *   ZK006  supported-events      — component page without a "Supported Events" section
+ *   ZK007  front-matter-title    — page without front matter, or front matter without title
+ *   ZK008  zkmax-ee-badge        — zkmax (EE-only) component page without the EE edition badge
  */
 
 const fs = require('fs');
@@ -24,6 +28,10 @@ const { check: checkZK001 } = require('./rules/liquid-in-table-cell');
 const { check: checkZK002, fix: fixZK002 } = require('./rules/blank-line-issues');
 const { check: checkZK003 } = require('./rules/missing-alt-text');
 const { check: checkZK004, collectDeclaredIds } = require('./rules/anchor-case');
+const { check: checkZK005 } = require('./rules/small-talk-external-blank');
+const { check: checkZK006 } = require('./rules/supported-events');
+const { check: checkZK007 } = require('./rules/front-matter-title');
+const { check: checkZK008 } = require('./rules/zkmax-ee-badge');
 
 const REPO_ROOT = path.resolve(__dirname, '..', '..');
 const INCLUDES_DIR = path.join(REPO_ROOT, '_includes');
@@ -53,8 +61,9 @@ async function collectFiles(inputPaths) {
     // Default: all docs directories, plus the shared content fragments they
     // pull in (same set fix-alt-text.js walks). docs-dirs.js is left alone
     // because tool/cleanup/ scripts mutate whatever is on that list.
+    // _posts/ is added here for ZK005 only (see lintFile).
     const files = [];
-    for (const dir of [...DOCS_DIRECTORIES, '../../_includes']) {
+    for (const dir of [...DOCS_DIRECTORIES, '../../_includes', '../../_posts']) {
         const abs = path.resolve(__dirname, dir);
         if (fs.existsSync(abs)) {
             const found = await glob('**/*.md', { cwd: abs, absolute: true });
@@ -62,6 +71,24 @@ async function collectFiles(inputPaths) {
         }
     }
     return files;
+}
+
+function lintFile(lines, rel, declaredIds) {
+    // Small Talk articles follow their own conventions; only the new-tab rule applies.
+    if (rel.split(path.sep)[0] === '_posts') {
+        return { all: checkZK005(lines), fixable: [] };
+    }
+    const issues002 = checkZK002(lines);
+    const all = [
+        ...checkZK001(lines, INCLUDES_DIR),
+        ...issues002,
+        ...checkZK003(lines),
+        ...checkZK004(lines, declaredIds),
+        ...checkZK006(lines, rel),
+        ...checkZK007(lines, rel),
+        ...checkZK008(lines, rel),
+    ];
+    return { all, fixable: issues002 };
 }
 
 async function main() {
@@ -82,11 +109,8 @@ async function main() {
         const lines = content.split('\n');
         const rel = path.relative(REPO_ROOT, file);
 
-        const issues001 = checkZK001(lines, INCLUDES_DIR);
-        const issues002 = checkZK002(lines);
-        const issues003 = checkZK003(lines);
-        const issues004 = checkZK004(lines, declaredIds);
-        const allIssues = [...issues001, ...issues002, ...issues003, ...issues004].sort((a, b) => a.lineNumber - b.lineNumber);
+        const { all, fixable: issues002 } = lintFile(lines, rel, declaredIds);
+        const allIssues = all.sort((a, b) => a.lineNumber - b.lineNumber);
 
         if (allIssues.length > 0) {
             filesWithIssues++;
@@ -113,7 +137,7 @@ async function main() {
         console.log(`Fixed ${fixedCount} file(s).`);
     }
 
-    process.exit(totalIssues > 0 && !fixMode ? 1 : 0);
+    process.exitCode = totalIssues > 0 && !fixMode ? 1 : 0; // not process.exit(): it can cut off piped stdout
 }
 
 main().catch(err => {

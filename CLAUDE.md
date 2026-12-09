@@ -55,14 +55,15 @@ The `tool/` directory contains Node.js utilities for content management:
 # Install tool dependencies
 cd tool && npm install
 
-# Validate all links in documentation
-npm run validate-links
+# Run every doc check (lint, production build, links, rendered tables, llms.txt);
+# fails only on issues not recorded in tool/verify/baseline.json
+npm run verify
+npm run verify -- --no-build        # reuse ../_site; only right after a full `jekyll build --config _config.yml`
+                                    # (preview.sh output is incremental + dev config and can be stale)
+npm run verify-baseline             # record current issues as known (after fixing old ones)
 
-# Save link validation results
-npm run validate-links-save
-
-# Validate links by individual books
-npm run validate-by-books
+# Check internal links, images, anchors and navigation.yml URLs in a built site
+npm run check-site-links
 
 # Convert navigation URLs to lowercase
 npm run lowercase-nav-urls
@@ -96,9 +97,10 @@ All tool scripts should have header comments to explain their purpose and usage.
 
 #### Linting Tool (`tool/lint/`)
 Two-tier Liquid-aware Markdown linter. All linter code lives under `tool/lint/`:
-- `lint-docs.js` — Tier 1: fast source-level lint with two custom rules
+- `lint-docs.js` — Tier 1: fast source-level lint with custom rules ZK001–ZK008
   - ZK001 `liquid-in-table-cell`: detects `{% include X %}` inside table cells where X emits block HTML
   - ZK002 `blank-line-issues`: blank lines in tables, missing blanks around fences, 2+ consecutive blanks
+  - ZK003–ZK008: missing alt text, impossible anchors, Small Talk external links without `{:target="_blank"}`, component pages without Supported Events, pages without front matter `title`, zkmax components without the EE badge (full table in `tool/lint/README.md`)
 - `lint-rendered.js` — Tier 2: post-build HTML checker using cheerio; maps issues back to source `.md`
 - `rules/` — shared modules: `docs-dirs.js`, `liquid-mask.js`, `include-classifier.js`, `liquid-in-table-cell.js`, `blank-line-issues.js`
 
@@ -211,5 +213,5 @@ the real source file for exact implementation.
 - **每個元件頁都要有 Supported Events 區塊**：`zk_component_ref/` 的元件頁一律要有這一節（放在 Supported Children 之前、標題層級與同頁兄弟章節一致）。元件沒有自己的事件時，寫 `- Inherited Supported Events: [Parent](.../parent#supported-events)` 連到 parent class 的同一節；根類別（AbstractComponent）寫 `None`。連結指向缺這一節的頁面時，補區塊，不要拿掉 anchor。
 - **Supported Children 只列子元件**：這一節只列出可接受的子元件（或 `*ALL`／`None`），不要寫描述元件本身的句子（如「X accepts only Y」），也不要寫子元件自己的規則；那些內容放到該子元件的章節或頁面。
 - **Small Talk 的外部連結開新分頁**：`_posts/` 內文連到站外（非 `docs.zkoss.org`）的連結一律加 `{:target="_blank"}`，避免訪客離開本站；`redirect_to` 指向站外的文章，由 `_includes/archive-single.html` 在列表上直接以新分頁開啟。
-- **整頁新功能只標一個 since**：整頁介紹某版本新增的功能時，只在頁首放一個 `supported-since.html`；頁內段落不要再重複同一版本的標籤。比整頁更晚才加入的段落才另外標。
+- **整頁新功能只標一個 since**：整頁介紹某版本新增的功能時，只在頁首放一個 `supported-since.html`；頁內段落不要再重複同一版本的標籤。比整頁更晚才加入的段落才另外標。一頁內有多個段落各自描述不同版本才支援的功能時，各標各的 since 是正常的，不要做成「每頁只能有一個 since」的機械檢查。Why: 使用者 2026-12-09 指出這類頁面常見，該檢查會誤報。
 - **Version Upgrade Guide 只列不相容變更**：`zk_dev_ref/upgrade_tips/version_upgrade.md` 的 Breaking Changes 表比照 ZK repo release note，每點只寫「什麼壞了、要做什麼」。新功能或特殊用法（如局部 density）不在此重述，連到專屬頁面；不要寫使用者本來就不必做的事（例如自行載入圖示字型），也不要提已停止支援的主題。

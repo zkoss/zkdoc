@@ -18,7 +18,7 @@
  *      to canonical H2 casing, remove forbidden sections, reorder to template order).
  *   4. Idempotent: record applied ids in .applied.json (skip on re-run), rejected (unchecked)
  *      ids in .rejected.json.
- *   5. Post-apply validation: run `npm run lint-docs` + `npm run validate-links` unless --no-validate.
+ *   5. Post-apply validation: run `npm run verify` (all doc checks, new issues only) unless --no-validate.
  *
  * Usage:
  *   node apply-gap-report.js [--dry-run] [--component <name>] [--no-validate] [--report]
@@ -343,12 +343,8 @@ function main() {
   let lintPass = true;
   if (args.validate && touched.length) {
     try {
-      console.log('\nRunning lint-docs…');
-      execSync('npm run lint-docs', { cwd: ROOT, stdio: 'inherit' });
-    } catch (e) { lintPass = false; }
-    try {
-      console.log('\nRunning validate-links…');
-      execSync('npm run validate-links', { cwd: ROOT, stdio: 'inherit' });
+      console.log('\nRunning verify…');
+      execSync('npm run verify', { cwd: path.join(ROOT, 'tool'), stdio: 'inherit' });
     } catch (e) { lintPass = false; }
   }
   updateProgress(touched, lintPass);

@@ -1,0 +1,46 @@
+# Runs every documentation check (tool/verify/verify.js) and fails on issues
+# that are not in tool/verify/baseline.json.
+#
+# Pages publishes master on push, so for a direct push this reports AFTER the
+# site is live; run `cd tool && npm run verify` locally before pushing to catch
+# problems first.
+name: Verify docs
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  verify:
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '2.7'
+
+      # The Gemfile pins minimal-mistakes-jekyll to a path on the maintainer's
+      # machine; the site uses remote_theme, so the build does not need it.
+      - name: Install Jekyll
+        run: |
+          sed -i '/minimal-mistakes-jekyll/d' Gemfile
+          bundle install --jobs 4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: tool/package-lock.json
+
+      - name: Install tool dependencies
+        working-directory: tool
+        env:
+          PUPPETEER_SKIP_DOWNLOAD: 'true'
+        run: npm ci
+
+      - name: Verify
+        working-directory: tool
+        run: npm run verify
