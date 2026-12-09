@@ -22,8 +22,16 @@ Fast, runs on raw `.md` files. Custom rules understand Liquid syntax.
 | blank-line-issues | ZK002 | Blank lines inside tables, missing blanks around fences, 2+ consecutive blanks |
 | missing-alt-text | ZK003 | Markdown image `![](path)` (or `![ ](path)`) with empty/whitespace alt text |
 | anchor-case | ZK004 | Internal link fragment that kramdown's auto_ids never generates (MediaWiki leftovers like `#Model-Driven_Rendering`) |
+| small-talk-external-blank | ZK005 | `_posts/` link to another site without `{:target="_blank"}` (the only rule run on `_posts/`) |
+| supported-events | ZK006 | Component page without a `Supported Events` heading |
+| front-matter-title | ZK007 | Page without front matter, with invalid YAML, or without `title` (`_includes/` skipped) |
+| zkmax-ee-badge | ZK008 | Page of a zkmax (EE-only) component without `{% include edition-availability.html edition="ee" %}` |
 
-ZK001, ZK003 and ZK004 are report-only. ZK002 supports `--fix` (whitespace only, never touches content).
+ZK006 and ZK008 decide which pages are component pages from the committed
+`tool/component-facts/component-facts.json` (page `zk_component_ref/<name>.md` at the book root;
+`tablet_devices/` variants are not matched), so they need no ZK source checkout.
+
+ZK001 and ZK003–ZK008 are report-only. ZK002 supports `--fix` (whitespace only, never touches content).
 Remediate ZK003 with `npm run fix-alt-text` (dry-run) / `npm run fix-alt-text-apply`.
 
 ZK004 prints a `likely "#..."` suggestion, but it is derived from the fragment text rather
@@ -39,6 +47,14 @@ Thorough, post-build check. Walks `_site/**/*.html` with cheerio and checks:
 - Stray `<div>`/`<p>` directly inside `<tr>` (block Liquid leaked in)
 
 Maps HTML issues back to source `.md` via permalink front matter.
+
+## Running every check: `npm run verify`
+
+`tool/verify/verify.js` runs lint-docs, a production `jekyll build`, `links/check-site-links.js`,
+lint-rendered and validate-llms, and fails only on issues not recorded in `tool/verify/baseline.json`.
+Issues are keyed by file + rule + message, not line number. After fixing old issues, run
+`npm run verify-baseline` so they cannot come back unnoticed. CI runs the same command
+(`.github/workflows/verify-docs.yml`).
 
 ## Adding a rule
 
