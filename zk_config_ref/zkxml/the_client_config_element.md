@@ -28,7 +28,7 @@ optional.
 | [send-client-errors]({{site.baseurl}}/zk_config_ref/the_send_client_errors_element) | boolean | Sends client-side errors to the server. Default is `false`. |
 | [init-crash-script]({{site.baseurl}}/zk_config_ref/the_init_crash_script_element) | string | Script to run when the client engine fails to initialize. |
 | [init-crash-timeout]({{site.baseurl}}/zk_config_ref/the_init_crash_timeout_element) | non-negative integer | Timeout used with the init crash script. |
-| enable-history-state | boolean | Set to `false` to disable the ZK history API integration. Default is `true`. |
+| [enable-history-state]({{site.baseurl}}/zk_config_ref/the_enable_history_state_element) | boolean | Set to `false` to disable the ZK history API integration. Default is `true`. |
 | [package]({{site.baseurl}}/zk_config_ref/the_package_element) | `package-name` element | Adds a client-side JavaScript package. See [JavaScript Packaging]({{site.baseurl}}/zk_client_side_ref/javascript_packaging). |
 | data-handler | `name`, one or more `script`, optional `override` and `link` | Registers client scripts and stylesheet links under a name. |
 | [error-reload]({{site.baseurl}}/zk_config_ref/the_error_reload_element) | `error-code`, `reload-uri`, optional `device-type` and `connection-type` | When the client gets the given error code, it reloads from `reload-uri`. Use `false` as the URI to disable the reload. |

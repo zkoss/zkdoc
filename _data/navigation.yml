@@ -1072,6 +1072,8 @@ zk_config_ref:
             url: /zk_config_ref/the_debug_js_element
           - title: disable-behind-modal
             url: /zk_config_ref/the_disable_behind_modal_element
+          - title: enable-history-state
+            url: /zk_config_ref/the_enable_history_state_element
           - title: enable-source-map
             url: /zk_config_ref/the_enable_source_map_element
           - title: error-reload
