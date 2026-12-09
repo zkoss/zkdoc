@@ -304,4 +304,4 @@ Fileupload.setTemplate("~./WEB-INF/zul/myupload.zul");
 
 `*NONE`
 
-[^1]: Prior to 5.0, it is default to enabled. Refer to [ ZK Configuration Reference: disable-event-thread]({{site.baseurl}}/zk_config_ref/the_system_config_element#The_disable-event-thread_Element).
+[^1]: Prior to 5.0, it is default to enabled. Refer to [ ZK Configuration Reference: disable-event-thread]({{site.baseurl}}/zk_config_ref/the_disable_event_thread_element).

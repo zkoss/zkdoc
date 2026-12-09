@@ -1066,7 +1066,7 @@ zk_config_ref:
     url: /zk_config_ref/zk_xml
     children:
       - title: client-config
-        url: /zk_config_ref/the_client_config_element
+        url: /zk_config_ref/zkxml/the_client_config_element
         children:
           - title: debug-js
             url: /zk_config_ref/the_debug_js_element
@@ -1114,7 +1114,7 @@ zk_config_ref:
           - title: theme-provider-class
             url: /zk_config_ref/the_theme_provider_class_element
       - title: device-config
-        url: /zk_config_ref/the_device_config_element
+        url: /zk_config_ref/zkxml/the_device_config_element
         children:
           - title: device-class
             url: /zk_config_ref/the_device_class_element
@@ -1129,7 +1129,7 @@ zk_config_ref:
       - title: error-page
         url: /zk_config_ref/the_error_page_element
       - title: language-config
-        url: /zk_config_ref/the_language_config_element
+        url: /zk_config_ref/zkxml/the_language_config_element
       - title: library-property
         url: /zk_config_ref/the_library_property_element
         children:
@@ -1388,7 +1388,7 @@ zk_config_ref:
           - title: preserve-all-blank
             url: /zk_config_ref/preserve_all_blank
       - title: listener
-        url: /zk_config_ref/the_listener_element
+        url: /zk_config_ref/zkxml/the_listener_element
         children:
           - title: The org.zkoss.zk.ui.event.EventThreadCleanup interface
             url: /zk_config_ref/the_org_zkoss_zk_ui_event_eventthreadcleanup_interface
@@ -1439,7 +1439,7 @@ zk_config_ref:
           - title: The org.zkoss.xel.VariableResolver interface
             url: /zk_config_ref/the_org_zkoss_xel_variableresolver_interface
       - title: preference
-        url: /zk_config_ref/the_preference_element
+        url: /zk_config_ref/zkxml/the_preference_element
         children:
           - title: The Preferences
             url: /zk_config_ref/the_preferences
@@ -1473,7 +1473,7 @@ zk_config_ref:
           - title: timer-keep-alive
             url: /zk_config_ref/the_timer_keep_alive_element
       - title: system-config
-        url: /zk_config_ref/the_system_config_element
+        url: /zk_config_ref/zkxml/the_system_config_element
         children:
           - title: au-decoder-class
             url: /zk_config_ref/the_au_decoder_class_element
@@ -1542,7 +1542,7 @@ zk_config_ref:
       - title: system-property
         url: /zk_config_ref/the_system_property_element
       - title: zscript-config
-        url: /zk_config_ref/the_zscript_config_element
+        url: /zk_config_ref/zkxml/the_zscript_config_element
   - title: JAR File's config.xml
     url: /zk_config_ref/jar_files_config_xml
     children:

@@ -70,7 +70,7 @@ register a system-level initiator, rather than specifying it on every
 page.
 
 It could be done by specifying the initiator you implemented in
-`WEB-INF/zk.xml` as follows. For more information, please refer to [ZK Configuration Reference]({{site.baseurl}}/zk_config_ref/the_listener_element).
+`WEB-INF/zk.xml` as follows. For more information, please refer to [ZK Configuration Reference]({{site.baseurl}}/zk_config_ref/zkxml/the_listener_element).
 
 ```xml
 <listener>

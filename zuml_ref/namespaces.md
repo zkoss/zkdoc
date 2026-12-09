@@ -43,7 +43,7 @@ lets you decide how such an attribute is applied instead.
 
 Write a class that implements `NamespaceParser` and register it in
 [zk.xml](/zk_config_ref/zk_xml) with a
-[listener](/zk_config_ref/the_listener_element) element.
+[listener](/zk_config_ref/zkxml/the_listener_element) element.
 
 ```java
 public class UpperCaseParser implements NamespaceParser {

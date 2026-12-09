@@ -400,7 +400,7 @@ To register it, specify the composer you implemented in
 </listener>
 ```
 
-For more information, please refer to [ZK Configuration Reference/zk.xml]({{site.baseurl}}/zk_config_ref/the_listener_element).
+For more information, please refer to [ZK Configuration Reference/zk.xml]({{site.baseurl}}/zk_config_ref/zkxml/the_listener_element).
 
 Each time a ZK page, including ZK pages and richlets, is created, ZK
 will instantiate one instance for each registered system-level composer
