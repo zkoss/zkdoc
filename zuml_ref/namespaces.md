@@ -85,3 +85,35 @@ are handled before any parser runs. The methods work as follows:
 ZK Binder registers its own parser, `ClientBinderCommandParser`. For event
 attributes on native elements or in the client namespace, it turns
 `@command(...)` and `@global-command(...)` values into client-side calls.
+
+## Ignoring IDE Metadata Attributes
+
+Some tools add their own attributes to a ZUL page, such as `xml:id` or
+`xml:lang`. Without a parser, ZK drops the prefix and applies the attribute
+as a plain property. The page then misbehaves in one of two ways:
+
+- `<window id="win" xml:id="meta-id">` ends up with the id `meta-id`.
+- `<window xml:lang="en">` fails with `PropertyNotFoundException: Method setLang not found for class org.zkoss.zul.Window`.
+
+A parser that returns `true` without applying anything tells ZK to skip
+these attributes. It matches the metadata namespace and the `xml:` namespace
+`http://www.w3.org/XML/1998/namespace`:
+
+```java
+public class IgnoreForeignNamespaceParser implements NamespaceParser {
+	public boolean isMatched(String nsURI) {
+		return "urn:example:meta".equals(nsURI)
+				|| "http://www.w3.org/XML/1998/namespace".equals(nsURI);
+	}
+
+	public boolean parse(Attribute attr, ComponentInfo compInfo, PageDefinition pgdef) {
+		return true; // handled: ignore the attribute
+	}
+
+	public int getPriority() {
+		return 0;
+	}
+}
+```
+
+Register it in zk.xml the same way as the parser above.
