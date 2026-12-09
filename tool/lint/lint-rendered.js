@@ -155,7 +155,7 @@ async function main() {
 
     console.log('');
     console.log(`Checked ${htmlFiles.length} HTML file(s). Found ${totalIssues} issue(s) in ${filesWithIssues} file(s).`);
-    process.exit(totalIssues > 0 ? 1 : 0);
+    process.exitCode = totalIssues > 0 ? 1 : 0; // not process.exit(): it can cut off piped stdout
 }
 
 main().catch(err => {
