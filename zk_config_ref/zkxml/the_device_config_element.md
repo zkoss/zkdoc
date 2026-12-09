@@ -31,15 +31,16 @@ The `timeout-uri`, `timeout-message`, and `automatic-timeout` children apply
 only when the element is declared in `WEB-INF/zk.xml`. ZK ignores them in a
 JAR file's `config.xml`.
 
-The following example, taken from the ZK source Javadoc, declares a custom
-device type with its device class and an unavailable message.
+The following example declares a custom device type with its device class, an
+unavailable message, and a server push class. `MyDevice` extends `AjaxDevice`,
+and `MyServerPush` extends `PollingServerPush`.
 
 ```xml
 <device-config>
     <device-type>superajax</device-type>
-    <device-class>my.MyDevice</device-class>
+    <device-class>org.zkoss.reference.developer.config.MyDevice</device-class>
     <unavailable-message>error message</unavailable-message>
-    <server-push-class>my.MyServerPush</server-push-class>
+    <server-push-class>org.zkoss.reference.developer.config.MyServerPush</server-push-class>
 </device-config>
 ```
 
