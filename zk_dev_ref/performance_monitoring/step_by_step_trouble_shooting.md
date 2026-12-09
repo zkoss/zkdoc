@@ -550,7 +550,7 @@ Or you can access Statistics in Java code:
 
 related documentation
 
-- [The org.zkoss.zk.ui.util.Monitor interface](/zk_config_ref/The_org.zkoss.zk.ui.util.Monitor_interface)
+- [The org.zkoss.zk.ui.util.Monitor interface](/zk_config_ref/the_org_zkoss_zk_ui_util_monitor_interface)
 - http://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/util/Statistic.html
 
 If you see more Sessions than you expect, your session/desktop timeout

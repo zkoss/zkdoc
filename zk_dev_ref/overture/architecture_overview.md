@@ -103,7 +103,7 @@ enhanced later as the project progresses.
 
 # Execution Flow of Serving an Ajax Request
 
-![Architecture s]({{site.baseurl}}/zk_dev_ref/images/architecture-s.png)
+![Architecture s]({{site.baseurl}}/zk_dev_ref/images/architecture_s.png)
 
 1.  The execution flow starts from a widget or the application. This is
     usually caused by the user's activity (or the application's

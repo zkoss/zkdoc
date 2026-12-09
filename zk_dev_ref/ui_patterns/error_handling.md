@@ -142,7 +142,7 @@ For example, suppose we have the following code:
 Then, if you click the button, the following error message will be
 shown.
 
-![Exception au](/zk_dev_ref/images/Exception-au.png)
+![Exception au](/zk_dev_ref/images/exception_au.png)
 
 ## Configure Error Handling Page
 
@@ -215,7 +215,7 @@ KillerApp encounters an error: ${requestScope['javax.servlet.error.message']}
 
 Then, when the button is clicked, the following will be shown.
 
-![Exception au2](/zk_dev_ref/images/Exception-au2.png)
+![Exception au2](/zk_dev_ref/images/exception_au2.png)
 
 # Handling a Custom Exception
 

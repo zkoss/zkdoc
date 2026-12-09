@@ -128,7 +128,7 @@ by adding the following to `/WEB-INF/zk.xml`
 
 # File Download and browser processed links
 
-Similar to [ file download link problem]({{site.baseurl}}/zk_component_ref/a#File_download_link_problem),
+Similar to [ file download link problem]({{site.baseurl}}/zk_component_ref/a#file-download-via-download-attribute),
 if you specify `href` to use a button for downloading, or if you are
 using a browser-processed link such as `mailto:`, `tel:`, or other
 similar user-processed instruction which would trigger a page unloading

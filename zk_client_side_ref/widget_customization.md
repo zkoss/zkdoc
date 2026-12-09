@@ -176,7 +176,7 @@ the following:
 
 - [<script> component]({{site.baseurl}}/zk_component_ref/script)
 - HTML `<script>`
-- [<?script ?> directive](ZUML Reference/ZUML/Processing Instructions/script)
+- [<?script ?> directive](/zuml_ref/processing_instructions/script)
 
 ## Application Scope
 

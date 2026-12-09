@@ -72,7 +72,7 @@ specifying different locale value:
 ![](/assets/images/small-talk/jp_calendar.jpg "jp-calendar.jpg")
 ![](/assets/images/small-talk/buddhist_calendar.jpg "buddhist-calendar.jpg")
 
-Read [ZK Component Reference - Datebox Era Calendar](/zk_component_ref/datebox#era-calendar)
+Read [ZK Component Reference - Datebox Era Calendar](/zk_component_ref/datebox#multiple-eras-calendar)
 for details.
 
 ## Grid/Listbox/Tree Supports Sticky Headers

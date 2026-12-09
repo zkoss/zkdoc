@@ -161,9 +161,9 @@ ZUML document directly[^2].
     add CSS with these directives in a ZUML document loaded in this way.
 2.  On the other hand, when
     [\<?function-mapper?\>](/zuml_ref/processing_instructions/function_mapper),
-    [\<?variable-resolver?\>](/zuml_ref/variable_resolver)
+    [\<?variable-resolver?\>](/zuml_ref/processing_instructions/variable_resolver)
     and
-    [\<?component?\>](/zuml_ref/component)
+    [\<?component?\>](/zuml_ref/processing_instructions/component)
     work correctly, they decide how a ZUML document is parsed rather
     than how the current page ([org.zkoss.zk.ui.Page](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Page.html))
     should be.

@@ -8,5 +8,5 @@ The key feature is that ViewModel knows nothing about View's visual elements gua
 * **Better reusability.** It will be lower cost to design different views for different devices with a common ViewModel for **responsive design**. For a desktop browser with a bigger screen, more information can be shown on one page; while for a smart phone with limited display space, designing a wizard-based step-by-step operation UI can be done without the need to change (much of) the ViewModel.
 * **Better testability.** Since ViewModel does not "see" the presentation layer, developers can unit-test the ViewModel class easily without UI elements.
 
-[4]: Design by contract
+\[4\]: Design by contract
 http://en.wikipedia.org/wiki/Design_by_contract

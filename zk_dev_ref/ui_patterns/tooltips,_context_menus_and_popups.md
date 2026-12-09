@@ -181,7 +181,7 @@ format:
 </zk>
 ```
 
-Check [Popup Component]({{site.baseurl}}/zk_component_ref/popup#A_Way_to_Specify_the_Position_of_the_Popup_Component)
+Check [Popup Component]({{site.baseurl}}/zk_component_ref/popup#position)
 for detailed description.
 
 The position is now more customizable and can be done by specifying a

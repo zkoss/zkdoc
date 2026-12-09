@@ -11,7 +11,7 @@ description: "The org.zkoss.zk.ui.util.Initiator interface: A listener could imp
 A listener could implement
 [org.zkoss.zk.ui.util.Initiator](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/util/Initiator.html) to
 handle the initialization of a ZUML page and richlets, as if it is
-specified in [the init directive](/zuml_ref/init).
+specified in [the init directive](/zuml_ref/processing_instructions/init).
 This kind of listeners is called system-level initiators.
 
 Each time a ZK page is created, ZK will instantiate one instance for

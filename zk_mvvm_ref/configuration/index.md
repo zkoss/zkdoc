@@ -22,7 +22,7 @@ Then use them by converter name.
 <label value="@load(vm.message) @converter('bar')"/>
 ```
 
-[1]: Application level converter only has one instance and is shared between all binders.
+\[1\]: Application level converter only has one instance and is shared between all binders.
 
 Register Application Level Validators
 =====================================
@@ -46,7 +46,7 @@ Then use them by validator name.
 <textbox value="@bind(vm.value) @validator('bar')"/>
 ```
 
-[1]: Application level validator only has one instance and is shared between all binders.
+\[1\]: Application level validator only has one instance and is shared between all binders.
 
 Print ZK Bind Debugging Information
 ===================================

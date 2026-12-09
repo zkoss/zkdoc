@@ -58,8 +58,8 @@ suggested to use zscript for production systems.
 
 | Technology | Documentation Links |
 |------------|-------------------|
-| MVC | <ul><li>[ZK Developer's Reference: MVC](/zk_dev_ref/mvc/mvc)</li><li>[ZK Developer's Reference: MVVM](ZK_Developer's_Reference/MVVM)</li><li>[ZK Developer's Reference: Performance Tips](/zk_dev_ref/performance_tips/use_compiled_java_codes)</li><li>[org.zkoss.zk.ui.util.Composer](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/util/Composer.html) and [org.zkoss.zk.ui.select.SelectorComposer](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/select/SelectorComposer.html)</li></ul> |
-| ZSCRIPT | <ul><li>[ZK Developer's Reference: Scripts in ZUML](/zk_dev_ref/ui_composing/scripts_in_zuml)</li><li>[ZK Studio Essentials: MVC Extractor]({{site.baseurl}}/zk_studio_essentials/zscript_to_mvc_extractor)</li></ul> |
+| MVC | <ul><li>[ZK Developer's Reference: MVC](/zk_dev_ref/mvc/mvc)</li><li>[ZK Developer's Reference: MVVM](/zk_mvvm_ref/)</li><li>[ZK Developer's Reference: Performance Tips](/zk_dev_ref/performance_tips/use_compiled_java_codes)</li><li>[org.zkoss.zk.ui.util.Composer](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/util/Composer.html) and [org.zkoss.zk.ui.select.SelectorComposer](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/select/SelectorComposer.html)</li></ul> |
+| ZSCRIPT | <ul><li>[ZK Developer's Reference: Scripts in ZUML](/zk_dev_ref/ui_composing/scripts_in_zuml)</li><li>ZK Studio Essentials: MVC Extractor</li></ul> |
 
 # [Data Binding]({{site.baseurl}}/zk_mvvm_ref/data_binding/index)
 
@@ -130,9 +130,9 @@ more information, please refer to the [ZK Developer's Reference: HTML Tags]({{si
 
 | Technology | Documentation Links |
 |------------|-------------------|
-| ZUML | <ul><li>[ZK Developer's Reference: ZUML](ZK_Developer's_Reference/ui_composing/ZUML)</li><li>[ZK Developer's Reference: HTML Tags](/zk_dev_ref/ui_patterns/html_tags)</li></ul> |
+| ZUML | <ul><li>[ZK Developer's Reference: ZUML](/zk_dev_ref/ui_composing/zuml)</li><li>[ZK Developer's Reference: HTML Tags](/zk_dev_ref/ui_patterns/html_tags)</li></ul> |
 | Richlet | <ul><li>[ZK Developer's Reference: Richlet](/zk_dev_ref/ui_composing/richlet)</li></ul> |
-| JSP | <ul><li>[ZK Developer's Reference: Use ZK in JSP](ZK_Developer's_Reference/integration/Use_ZK_in_JSP) and [ZK JSP Tags](/zk_jsp_tags_essentials/before_you_start)</li></ul> |
+| JSP | <ul><li>[ZK Developer's Reference: Use ZK in JSP](/zk_dev_ref/integration/jsp) and [ZK JSP Tags](/zk_jsp_tags_essentials/before_you_start)</li></ul> |
 
 # [Bookmarks]({{site.baseurl}}/zk_dev_ref/ui_patterns/browser_history_management) vs. Multiple Pages
 

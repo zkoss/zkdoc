@@ -94,7 +94,7 @@ Set the icon CSS class to apply a custom icon.
 If you set this property, it will override the complete and error icons
 accordingly.
 
-[center ](File:Step-iconsclass.png)
+[center ](/zk_component_ref/images/Step-iconsclass.png)
 
 ```xml
     <stepbar width="800px">

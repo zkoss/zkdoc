@@ -18,7 +18,7 @@ it is straightforward to handle events and components.
 
 ## Event Handler Is zscript
 
-In addition to the `zscript` element, [ the event handler declared in a ZUL page]({{site.baseurl}}/zk_dev_ref/event_handling/event_listening#Declare_an_Event_Handler_in_a_ZUL_page)
+In addition to the `zscript` element, [ the event handler declared in a ZUL page]({{site.baseurl}}/zk_dev_ref/event_handling/event_listening#declare-an-event-handler-in-zuml)
 is also interpreted at the runtime. For example,
 
 ```xml

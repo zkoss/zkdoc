@@ -6,7 +6,7 @@ Implement a Converter
 Developers can create a custom converter by implementing the [Converter](http://www.zkoss.org/javadoc/latest/zk/org/zkoss/bind/Converter.html) interface. The method
 `coerceToUi() ` is invoked when loading ViewModel's property to component and its return type should correspond to bound component attribute's value<sub>[1]</sub>. The ` coerceToBean() ` is invoked when saving. If you only need to one way conversion, you can leave unused method empty.
 
-[1]: Since 6.0.1, a converter can return the [IGNORED_VALUE](http://www.zkoss.org/javadoc/latest/zk/org/zkoss/bind/Converter.html#IGNORED_VALUE) to indicate that binder should ignore to load the value to component. It is useful if you want to do some extra method call on a component after a command or a value change notification.
+\[1\]: Since 6.0.1, a converter can return the [IGNORED_VALUE](http://www.zkoss.org/javadoc/latest/zk/org/zkoss/bind/Converter.html#IGNORED_VALUE) to indicate that binder should ignore to load the value to component. It is useful if you want to do some extra method call on a component after a command or a value change notification.
 
 The following is how built-in converter 'formattedDate' implement.
 
@@ -98,7 +98,7 @@ Then use them by converter name.
 <label value="@load(vm.message) @converter('bar')"/>
 ```
 
-[1]: Application level converter only has one instance and is shared between all binders.
+\[1\]: Application level converter only has one instance and is shared between all binders.
 
 Use Built-in Converter
 ======================

@@ -227,7 +227,7 @@ However, if we click the second row which accesses a detached `Order`
 object's items collection, we should re-load the `Order` object with JPA
 `EntityManager` or we'll get `LazyInitializationException`.
 
-![Hibernate beginning]({{site.baseurl}}/zk_dev_ref/images/hibernate-beginning.png)
+![Hibernate beginning]({{site.baseurl}}/zk_dev_ref/images/hibernate_beginning.png)
 
 <div style="text-align:center">
 

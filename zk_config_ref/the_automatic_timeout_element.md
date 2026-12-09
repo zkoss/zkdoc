@@ -26,7 +26,7 @@ If it is set to `true`, it is redirected as soon as timeout, no matter
 the user takes any action.
 
 Notice that this setting is applied only to the specified device
-([\<device-type\>](#The_device-type_Element)), so remember to
+([\<device-type\>](/zk_config_ref/the_device_type_element)), so remember to
 specify the correct device. For example,
 
 ```xml

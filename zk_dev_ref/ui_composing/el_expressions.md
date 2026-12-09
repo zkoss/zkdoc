@@ -160,7 +160,7 @@ public class CustomerResolver implements org.zkoss.xel.VariableResolver {
 ```
 
 Then, you could specify it in a
-[variable-resolver](/zuml_ref/variable_resolver)
+[variable-resolver](/zuml_ref/processing_instructions/variable_resolver)
 directive, such as:
 
 ```xml
@@ -188,7 +188,7 @@ in `WEB-INF/zk.xml` as follows. For more information, please refer to
 ```
 
 Then, when a page is created each time, an instance of the specified
-class will be instantiated and registered as if it is specified in [the variable-resolver element](/zuml_ref/variable_resolver).
+class will be instantiated and registered as if it is specified in [the variable-resolver element](/zuml_ref/processing_instructions/variable_resolver).
 
 Notice that since a new instance of the variable resolver is created on
 each page, there will not be any concurrency issues.

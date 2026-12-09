@@ -101,7 +101,7 @@ different use cases.
 
 ### Proportional Width
 
-You can use the **hflex** we have mentioned in [previous section]({{site.baseurl}}/zk_dev_ref/ui_patterns/hflex_and_vflex#Flexibility_and_Resizing "wikilink").
+You can use the **hflex** we have mentioned in [previous section]({{site.baseurl}}/zk_dev_ref/ui_patterns/hflex_and_vflex "wikilink").
 
 ```xml
     <listhead>

@@ -6,14 +6,14 @@ The [native namespace](/zk_dev_ref/ui_patterns/the_native_namespace) and [XHTML 
 
 ## namespace declaration
 
-Using [xmlns declarations](zuml_ref/languages.html), multiple namespace can be declared for a given page.
+Using [xmlns declarations](/zuml_ref/languages), multiple namespace can be declared for a given page.
 When declaring multiple namespaces, each language is assigned to a prefix.
 A xmlns declaration replaces the previous namespace for that prefix for the element and its descendants.
 In addition, an empty prefix replaces the namespace for non-prefixed elements in the page.
 
 | Useful namespaces | namespace url | notes |
 |-|-|-|
-| [zuml](zk_dev_ref/ui_composing/zuml) | http://www.zkoss.org/2005/zul | Used to declare ZK components |
+| [zuml](/zk_dev_ref/ui_composing/zuml) | http://www.zkoss.org/2005/zul | Used to declare ZK components |
 | [xhtml](/zk_dev_ref/ui_patterns/the_xhtml_component_set) | http://www.w3.org/1999/xhtml | Used to declare ZK XHTML components |
 | [native](/zk_dev_ref/ui_patterns/the_native_namespace) | http://www.zkoss.org/2005/zk/native | Used to declare native HTML tags |
 

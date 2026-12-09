@@ -173,7 +173,7 @@ In the ZUL Editor, you can navigate to the Java class specified in
 **use="**ClassName**"** and **apply="**ClassName**"** attributes using
 Hyperlink Navigation.
 
-![Studio hyperlink](images/studio-hyperlink.png) ![Studio hyperlink class](studio-hyperlink-class.png)
+![Studio hyperlink](images/studio-hyperlink.png) ![Studio hyperlink class](images/studio-hyperlink-class.png)
 
 (For this to work you need to set a source file for that class. If the
 class is within a JAR File which does not have a corresponding source
