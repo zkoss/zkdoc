@@ -176,7 +176,7 @@ Sets the orientation of the menubar. Accepted values:
 The code below demonstrates how easy it is to make the Menubar
 scrollable!
 
-![Scrollable Menu](/zk_component_ref/images/scrollableMenu.gif)
+![Scrollable Menu](/zk_component_ref/images/ScrollableMenu.gif)
 
 ```xml
 <menubar width="200px" scrollable="true">

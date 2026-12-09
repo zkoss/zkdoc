@@ -2,7 +2,7 @@
 
 An existing HTML page (along with its resources and styles) can easily be converted into a ZK page using the following methods. This enables a developer to reuse a already functional page and add ZK's component and behaviors with minimal effort.
 
-The [native namespace](/zk_dev_ref/ui_patterns/The_native_Namespace) and [XHTML namespace](/zk_dev_ref/ui_patterns/the_xhtml_component_set) can be used to render pure HTML content while maintaining the page structure.
+The [native namespace](/zk_dev_ref/ui_patterns/the_native_namespace) and [XHTML namespace](/zk_dev_ref/ui_patterns/the_xhtml_component_set) can be used to render pure HTML content while maintaining the page structure.
 
 ## namespace declaration
 
@@ -14,8 +14,8 @@ In addition, an empty prefix replaces the namespace for non-prefixed elements in
 | Useful namespaces | namespace url | notes |
 |-|-|-|
 | [zuml](zk_dev_ref/ui_composing/zuml) | http://www.zkoss.org/2005/zul | Used to declare ZK components |
-| [xhtml](zk_dev_ref/ui_patterns/the_xhtml_component_set) | http://www.w3.org/1999/xhtml | Used to declare ZK XHTML components |
-| [native](zk_dev_ref/ui_patterns/the_native_namespace) | http://www.zkoss.org/2005/zk/native | Used to declare native HTML tags |
+| [xhtml](/zk_dev_ref/ui_patterns/the_xhtml_component_set) | http://www.w3.org/1999/xhtml | Used to declare ZK XHTML components |
+| [native](/zk_dev_ref/ui_patterns/the_native_namespace) | http://www.zkoss.org/2005/zk/native | Used to declare native HTML tags |
 
 In this example, we map the zul namespace without a prefix, xhtml to x, and native to n
 
@@ -66,7 +66,7 @@ In contrast, if you want to entirely preserve an existing layout but only occasi
 
 ## embedding HTML content in a ZK page
 
-It is possible to render an HTML insert in a zul page simply by using [the HTML component](zk_dev_ref/ui_patterns/the_html_component)
+It is possible to render an HTML insert in a zul page simply by using [the HTML component](/zk_dev_ref/ui_patterns/the_html_component)
 
 See its own documentation entry for further information.
 

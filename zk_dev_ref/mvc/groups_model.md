@@ -97,7 +97,7 @@ and re-grouping as described below:
     and
     [org.zkoss.zul.Column#setSortDescending(java.util.Comparator)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Column.html#setSortDescending(java.util.Comparator)).
 
-![Grouping model explain](/zk_dev_ref/images/Grouping_model_explain.png)
+![Grouping model explain](/zk_dev_ref/images/grouping_model_explain.png)
 
 # Example: Grouping Tabular Data
 

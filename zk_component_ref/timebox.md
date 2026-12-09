@@ -154,12 +154,12 @@ zul.jar.
   <tbody>
     <tr>
       <td>default</td>
-      <td><img src="/zk_component_ref/images/timebox_mold_default.png"/></td>
+      <td><img src="/zk_component_ref/images/Timebox_mold_default.png"/></td>
     </tr>
     <tr>
       <td>rounded</td>
       <td> {% include supported-since.html version="5.0.0" %}
-        <img src="/zk_component_ref/images/timebox_mold_rounded.png" alt="rounded mold"/>
+        <img src="/zk_component_ref/images/Timebox_mold_rounded.png" alt="rounded mold"/>
     </td>
     </tr>
   </tbody>

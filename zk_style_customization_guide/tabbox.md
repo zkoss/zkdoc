@@ -138,10 +138,10 @@ Assume the image below is our target design for Tabbox component.
 
 - Default Mold
     
-  ![Styleguide tabbox design](images/styleguide-tabbox-design.png)
+  ![Styleguide tabbox design](images/Styleguide-tabbox-design.png)
 - Accordion Mold
     
-  ![Styleguide accordion design](images/styleguide-accordion-design.png)
+  ![Styleguide accordion design](images/Styleguide-accordion-design.png)
 
 ## Implementation Details
 
@@ -331,7 +331,7 @@ Assume the image below is our target design for Tabbox component.
 
 - Default Mold
     
-  ![Styleguide tabbox](images/styleguide-tabbox.png)
+  ![Styleguide tabbox](images/Styleguide-tabbox.png)
 - Accordion Mold
     
-  ![Styleguide accordion](images/styleguide-accordion.png)
+  ![Styleguide accordion](images/Styleguide-accordion.png)

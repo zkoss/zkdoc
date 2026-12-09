@@ -28,9 +28,9 @@ There are several ways to associate Java objects with EL expressions.
     [variable-resolver](/zuml_ref/variable_resolver)
     directive.
 2.  Return the object in a static method and specify it in the
-    [xel-method](/zuml_ref/xel_method)
+    [xel-method](/zuml_ref/processing_instructions/xel_method)
 3.  Declare multiple static methods in a taglib and declare it in
-    [taglib](/zuml_ref/taglib)
+    [taglib](/zuml_ref/processing_instructions/taglib)
 4.  Construct them in
     [zscript](/zuml_ref/zscript)
 

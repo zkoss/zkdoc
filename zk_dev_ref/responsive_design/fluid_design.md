@@ -200,7 +200,7 @@ our state such as:
 Using both together let us define 2 states: Width \>= 760px: medium
 screen or larger \< 760px: smaller than medium screen.
 
-![Grid system2](Grid_system2.png)
+![Grid system2](grid_system2.png)
 
 We can use these classes to create the arrange of contents on a single
 line, with a larger central item (6 columns) and 2 smaller outer items

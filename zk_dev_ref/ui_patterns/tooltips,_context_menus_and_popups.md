@@ -111,7 +111,7 @@ Here is another example: context menus versus right clicks.
 </zk>
 ```
 
-![Context Menus](/zk_dev_ref/images/100000000000017500000052E60F488A.png)
+![Context Menus](/zk_dev_ref/images/100000000000017500000052e60f488a.png)
 
 Notice that the `menupopup` is not visible until a user right-clicks on
 a component that is associated with its' ID.
@@ -251,7 +251,7 @@ ZK Client Engine will simulate the context menu, if the user touches the
 DOM element associated with the contextmenu property and holds for a
 while.
 
-![Events 1 finger]({{site.baseurl}}/zk_dev_ref/images/events_1_finger.jpg)
+![Events 1 finger]({{site.baseurl}}/zk_dev_ref/images/Events_1_finger.jpg)
 
 ## Popup
 

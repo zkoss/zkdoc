@@ -23,7 +23,7 @@ and light-weighted layout components that arrange their children to be
 displayed horizontally and vertically respectively. Also, they are
 easily customizable as they are made up of HTML DIVs.
 
-![Dr Hlayout]({{site.baseurl}}/zk_dev_ref/images/DrHlayout.png)
+![Dr Hlayout]({{site.baseurl}}/zk_dev_ref/images/drhlayout.png)
 
 ```xml
 <hlayout>
@@ -32,7 +32,7 @@ easily customizable as they are made up of HTML DIVs.
 </hlayout>
 ``` 
 
-![Dr Vlayout]({{site.baseurl}}/zk_dev_ref/images/DrVlayout.png)
+![Dr Vlayout]({{site.baseurl}}/zk_dev_ref/images/drvlayout.png)
 
 ```xml
 <vlayout>
@@ -51,7 +51,7 @@ easily customizable as they are made up of HTML DIVs.
   to Hlayout and Vlayout or place them into a fixed height container,
   EX: "\<window height="100px"...".
 
-![Dr Hlayout scrolling]({{site.baseurl}}/zk_dev_ref/images/DrHlayout_scrolling.png) 
+![Dr Hlayout scrolling]({{site.baseurl}}/zk_dev_ref/images/drhlayout_scrolling.png) 
 
 ```xml
 <hlayout width="100px" height="100px" style="border:1px solid black;overflow:auto;">
@@ -60,7 +60,7 @@ easily customizable as they are made up of HTML DIVs.
 </hlayout>
 ```
 
-![Dr Vlayout scrolling]({{site.baseurl}}/zk_dev_ref/images/DrVlayout_scrolling.png) 
+![Dr Vlayout scrolling]({{site.baseurl}}/zk_dev_ref/images/drvlayout_scrolling.png) 
 
 ```xml
 <vlayout width="100px" height="100px" style="border:1px solid black;overflow:auto;">
@@ -73,7 +73,7 @@ easily customizable as they are made up of HTML DIVs.
 
 Users are allowed to change sclass to control alignment.
 
-![Dr Hlayout alignment]({{site.baseurl}}/zk_dev_ref/images/DrHlayout_alignment.png)
+![Dr Hlayout alignment]({{site.baseurl}}/zk_dev_ref/images/drhlayout_alignment.png)
 
 ```xml
 <zk>
@@ -114,7 +114,7 @@ like to use them a lot in a UI, unless you need the features that only
 [Hbox]({{site.baseurl}}/zk_component_ref/hbox) and
 [Vbox]({{site.baseurl}}/zk_component_ref/vbox) support.
 
-![Dr Hbox]({{site.baseurl}}/zk_dev_ref/images/DrHbox.png)
+![Dr Hbox]({{site.baseurl}}/zk_dev_ref/images/drhbox.png)
 
 ```xml
 <hbox>
@@ -123,7 +123,7 @@ like to use them a lot in a UI, unless you need the features that only
   <div width="80px" height="70px" style="background:yellow">2</div>
 </hbox>
 ```
-![Dr Vbox]({{site.baseurl}}/zk_dev_ref/images/DrVbox.png)
+![Dr Vbox]({{site.baseurl}}/zk_dev_ref/images/drvbox.png)
 
 ```xml
 <vbox>
@@ -139,7 +139,7 @@ like to use them a lot in a UI, unless you need the features that only
   able to show scroll bars. Hence, to achieve this, users will need to
   place them in a scrolling container.
 
-![Dr Hlayout scrolling]({{site.baseurl}}/zk_dev_ref/images/DrHlayout_scrolling.png)
+![Dr Hlayout scrolling]({{site.baseurl}}/zk_dev_ref/images/drhlayout_scrolling.png)
 
 ```xml
 <div width="100px" height="100px" style="border:1px solid black;overflow:auto;">
@@ -149,7 +149,7 @@ like to use them a lot in a UI, unless you need the features that only
     </hbox>
 </div>
 ```
-![Dr Vlayout scrolling]({{site.baseurl}}/zk_dev_ref/images/DrVlayout_scrolling.png)
+![Dr Vlayout scrolling]({{site.baseurl}}/zk_dev_ref/images/drvlayout_scrolling.png)
 
 ```xml
 <div width="100px" height="100px" style="border:1px solid black;overflow:auto;">
@@ -164,7 +164,7 @@ like to use them a lot in a UI, unless you need the features that only
 
 - Users are also allowed to specify align and pack to control alignment.
 
-![Dr Hbox align]({{site.baseurl}}/zk_dev_ref/images/DrHbox_align.png)
+![Dr Hbox align]({{site.baseurl}}/zk_dev_ref/images/drhbox_align.png)
 
 ```xml
 <window title="Hbox" border="normal" width="150px" height="100px">
@@ -176,7 +176,7 @@ like to use them a lot in a UI, unless you need the features that only
     </hbox>
 </window>
 ```
-![Dr Hbox pack]({{site.baseurl}}/zk_dev_ref/images/DrHbox_pack.png)
+![Dr Hbox pack]({{site.baseurl}}/zk_dev_ref/images/drhbox_pack.png)
 
 ```xml
 <window title="Hbox" border="normal" width="150px" height="100px">
@@ -188,7 +188,7 @@ like to use them a lot in a UI, unless you need the features that only
     </hbox>
 </window>
 ```
-![Dr Vbox align]({{site.baseurl}}/zk_dev_ref/images/DrVbox_align.png)
+![Dr Vbox align]({{site.baseurl}}/zk_dev_ref/images/drvbox_align.png)
 
 ```xml
 <window title="Vbox" border="normal" width="150px" height="150px">
@@ -200,7 +200,7 @@ like to use them a lot in a UI, unless you need the features that only
     </vbox>
 </window>
 ```
-![Dr Vbox pack]({{site.baseurl}}/zk_dev_ref/images/DrVbox_pack.png)
+![Dr Vbox pack]({{site.baseurl}}/zk_dev_ref/images/drvbox_pack.png)
 
 ```xml
 <window title="Vbox" border="normal" width="150px" height="150px">
@@ -219,7 +219,7 @@ For more detailed information, please refer to
 
 - Users are also allowed to use "cell" to control each cell's alignment.
 
-![Dr Hbox Cell]({{site.baseurl}}/zk_dev_ref/images/DrHbox_Cell.png)
+![Dr Hbox Cell]({{site.baseurl}}/zk_dev_ref/images/drhbox_cell.png)
 
 ```xml
 <hbox width="500px">
@@ -239,7 +239,7 @@ For more detailed information, please refer to
     </cell>
 </hbox>
 ```
-![Dr Vbox Cell]({{site.baseurl}}/zk_dev_ref/images/DrVbox_Cell.png)
+![Dr Vbox Cell]({{site.baseurl}}/zk_dev_ref/images/drvbox_cell.png)
 
 ```xml
 <vbox width="300px" align="stretch">
@@ -330,7 +330,7 @@ child component.
   this, specify autoscroll="true" to Center in order to assign Center to
   handle the scrolling.
 
-![Dr Borderlayout Center scrolling](/zk_dev_ref/images/DrBorderlayout_Center_scrolling.png)
+![Dr Borderlayout Center scrolling](/zk_dev_ref/images/drborderlayout_center_scrolling.png)
 
 ```xml
 <borderlayout width="300px" height="300px">
@@ -482,7 +482,7 @@ allow any number of child components to be placed vertically with
 different heights (but with the same widths). Users are also allowed to
 move any of them to any area desired like that of a portal.
 
-![Dr Portallayout]({{site.baseurl}}/zk_dev_ref/images/DrPortallayout.png)
+![Dr Portallayout]({{site.baseurl}}/zk_dev_ref/images/drportallayout.png)
 
 ```xml
 <portallayout>
@@ -511,7 +511,7 @@ move any of them to any area desired like that of a portal.
 places its child components in a table. Ths implementation is based on
 an HTML TABLE tag.
 
-![Dr Tablelayout]({{site.baseurl}}/zk_dev_ref/images/DrTablelayout.png)
+![Dr Tablelayout]({{site.baseurl}}/zk_dev_ref/images/drtablelayout.png)
 
 ```xml
 <tablelayout columns="2">
@@ -611,7 +611,7 @@ closable, sizable, and many other features. Window is also the owner of
 that each child component and its IDs are in one independent window so
 as to avoid the IDs of child components conflicting with one another.
 
-![Dr Window]({{site.baseurl}}/zk_dev_ref/images/DrWindow.png)
+![Dr Window]({{site.baseurl}}/zk_dev_ref/images/drwindow.png)
 
 ```xml
 <window title="A" closable="true" sizable="true"
@@ -629,7 +629,7 @@ as to avoid the IDs of child components conflicting with one another.
   therefore, in order to keep the height of Window constant for the
   scroll bar to appear, specify a fixed height to Window.
 
-![Dr Window scrolling]({{site.baseurl}}/zk_dev_ref/images/DrWindow_scrolling.png)
+![Dr Window scrolling]({{site.baseurl}}/zk_dev_ref/images/drwindow_scrolling.png)
 
 ```xml
 <window title="window" border="normal" 
@@ -657,7 +657,7 @@ many other features. However,
 implemented by this component, therefore, all of its children belong to
 the same ID space of its parent.
 
-![Dr Panel]({{site.baseurl}}/zk_dev_ref/images/DrPanel.png)
+![Dr Panel]({{site.baseurl}}/zk_dev_ref/images/drpanel.png)
 
 ```xml
 <panel title="A" border="rounded+"
@@ -677,7 +677,7 @@ the same ID space of its parent.
   therefore, in order to keep the height of the Panel constant for the
   scroll bar to appear, specify a fixed height to Panel.
 
-![Dr Panel scrolling]({{site.baseurl}}/zk_dev_ref/images/DrPanel_scrolling.png)
+![Dr Panel scrolling]({{site.baseurl}}/zk_dev_ref/images/drpanel_scrolling.png)
 
 ```xml
 <panel title="panel" border="normal" 
@@ -728,7 +728,7 @@ not implemented by this component either.
   therefore, in order to keep the height of the Groupbox constant for
   the scroll bar to appear, specify a fixed height to Groupbox.
 
-![Dr Groupbox3d scrolling](/zk_dev_ref/images/DrGroupbox3d_scrolling.png)
+![Dr Groupbox3d scrolling](/zk_dev_ref/images/drgroupbox3d_scrolling.png)
 
 ```xml
 <groupbox mold="3d" height="150px" width="150px"
@@ -751,7 +751,7 @@ switch between each tab group by a simple click.
 [org.zkoss.zk.ui.IdSpace](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/IdSpace.html) is not
 implemented by this component either.
 
-![Dr Tabbox]({{site.baseurl}}/zk_dev_ref/images/DrTabbox.png)
+![Dr Tabbox]({{site.baseurl}}/zk_dev_ref/images/drtabbox.png)
 
 ```xml
 <tabbox height="80px">
@@ -773,7 +773,7 @@ implemented by this component either.
   therefore, in order to keep the height of the Tabpanel constant for
   the scroll bar to appear, specify a fixed height to Tabbox.
 
-![Dr Tabbox scrolling]({{site.baseurl}}/zk_dev_ref/images/DrTabbox_scrolling.png)
+![Dr Tabbox scrolling]({{site.baseurl}}/zk_dev_ref/images/drtabbox_scrolling.png)
 
 ```xml
 <tabbox height="100px" width="150px">

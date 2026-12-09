@@ -25,7 +25,7 @@ data. It accepts a TreeModel.
 
 # Example
 
-![Cascader basic](/zk_component_ref/images/cascader-basic.png)
+![Cascader basic](/zk_component_ref/images/Cascader-basic.png)
 
 ```xml
     <zscript><![CDATA[

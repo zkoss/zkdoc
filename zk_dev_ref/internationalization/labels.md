@@ -145,7 +145,7 @@ Notice that [the l function](/zuml_ref/l)
 belongs to the TLD file called
 [<http://www.zkoss.org/dsp/web/core>](/zuml_ref/core_methods),
 so we have to specify it with the
-[taglib](/zuml_ref/taglib)
+[taglib](/zuml_ref/processing_instructions/taglib)
 directive as shown above.
 
 ## Use `c:l2('key')` to format the message
@@ -381,7 +381,7 @@ Test result: ${foo} ${another.whatever}
 
 If you prefer to use other implementation (such as property bundle), you
 could implement a static method and map it with
-[xel-method](/zuml_ref/xel_method).
+[xel-method](/zuml_ref/processing_instructions/xel_method).
 Then, you could reference it in EL expressions. For example,
 
 ```xml

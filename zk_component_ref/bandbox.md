@@ -280,8 +280,8 @@ zul.jar.
 
 | Name | Snapshot |
 |---|---|
-| default | ![Bandbox mold default](/zk_component_ref/images/bandbox_mold_default.png) |
-| rounded | ![Bandbox mold rounded](/zk_component_ref/images/bandbox_mold_rounded.png) {% include supported-since.html version="5.0.0" %} |
+| default | ![Bandbox mold default](/zk_component_ref/images/Bandbox_mold_default.png) |
+| rounded | ![Bandbox mold rounded](/zk_component_ref/images/Bandbox_mold_rounded.png) {% include supported-since.html version="5.0.0" %} |
 
 # Supported Children
 

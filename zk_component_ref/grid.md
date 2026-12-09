@@ -85,7 +85,7 @@ declaration. For more details see the section on Axillary Headers below.
  </window>
 ```
 
-![Grid on After Render](/zk_component_ref/images/grid_onAfterRender.png)
+![Grid on After Render](/zk_component_ref/images/Grid_onAfterRender.png)
 
 ```xml
 <zk>
@@ -232,7 +232,7 @@ When the user groups the content of the grid, the column's menu will
 show an ungroup icon for user to reset the group. {% include edition-availability.html edition=pe %} {%
 include supported-since.html version="6.5.0" %}
 
-![Grid Columns Menu Ungroup](/zk_component_ref/images/ZKComRef_Grid_Columns_Menu_Ungroup.PNG)
+![Grid Columns Menu Ungroup](/zk_component_ref/images/ZKComRef_Grid_Columns_Menu_Ungroup.png)
 
 **Note:** If the Grid contains with Model, *GroupsModel*, you have to
 register an *onUngroup* event for column to show an ungroup icon and
@@ -1540,8 +1540,8 @@ zul.jar.
 
 | Name | Snapshot |
 |---|---|
-| default | ![Grid mold default](/zk_component_ref/images/grid_mold_default.png) |
-| paging | ![Grid mold paging](/zk_component_ref/images/grid_mold_paging.png) |
+| default | ![Grid mold default](/zk_component_ref/images/Grid_mold_default.png) |
+| paging | ![Grid mold paging](/zk_component_ref/images/Grid_mold_paging.png) |
 
 # Supported Children
 

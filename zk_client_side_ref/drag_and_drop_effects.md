@@ -87,10 +87,10 @@ please refer to [zk.Widget](https://www.zkoss.org/javadoc/latest/jsdoc/classes/z
 ## Droppable Visual Feedback
 
 When you drag a listitem to a droppable component, it shows a plus icon:
-![Is droppable](images/is-droppable.png)
+![Is droppable](images/Is-droppable.png)
 
 If drag it to a non-droppable component, it shows a ban icon:
-![Not droppable](images/not-droppable.png)
+![Not droppable](images/Not-droppable.png)
 
 But other components don't provide this visual feedback by default, you
 need to override a Widget's `getDragMessage_()` and return a text, see

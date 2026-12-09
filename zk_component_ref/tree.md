@@ -145,7 +145,7 @@ Use `nonselectableTags` to prevent clicks on buttons or links inside tree cells 
 
 ## Default Selection
 
-![Tree on After Render](/zk_component_ref/images/tree_onAfterRender.png)
+![Tree on After Render](/zk_component_ref/images/Tree_onAfterRender.png)
 
 ```xml
     <zscript><![CDATA[
@@ -751,7 +751,7 @@ A tree will be scrollable if you specify the rows attribute or the
 height attribute and there is not enough space to display all the tree
 items.
 
-![Scrollable tree](/zk_component_ref/images/scrollable_tree.png)
+![Scrollable tree](/zk_component_ref/images/Scrollable_tree.png)
 
 ```xml
 <tree rows="4">
@@ -967,8 +967,8 @@ zul.jar.
 
 | Name | Snapshot |
 |---|---|
-| default | ![Tree mold default](/zk_component_ref/images/tree_mold_default.png) |
-| paging | ![Tree mold paging](/zk_component_ref/images/tree_mold_paging.png) |
+| default | ![Tree mold default](/zk_component_ref/images/Tree_mold_default.png) |
+| paging | ![Tree mold paging](/zk_component_ref/images/Tree_mold_paging.png) |
 
 # Supported Children
 

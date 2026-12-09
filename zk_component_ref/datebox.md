@@ -311,8 +311,8 @@ multiple-eras calendar systems including:
 - Buddhist: `locale="th-TH-u-ca-buddhist"`
 
 ![Roc calendar](/zk_component_ref/images/Roc-calendar.jpg)
-![Jp calendar](/zk_component_ref/images/jp-calendar.jpg)
-![Buddhist calendar](/zk_component_ref/images/buddhist-calendar.jpg)
+![Jp calendar](/zk_component_ref/images/Jp-calendar.jpg)
+![Buddhist calendar](/zk_component_ref/images/Buddhist-calendar.jpg)
 
 See [complete locale list](https://www.oracle.com/java/technologies/javase/jdk8-jre8-suported-locales.html).
 
@@ -430,8 +430,8 @@ zul.jar.
 
 | Name | Snapshot |
 |---|---|
-| default | ![Datebox mold default](/zk_component_ref/images/datebox_mold_default.png) |
-| rounded | ![Datebox mold rounded](/zk_component_ref/images/datebox_mold_rounded.png) **|
+| default | ![Datebox mold default](/zk_component_ref/images/Datebox_mold_default.png) |
+| rounded | ![Datebox mold rounded](/zk_component_ref/images/Datebox_mold_rounded.png) **|
 
 ** `rounded`: {% include supported-since.html version="5.0.0" %}
 

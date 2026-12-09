@@ -118,8 +118,8 @@ Available molds of a component are defined in lang.xml embedded in zul.jar.
 
 | Name     | Screenshot  |
 |----------|--------------------------------------------------------|
-| default  | ![Spinner mold default](/zk_component_ref/images/spinner_mold_default.png) |
-| rounded  | ![Spinner mold rounded](/zk_component_ref/images/spinner_mold_rounded.png) |
+| default  | ![Spinner mold default](/zk_component_ref/images/Spinner_mold_default.png) |
+| rounded  | ![Spinner mold rounded](/zk_component_ref/images/Spinner_mold_rounded.png) |
 
 {% include supported-since.html version="5.0.0" %} rounded mold is available.
 

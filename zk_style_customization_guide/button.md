@@ -56,7 +56,7 @@ other variables from [ here](/zk_style_customization_guide/zk_less_variables).
 Assume the image below is our target design for Button component. No
 border, gradient background, rounded corner or shadow effects.
 
-![Styleguide button design](images/styleguide-button-design.png)
+![Styleguide button design](images/Styleguide-button-design.png)
 
 ## Implementation Details
 
@@ -178,7 +178,7 @@ border, gradient background, rounded corner or shadow effects.
 
 ## Final result
 
-![Styleguide button](images/styleguide-button.png)
+![Styleguide button](images/Styleguide-button.png)
 
 # Additional Customization
 

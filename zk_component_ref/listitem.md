@@ -132,8 +132,8 @@ zul.jar. The mold of listitem is decided by the mold of listbox.
 
 | Name | Snapshot |
 |---|---|
-| default | ![Listbox mold default](/zk_component_ref/images/listbox_mold_default.png) |
-| select | ![Listbox mold select](/zk_component_ref/images/listbox_mold_select.png) |
+| default | ![Listbox mold default](/zk_component_ref/images/Listbox_mold_default.png) |
+| select | ![Listbox mold select](/zk_component_ref/images/Listbox_mold_select.png) |
 
 # Supported Children
 

@@ -54,7 +54,7 @@ Stepbar is a navigation component suitable for displaying the progress of a mult
 
 # Example
 
-![Stepbar example](/zk_component_ref/images/stepbar-example.jpg)
+![Stepbar example](/zk_component_ref/images/Stepbar-example.jpg)
 
 ```xml
 <zk>

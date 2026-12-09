@@ -6,7 +6,7 @@ ZKs stands for **ZK Storage**. It is the mechanism by which ZK studio
 manages ZK releases that your ZK project or ZK studio may use. You can
 see the contents of ZK Storage in the **ZK Storage View**
 
-![Studio storage view](images/studio-storage-view.png)
+![Studio storage view](images/Studio-storage-view.png)
 
 # ZK Binary Distribution Management
 
@@ -17,12 +17,12 @@ To browse and install ZK binary releases, open ZK Storage view and click
 **\[Window\]/\[Show View\]/\[Other\]** and selecting **ZK / ZK Storage
 View**.
 
-![Studio storage view download](images/studio-storage-view-download.png)
+![Studio storage view download](images/Studio-storage-view-download.png)
 
 Click on the icon, and the Installation dialog will popup where you can
 browse and select.
 
-![Studio release install process](images/studio-release-install-process.png)
+![Studio release install process](images/Studio-release-install-process.png)
 
 After clicking **Start**, the installation process will be triggered and
 selected releases will appear in your ZK Storage.
@@ -40,22 +40,22 @@ View\]/\[Other\]** and selecting **ZK / ZK Storage View**.
 
 Step 1: Click **Import** in ZK Storage View.
 
-![Studio storage view import](images/studio-storage-view-import.png)
+![Studio storage view import](images/Studio-storage-view-import.png)
 
 Step 2: Click **File Import** and a file dialog will appear, choose the
 ZK archive file you have downloaded, and click **Finish** to import.
 
-![Studio storage view import dialog](images/studio-storage-view-import-dialog.png)
+![Studio storage view import dialog](images/Studio-storage-view-import-dialog.png)
 
 Step 3: You can see that the imported ZK release appears under "ZK
 Releases" item.
 
-![Studio storage view import result](images/studio-storage-view-import-result.png)
+![Studio storage view import result](images/Studio-storage-view-import-result.png)
 
 To remove a ZK release, simply right click on it and click **Delete a
 Package**.
 
-![Studio storage view delete](images/studio-storage-view-delete.png)
+![Studio storage view delete](images/Studio-storage-view-delete.png)
 
 ### Configure ZK Binary Distribution
 

@@ -14,4 +14,4 @@ The page's hyperlinks consist of two types:
 The Welcome Page can be opened by clicking **\[Help\]/\[ZK Help\]/\[ZK
 Welcome Page\]**
 
-![Studio welcome page](images/studio-welcome-page.png)
+![Studio welcome page](images/Studio-welcome-page.png)

@@ -121,8 +121,8 @@ zul.jar.
 
 | Name | Snapshot |
 |---|---|
-| default | ![Spinner mold default](/zk_component_ref/images/spinner_mold_default.png) |
-| rounded | ![Spinner mold rounded](/zk_component_ref/images/spinner_mold_rounded.png) |
+| default | ![Spinner mold default](/zk_component_ref/images/Spinner_mold_default.png) |
+| rounded | ![Spinner mold rounded](/zk_component_ref/images/Spinner_mold_rounded.png) |
 
 # Supported Children
 

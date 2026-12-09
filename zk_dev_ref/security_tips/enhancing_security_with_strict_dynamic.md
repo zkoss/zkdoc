@@ -236,9 +236,9 @@ As a result, the page response should contain both a CSP header
 including our nonce, as well as a nonce on all script elements generated
 by the ZK page.
 
-![Cspheader](/zk_dev_ref/images/Cspheader.png)
+![Cspheader](/zk_dev_ref/images/cspheader.png)
 
-![Cspnonce](/zk_dev_ref/images/Cspnonce.png)
+![Cspnonce](/zk_dev_ref/images/cspnonce.png)
 
 ## Notes
 

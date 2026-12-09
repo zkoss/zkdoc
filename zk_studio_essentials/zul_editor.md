@@ -18,12 +18,12 @@ variable, object, method, or class declaration, and selected token's all
 occurrences (read/write access) in the currently opened zul file will be
 marked.
 
-![Mark1](images/mark1.png)
+![Mark1](images/Mark1.png)
 
 Mark Occurrence also works when the token is located within an EL
 Expression.
 
-![El mark](images/el_mark.png)
+![El mark](images/El_mark.png)
 
 # Syntax Checking
 
@@ -35,7 +35,7 @@ discover how many errors are present in the zul file and the location of
 said errors. By clicking on the marker you can jump to the line which
 contains the error.
 
-![Syntax Check Right Bar](images/syntaxCheckRightBar.png)
+![Syntax Check Right Bar](images/SyntaxCheckRightBar.png)
 
 The markers on the left hand side show an appropriate error message when
 clicked.
@@ -78,7 +78,7 @@ For basic usage scenario, please refer to Eclipse official tutorial:
 ZUL & XML tags support content assist and can be invoked by using the
 default content assist keyboard shortcut.
 
-![Content Assist XMLTag](images/contentAssistXMLTag.png)
+![Content Assist XMLTag](images/ContentAssistXMLTag.png)
 
 This feature doesn't work on those add-on components like ZK Charts and
 ZK Spreadsheet.
@@ -88,7 +88,7 @@ ZK Spreadsheet.
 The content within **use** and **apply** attributes also supports
 content assist.
 
-![Content Assistin Attribute](images/contentAssistinAttribute.png)
+![Content Assistin Attribute](images/ContentAssistinAttribute.png)
 
 ## Zscript Content Assist
 
@@ -97,20 +97,20 @@ auto completion functionality within `<zscript>`...`</zscript>`,
 `<attribute name='onXXX'>`...`</attribute>` code blocks and event
 attribute values in the ZUML tag.
 
-![Content Assist Zscript](images/contentAssistZscript.png)
+![Content Assist Zscript](images/ContentAssistZscript.png)
 
 Classes located in JAR files can also be included in content assist. In
 addition to that if the JAR's source code is available, JavaDoc can be
 shown beside the content assist window.
 
-![Content Assist Java Doc](images/contentAssistJavaDoc.png)
+![Content Assist Java Doc](images/ContentAssistJavaDoc.png)
 
 ## EL Expression Content Assist
 
 Inside the EL Expression you can also invoke the content assist via a
 keyboard shortcut.
 
-![Content Assist EL](images/contentAssistEL.png)
+![Content Assist EL](images/ContentAssistEL.png)
 
 ## MVVM Content Assist
 
@@ -190,7 +190,7 @@ resource).
 A ZUML tag's event attribute value is also accessible using Hyperlink
 Navigation.
 
-![Attr Hyperlink](images/attrHyperlink.png)
+![Attr Hyperlink](images/AttrHyperlink.png)
 
 # ZUL File Formatting
 
@@ -206,4 +206,4 @@ You can use a keyboard shortcut to accomplish this task, the default
 source format keyboard shortcut is **'Ctrl + Shift + F**. You can
 reconfigure the keyboard shortcut as described in [Configure Keyboard Shortcuts]({{site.baseurl}}/zk_studio_essentials/eclipse_tips#configure-keyboard-shortcuts).
 
-![Source Format](images/sourceFormat.png)
+![Source Format](images/SourceFormat.png)

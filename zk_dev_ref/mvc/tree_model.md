@@ -502,7 +502,7 @@ The [org.zkoss.zul.DefaultTreeNode](https://www.zkoss.org/javadoc/latest/zk/org/
 ZK renders a rotating triangle to expand/collapse a node in front of a
 branch node, but a leaf node doesn't have that triangle.
 
-![Leafbranch]({{site.baseurl}}/zk_dev_ref/images/leafbranch.jpg)
+![Leafbranch]({{site.baseurl}}/zk_dev_ref/images/LeafBranch.jpg)
 
 If you want to display a leaf node, you should use
 `DefaultTreeNode(data)`, otherwise even if you provide a zero-size list

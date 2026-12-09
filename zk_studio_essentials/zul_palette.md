@@ -28,4 +28,4 @@ The ZUL Palette supports ZUML tag name filtering. Upon typing a
 component's name into the filter text box to search, the palette will
 filter listed components automatically.
 
-![Studio palette filter](images/studio-palette-filter.png)
+![Studio palette filter](images/Studio-palette-filter.png)

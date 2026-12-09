@@ -94,7 +94,7 @@ an attribute and a ViewModel's property is called **property binding**.
 Once the binding is established, ZK will synchronize (load or save)
 data between components and the ViewModel for us automatically.
 
-![Ze mvvm databinding role]({{site.baseurl}}/zk_essentials/images/ze-mvvm-databinding-role.png)
+![Ze mvvm databinding role]({{site.baseurl}}/zk_essentials/images/ze-Mvvm-databinding-role.png)
 
 ## Load a User
 For the first row of this form, we want to show the user name, then we can load `User`'s `account` property to a `<label>` `value` attribute with data binding syntax `@Load`:

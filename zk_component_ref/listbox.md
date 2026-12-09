@@ -305,11 +305,11 @@ To select multiple items, you can:
 
 - press `Ctrl` to select separate items:
 
-![Listbox select separately](/zk_component_ref/images/listbox-select-separately.png)
+![Listbox select separately](/zk_component_ref/images/Listbox-select-separately.png)
 
 - press `Shift` to select consecutive items:
 
-![Listbox select consecutive](/zk_component_ref/images/listbox-select-consecutive.png)
+![Listbox select consecutive](/zk_component_ref/images/Listbox-select-consecutive.png)
 
 ### Enable with a ListModel
 
@@ -1396,7 +1396,7 @@ listbox, you can specify true to this attribute
 
 See
 [listbox-sizedByContent.zul](https://github.com/zkoss/zkbooks/blob/master/componentreference/src/main/webapp/data/listbox/listbox-sizedByContent.zul)
-![Listbox sized By Content](/zk_component_ref/images/listbox-sizedByContent.png)
+![Listbox sized By Content](/zk_component_ref/images/Listbox-sizedByContent.png)
 
 ## Rows
 
@@ -1453,7 +1453,7 @@ the auto-fitting functionality. {% include supported-since.html version="5.0.0" 
 
 ## The onAfterRender Event
 
-![Listbox on After Render](/zk_component_ref/images/listbox_onAfterRender.png)
+![Listbox on After Render](/zk_component_ref/images/Listbox_onAfterRender.png)
 
 ```xml
 <zk>
@@ -1809,9 +1809,9 @@ zul.jar.
 
 | Name | Snapshot |
 |---|---|
-| default | ![Listbox mold default](/zk_component_ref/images/listbox_mold_default.png) |
-| select | ![Listbox mold select](/zk_component_ref/images/listbox_mold_select.png) |
-| paging | ![Listbox mold paging](/zk_component_ref/images/listbox_mold_paging.png) |
+| default | ![Listbox mold default](/zk_component_ref/images/Listbox_mold_default.png) |
+| select | ![Listbox mold select](/zk_component_ref/images/Listbox_mold_select.png) |
+| paging | ![Listbox mold paging](/zk_component_ref/images/Listbox_mold_paging.png) |
 
 # Supported Children
 

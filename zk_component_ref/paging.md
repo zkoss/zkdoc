@@ -62,7 +62,7 @@ time, then you can use the paging components as follows.
 <paging totalSize="100" pageSize="20"/>
 ```
 
-![Paging mold default](/zk_component_ref/images/paging_mold_default.png)
+![Paging mold default](/zk_component_ref/images/Paging_mold_default.png)
 
 When a user clicks on the hyperlinks, the `onPaging` event is sent with
 an instance of [org.zkoss.zul.event.PagingEvent](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/event/PagingEvent.html) to the
@@ -196,8 +196,8 @@ zul.jar.
 
 | Name | Snapshot |
 |---|---|
-| default | ![Paging mold default](/zk_component_ref/images/paging_mold_default.png) |
-| os | ![Paging mold os](/zk_component_ref/images/paging_mold_os.png) |
+| default | ![Paging mold default](/zk_component_ref/images/Paging_mold_default.png) |
+| os | ![Paging mold os](/zk_component_ref/images/Paging_mold_os.png) |
 
 # Supported Children
 

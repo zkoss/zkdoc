@@ -90,7 +90,7 @@ With smooth scrolling, the Grid does not add white space to the last column by d
 
  With column scrolling, Grid will render extra space
 (larger width) after the last column. So that you can drag to hide all
-columns except the last one. ![Hide columns](/zk_component_ref/images/hide-columns.png)
+columns except the last one. ![Hide columns](/zk_component_ref/images/Hide-columns.png)
 
 # Frozen on the Right
 

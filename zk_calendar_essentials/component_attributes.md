@@ -116,7 +116,7 @@ Calendar's default time zone.
 <calendars timeZone="Finland=GMT+2, Taiwan=GMT+8"/>
 ```
 
-![Zkcal time Zone](/zk_calendar_essentials/images/zkcal-timeZone.png)
+![Zkcal time Zone](/zk_calendar_essentials/images/Zkcal-timeZone.png)
 
 ## width , height
 
@@ -138,7 +138,7 @@ Sets the beginning hour of a day.
 <calendars beginTime="8"/>
 ```
 
-![Zkcal begin Time](/zk_calendar_essentials/images/zkcal-beginTime.png)
+![Zkcal begin Time](/zk_calendar_essentials/images/Zkcal-beginTime.png)
 
 ## timeslots
 

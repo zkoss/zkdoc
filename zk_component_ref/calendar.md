@@ -76,7 +76,7 @@ client by providing JavaScript code that overrides
 
 ## Date Range Selector
 
-![Date Range Selector](/zk_component_ref/images/dateRangeSelector.png)
+![Date Range Selector](/zk_component_ref/images/DateRangeSelector.png)
 
 Check
 [calendar.zul](https://github.com/zkoss/zkbooks/blob/master/componentreference/src/main/webapp/input/calendar.zul#L21)

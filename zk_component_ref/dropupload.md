@@ -52,12 +52,12 @@ Another example, it will detect the drag action:
 </zk>
 ```
 
-**Drop area** ![Initial run](/zk_component_ref/images/initial-run.png)
+**Drop area** ![Initial run](/zk_component_ref/images/Initial-run.png)
 
-**File dragged over area** ![Dragged over](/zk_component_ref/images/dragged-over.png)
+**File dragged over area** ![Dragged over](/zk_component_ref/images/Dragged-over.png)
 
 **Image uploaded and displayed**
-![Uploaded image](/zk_component_ref/images/uploaded-image.png)
+![Uploaded image](/zk_component_ref/images/Uploaded-image.png)
 
 # Properties
 

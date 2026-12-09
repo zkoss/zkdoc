@@ -111,7 +111,7 @@ the list this time.
 
 ## Packaging your project into a Web Application Archive (WAR)
 
-1.  Go to **Run As** \> **Maven install** ![ZK Installation Guide maven Archetype step1](images/ZK_Installation_Guide_maven_Archetype_step1.png)
+1.  Go to **Run As** \> **Maven install** ![ZK Installation Guide maven Archetype step1](images/zk_installation_guide_maven_archetype_step1.png)
 2.  The project will then be packed into a war file and a zip file with
     source code. ![ZK Installation Guide Quick Start Maven package project](images/ZK_Installation_Guide_Quick_Start_Maven_package_project.png)
 

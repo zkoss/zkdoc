@@ -190,8 +190,8 @@ footer of a panel.
 
 | Name | Snapshot |
 |---|---|
-| default | ![Toolbar mold default](/zk_component_ref/images/toolbar_mold_default.png) |
-| panel | ![Toolbar mold panel](/zk_component_ref/images/toolbar_mold_panel.png) |
+| default | ![Toolbar mold default](/zk_component_ref/images/Toolbar_mold_default.png) |
+| panel | ![Toolbar mold panel](/zk_component_ref/images/Toolbar_mold_panel.png) |
 
 # Supported Children
 

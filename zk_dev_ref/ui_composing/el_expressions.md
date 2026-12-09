@@ -215,7 +215,7 @@ public class Customer {
 ```
 
 Then, we could retrieve them with the
-[xel-method](/zuml_ref/xel_method)
+[xel-method](/zuml_ref/processing_instructions/xel_method)
 directive:
 
 ```xml
@@ -247,7 +247,7 @@ called taglib, such as
 </taglib>
 ```
 
-Then, you can use them by specifying it in a [taglib directive](/zuml_ref/taglib).
+Then, you can use them by specifying it in a [taglib directive](/zuml_ref/processing_instructions/taglib).
 
 ```xml
 <?taglib uri="/WEB-INF/tld/my.tld" prefix="my"?>

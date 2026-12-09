@@ -396,9 +396,9 @@ zul.jar.
 
 | Name | Snapshot |
 |---|---|
-| default | ![Button mold default](/zk_component_ref/images/button_mold_default.png) |
-| trendy | ![Button mold trendy](/zk_component_ref/images/button_mold_trendy.png) |
-| os | ![Button mold os](/zk_component_ref/images/button_mold_os.png) |
+| default | ![Button mold default](/zk_component_ref/images/Button_mold_default.png) |
+| trendy | ![Button mold trendy](/zk_component_ref/images/Button_mold_trendy.png) |
+| os | ![Button mold os](/zk_component_ref/images/Button_mold_os.png) |
 
 # Supported Children
 

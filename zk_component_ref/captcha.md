@@ -31,7 +31,7 @@ A `captcha` component can generate a special distortion image, also called a CAP
 
 # Example
 
-![Captcha](/zk_component_ref/images/captcha.png)
+![Captcha](/zk_component_ref/images/Captcha.png)
 
 ```xml
  <vbox>

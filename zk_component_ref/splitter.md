@@ -160,8 +160,8 @@ zul.jar.
 
 | Name | Snapshot |
 |---|---|
-| default | ![Splitter mold default](/zk_component_ref/images/splitter_mold_default.png) |
-| os | ![Splitter mold os](/zk_component_ref/images/splitter_mold_os.png) |
+| default | ![Splitter mold default](/zk_component_ref/images/Splitter_mold_default.png) |
+| os | ![Splitter mold os](/zk_component_ref/images/Splitter_mold_os.png) |
 
 # Supported Children
 

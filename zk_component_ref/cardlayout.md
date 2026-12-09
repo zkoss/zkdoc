@@ -30,7 +30,7 @@ whether the direction of the animation is horizontal or vertical.
 
 # Example
 
-![Cardlayout](/zk_component_ref/images/cardlayout.gif)
+![Cardlayout](/zk_component_ref/images/Cardlayout.gif)
 
 ```xml
     <cardlayout id="card" width="300px" height="200px" style="border:3px solid orange" selectedIndex="1">

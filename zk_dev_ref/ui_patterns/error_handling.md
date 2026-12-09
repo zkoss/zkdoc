@@ -21,7 +21,7 @@ different from other servlets.
 By default, the Web server displays an error page showing the error
 message and stack trace. For example,
 
-![Exception](/zk_dev_ref/images/Exception.png)
+![Exception](/zk_dev_ref/images/exception.png)
 
 You can customize the error handling by specifying the error page in
 `WEB-INF/web.xml` as follows[^1].

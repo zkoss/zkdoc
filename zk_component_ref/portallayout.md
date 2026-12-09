@@ -31,7 +31,7 @@ depend on the browser, and not as expected.
 
 # Example
 
-![Portallayout](/zk_component_ref/images/zkcomref_portallayout.gif)
+![Portallayout](/zk_component_ref/images/Zkcomref_portallayout.gif)
 
 ```xml
     <portallayout height="100%">

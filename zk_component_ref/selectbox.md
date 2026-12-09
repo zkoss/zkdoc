@@ -24,7 +24,7 @@ server.
 
 # Example
 
-![Selectbox9](/zk_component_ref/images/selectbox9.png)
+![Selectbox9](/zk_component_ref/images/Selectbox9.png)
 
 ```xml
 <zk>

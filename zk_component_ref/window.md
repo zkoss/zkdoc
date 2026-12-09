@@ -110,7 +110,7 @@ time. You might have multiple overlapped windows and each for different
 set of information. If you want to show the information that will appear
 only temporarily (dismissed as soon as a user clicks somewhere else),
 you could use the popup mode as described in the next section, or the
-<a href="ZK_Component_Reference/Essential_Components/Popup"
+<a href="/zk_component_ref/popup"
 class="wikilink" title="Popup">Popup</a> component.
 
 ## Popup
