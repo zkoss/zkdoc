@@ -124,6 +124,8 @@ zul.jar.
 | default | ![Spinner mold default](/zk_component_ref/images/Spinner_mold_default.png) |
 | rounded | ![Spinner mold rounded](/zk_component_ref/images/Spinner_mold_rounded.png) |
 
+Since ZK 7.0.0, the rounded mold renders exactly like the default mold. Only ZK 6.5 and earlier drew a distinct rounded look.
+
 # Supported Children
 
 `*None`

@@ -431,9 +431,9 @@ zul.jar.
 | Name | Snapshot |
 |---|---|
 | default | ![Datebox mold default](/zk_component_ref/images/Datebox_mold_default.png) |
-| rounded | ![Datebox mold rounded](/zk_component_ref/images/Datebox_mold_rounded.png) **|
+| rounded | ![Datebox mold rounded](/zk_component_ref/images/Datebox_mold_rounded.png) {% include supported-since.html version="5.0.0" %} |
 
-** `rounded`: {% include supported-since.html version="5.0.0" %}
+Since ZK 7.0.0, the rounded mold renders exactly like the default mold. Only ZK 6.5 and earlier drew a distinct rounded look.
 
 # Supported Children
 

@@ -123,6 +123,8 @@ Available molds of a component are defined in lang.xml embedded in zul.jar.
 
 {% include supported-since.html version="5.0.0" %} rounded mold is available.
 
+Since ZK 7.0.0, the rounded mold renders exactly like the default mold. Only ZK 6.5 and earlier drew a distinct rounded look.
+
 # Supported Children
 
 `*None`
