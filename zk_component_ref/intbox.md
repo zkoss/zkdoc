@@ -61,8 +61,8 @@ zul.jar.
 
 | Name | Snapshot |
 |---|---|
-| default | ![Intbox](/zk_component_ref/images/ZKComRef_Intbox.png) |
-| rounded | ![Spinner mold rounded](/zk_component_ref/images/Spinner_mold_rounded.png) {% include supported-since.html version="5.0.0" %} |
+| default | ![Intbox mold default](/zk_component_ref/images/Intbox_mold_default.png) |
+| rounded | ![Intbox mold rounded](/zk_component_ref/images/Intbox_mold_rounded.png) {% include supported-since.html version="5.0.0" %} |
 
 # Supported Children
 

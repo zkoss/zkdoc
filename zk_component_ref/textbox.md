@@ -143,8 +143,8 @@ zul.jar.
 
 | Name | Snapshot |
 |---|---|
-| default | ![Textbox](/zk_component_ref/images/ZKCompRef_Textbox.png) |
-| rounded | ![Spinner mold rounded](/zk_component_ref/images/Spinner_mold_rounded.png) {% include supported-since.html version="5.0.0" %} |
+| default | ![Textbox mold default](/zk_component_ref/images/Textbox_mold_default.png) |
+| rounded | ![Textbox mold rounded](/zk_component_ref/images/Textbox_mold_rounded.png) {% include supported-since.html version="5.0.0" %} |
 
 # Supported Children
 
