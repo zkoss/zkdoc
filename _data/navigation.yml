@@ -1157,7 +1157,7 @@ zk_config_ref:
             url: /zk_config_ref/org_zkoss_bind_viewmodel_autonotifychange_enable
           - title: org.zkoss.lang.contextClassLoader.class
             url: /zk_config_ref/org_zkoss_lang_contextclassloader_class
-          - title: org.zkoss.model.selectiveComponentUpdate.enable
+          - title: org.zkoss.zul.model.selectiveComponentUpdate.enable
             url: /zk_config_ref/org_zkoss_model_selectivecomponentupdate_enable
           - title: org.zkoss.theme.atlantic.useGoogleFont.disabled
             url: /zk_config_ref/org_zkoss_theme_atlantic_usegooglefont_disabled

@@ -18,7 +18,7 @@ The latest versions containing a fix are:
 
 `org.zkoss.web.util.resource.dir`
 
-{% include all-scopes-available.html  %}
+{% include global-scope-only.html %}
 
 Default: none`
 

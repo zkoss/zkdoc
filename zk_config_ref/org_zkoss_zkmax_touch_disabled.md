@@ -7,7 +7,7 @@ description: "org.zkoss.zkmax.touch.disabled: It specifies whether to disable th
 
 `org.zkoss.zkmax.touch.disabled`
 
-{% include all-scopes-available.html %}
+{% include global-scope-only.html %}
 
 Default:  `false`
 
