@@ -165,7 +165,7 @@ zul.jar.
   </tbody>
 </table>
 
-Since ZK 7.0.0, the rounded mold renders exactly like the default mold. Only ZK 6.5 and earlier drew a distinct rounded look.
+These snapshots were taken with ZK 6.5 or earlier, when the rounded mold had its own look. Since ZK 7.0.0, the rounded mold renders exactly like the default mold.
 
 # Supported Children
 
