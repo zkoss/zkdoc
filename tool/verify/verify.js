@@ -6,7 +6,9 @@
  * hundreds of issues that already exist do not block today's change.
  *
  * Steps:
- *   1. lint-docs         source Markdown/Liquid rules (tool/lint/lint-docs.js)
+ *   0. file name case   every file git tracks must sit on disk under the same
+ *                        letter case; stops the run otherwise (see findCaseDrift)
+ *   1. lint-docs        source Markdown/Liquid rules (tool/lint/lint-docs.js)
  *   2. jekyll build      production config (_config.yml) into a temp folder
  *   3. check-site-links  internal links, images, anchors, navigation (tool/links/)
  *   4. lint-rendered     rendered table structure (tool/lint/lint-rendered.js)
@@ -85,6 +87,32 @@ const CHECKS = [
     },
 ];
 
+// On a case-insensitive disk (macOS), a file can sit on disk under another
+// letter case than git records. The local build then serves it under the disk
+// name, so links that 404 on GitHub Pages pass here, and correct links fail.
+// Returns "git name  (on disk: disk name)" for every such file.
+function findCaseDrift() {
+    const r = spawnSync('git', ['ls-files', '-z'], { cwd: REPO_ROOT, encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 });
+    const listings = new Map();
+    const namesIn = dir => {
+        if (!listings.has(dir)) listings.set(dir, new Set(fs.readdirSync(path.join(REPO_ROOT, dir))));
+        return listings.get(dir);
+    };
+    const drift = [];
+    for (const file of r.stdout.split('\0').filter(Boolean)) {
+        if (!fs.existsSync(path.join(REPO_ROOT, file))) continue; // deleted, not renamed
+        const parts = file.split('/');
+        for (let i = 0; i < parts.length; i++) {
+            const names = namesIn(parts.slice(0, i).join('/'));
+            if (names.has(parts[i])) continue;
+            const onDisk = [...names].find(n => n.toLowerCase() === parts[i].toLowerCase());
+            drift.push(`${file}  (on disk: ${[...parts.slice(0, i), onDisk].join('/')})`);
+            break;
+        }
+    }
+    return drift;
+}
+
 function build() {
     console.log(`\n== build: bundle exec jekyll build --config _config.yml -d ${siteDir}`);
     const r = spawnSync('bundle', ['exec', 'jekyll', 'build', '--config', '_config.yml', '-d', siteDir],
@@ -143,6 +171,15 @@ function nextBaseline(baseline, current) {
 }
 
 function main() {
+    console.log('== file name case');
+    const drift = findCaseDrift();
+    if (drift.length > 0) {
+        console.log(`${drift.length} file(s) differ in letter case between git and the disk; rename them on disk to the git name:`);
+        drift.forEach(d => console.log(`  ${d}`));
+        process.exit(1);
+    }
+    console.log('Every tracked file matches git.');
+
     const baseline = loadBaseline();
     const current = {};
     let failed = false;

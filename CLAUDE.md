@@ -55,7 +55,7 @@ The `tool/` directory contains Node.js utilities for content management:
 # Install tool dependencies
 cd tool && npm install
 
-# Run every doc check (lint, production build, links, rendered tables, llms.txt);
+# Run every doc check (file name case, lint, production build, links, rendered tables, llms.txt);
 # fails only on issues not recorded in tool/verify/baseline.json
 npm run verify
 npm run verify -- --no-build        # reuse ../_site; only right after a full `jekyll build --config _config.yml`
