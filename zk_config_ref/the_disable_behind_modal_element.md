@@ -3,6 +3,10 @@ title: "The disable-behind-modal Element"
 description: "The disable-behind-modal Element: It specifies whether to disable all elements behind the modal window at the browser. If disabled, the performance is better."
 ---
 
+**Removed**: ZK 5.0.0 stopped reading this element, and ZK behaves as if it
+were always `false`. There is no
+replacement.
+
 **Syntax:**
 
 ```xml

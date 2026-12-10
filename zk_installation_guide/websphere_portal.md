@@ -63,51 +63,51 @@
   account
 - Click *Administration* tab at the top of the page
 
-![Websphere01](images/websphere01.png)
+![Websphere01](images/Websphere01.png)
 
 - Select *Web Module* then click the *install* button.
 
-![Websphere02](images/websphere02.png)
+![Websphere02](images/Websphere02.png)
 
 - Click *Choose File* button to select the war file then press the
   *Next* button.
 
-![Websphere03](images/websphere03.png)
+![Websphere03](images/Websphere03.png)
 
 - Check the war information and choose *Start application*, then click
   the *Finish* button.
 
-![Websphere04](images/websphere04.png)
+![Websphere04](images/Websphere04.png)
 
 - Go back to *Home* page
 
-![Websphere05](images/websphere05.png)
+![Websphere05](images/Websphere05.png)
 
 - Add a new tab page by clicking *Action* -\> *EditPage*
 
-![Websphere06](images/websphere06.png)
+![Websphere06](images/Websphere06.png)
 
 - Click *New Page* then enter "Page name" and "Friendly URL Name"
 
-![Websphere07](images/websphere07.png)
+![Websphere07](images/Websphere07.png)
 
-![Websphere08](images/websphere08.png)
+![Websphere08](images/Websphere08.png)
 
 - Add the deployed portlet to the created new page by clicking *Action*
   -\> *EditPage*.
 - Click *Customize* -\> *All* -\> in the search box, enter the portlet
   name defined in portlet.xml
 
-![Websphere09](images/websphere09.png)
+![Websphere09](images/Websphere09.png)
 
 - Drag and drop the portlet into the created new page and click *Save &
   Exit* button.
 
-![Websphere10](images/websphere10.png)
+![Websphere10](images/Websphere10.png)
 
 - ZK project is now deployed in a Websphere Portal
 
-![Websphere11](images/websphere11.png)
+![Websphere11](images/Websphere11.png)
 
 # Deploy ZK portlet in WebSphere Portal 8
 

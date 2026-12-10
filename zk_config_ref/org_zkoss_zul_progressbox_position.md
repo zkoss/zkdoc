@@ -6,7 +6,7 @@ description: "org.zkoss.zul.progressbox.position: It specifies how to display th
 **Property:**
 
 `org.zkoss.zul.progressbox.position`
-{% include all-scopes-available.html %}
+{% include global-scope-only.html %}
 Default: `left, top`
 {% include supported-since.html version="5.0.1" %}
 

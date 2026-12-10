@@ -29,7 +29,7 @@ This directory holds the ZK libraries
 | zml.jar                            | ZK XML components for generating XML output (`org.zkoss.zml.*`)                        | Commercial | ZK PE and EE only |
 | zkmax.jar                          | ZK enterprise components and utilities (`org.zkoss.*`)                                 | Commercial | ZK EE only        |
 | zuti.jar                           | Shadow elements                                                                        | Commercial | ZK EE only        |
-| za11y.jar                          | ZK web accessibility (A11y) support (WCAG 2.0)                                         | Commercial | ZK PE and EE only |
+| za11y.jar                          | ZK web accessibility (A11y) support (WCAG 2.0)                                         | Commercial | ZK EE only |
 | client-bind.jar                    | Client MVVM                                                                            | Commercial | ZK EE only        |
 | stateless.jar                      | Core of stateless components                                                           | Commercial | ZK EE only        |
 | stateless-immutable.jar            | Custom annotation of the immutables for stateless components                           | Commercial | ZK EE only        |
@@ -117,6 +117,12 @@ This directory holds the sample configuration file (web.xml and
 portlet.xml) and the TLD files. These TLD files are part of JAR files so
 they are loaded automatically. We put them here mainly for your
 reference only.
+
+### Software Bill of Materials
+
+{% include supported-since.html version="11.0.0" %}
+
+The ZK 11.0.0-Beta binary release build includes `doc/sbom.cdx.json`, a CycloneDX inventory of the contents of the archive. Use the archive that matches your edition and version. [SBOM scope and Maven downloads]({{site.baseurl}}/zk_installation_guide/software_bill_of_materials#obtaining-the-json-document).
 
 # Version History
 

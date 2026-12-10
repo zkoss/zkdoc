@@ -220,7 +220,7 @@ servlet.
 If the data you pass can be visible to users, you can just pass it
 through a query string.
 
-Just put a hyperlink on a page: <a href="mypage.zul?myparam=myvalue"/>
+Just put a hyperlink on a page: `<a href="mypage.zul?myparam=myvalue"/>`
 
 or
 
@@ -239,7 +239,7 @@ In ZK, you get the passed data with
 
 ### Query String
 
-Just put a hyperlink on a page: <a href="mypage.zul?myparam=myvalue"/>
+Just put a hyperlink on a page: `<a href="mypage.zul?myparam=myvalue"/>`
 
 or
 

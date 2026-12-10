@@ -7,7 +7,8 @@ description: "Portalchildren: The column of Portallayout"
 - **Java API:** [org.zkoss.zkmax.zul.Portalchildren](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zkmax/zul/Portalchildren.html)
 - **JavaScript API:** [zkmax.layout.Portalchildren](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zkmax.layout.Portalchildren.html)
 
-{% include edition-availability.html edition="pe" %}
+<!--REQUIRED ZK EDITION: EE -->
+{% include edition-availability.html edition="ee" %}
 
 # Employment/Purpose
 
@@ -171,7 +172,7 @@ Meaningful only if frame design is applied.
 
 # Supported Events
 
-- Inherited Supported Events: [ XulElement]({{site.baseurl}}/zk_component_ref/xulelement#Supported_Events)
+- Inherited Supported Events: [ XulElement]({{site.baseurl}}/zk_component_ref/xulelement#supported-events)
 
 # Supported Children
 

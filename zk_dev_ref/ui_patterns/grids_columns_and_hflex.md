@@ -97,11 +97,11 @@ different use cases.
   width specification. (the exact widths of columns are rendered by
   browser automatically)
 
-![ZK5 Dev Ref Grid Column Default](/zk_dev_ref/images/ZK5DevRef_GridColumn_Default.png)
+![ZK5 Dev Ref Grid Column Default](/zk_dev_ref/images/zk5devref_gridcolumn_default.png)
 
 ### Proportional Width
 
-You can use the **hflex** we have mentioned in [previous section]({{site.baseurl}}/zk_dev_ref/ui_patterns/hflex_and_vflex#Flexibility_and_Resizing "wikilink").
+You can use the **hflex** we have mentioned in [previous section]({{site.baseurl}}/zk_dev_ref/ui_patterns/hflex_and_vflex "wikilink").
 
 ```xml
     <listhead>
@@ -111,7 +111,7 @@ You can use the **hflex** we have mentioned in [previous section]({{site.baseurl
     </listhead>
 ```
 
-![ZK5 Dev Ref Grid Column hflex](/zk_dev_ref/images/ZK5DevRef_GridColumn_hflex.png)
+![ZK5 Dev Ref Grid Column hflex](/zk_dev_ref/images/zk5devref_gridcolumn_hflex.png)
 
 ### Minimum Flexibility
 
@@ -137,7 +137,7 @@ As you can see, there might be blank space on the right of the listbox.
     </listhead>
 ```
 
-![ZK5 Dev Ref Grid Column nospan](/zk_dev_ref/images/ZK5DevRef_GridColumn_nospan.png)
+![ZK5 Dev Ref Grid Column nospan](/zk_dev_ref/images/zk5devref_gridcolumn_nospan.png)
 
 - If you want your contents to fill the whole grid to eliminate the
   blank space, you can set **span=true** to make it proportionally
@@ -152,7 +152,7 @@ As you can see, there might be blank space on the right of the listbox.
     </listhead>
 ```
 
-![ZK5 Dev Ref Grid Column span](/zk_dev_ref/images/ZK5DevRef_GridColumn_span.png)
+![ZK5 Dev Ref Grid Column span](/zk_dev_ref/images/zk5devref_gridcolumn_span.png)
 
 - If you want the rest of the space to be assigned to one of the
   columns, set **span** to a number. The number is 0-based index of
@@ -167,7 +167,7 @@ As you can see, there might be blank space on the right of the listbox.
     </listhead>
 ```
 
-![ZK5 Dev Ref Grid Column span0](/zk_dev_ref/images/ZK5DevRef_GridColumn_span0.png)
+![ZK5 Dev Ref Grid Column span0](/zk_dev_ref/images/zk5devref_gridcolumn_span0.png)
 
 - If you want the size of the Listbox determined by its content, assign
   **hflex=min** on the Grid, and make sure all the Listheaders either
@@ -182,7 +182,7 @@ As you can see, there might be blank space on the right of the listbox.
     </listhead>
 ```
 
-![ZK5 Dev Ref Grid Column sized By Cnt](/zk_dev_ref/images/ZK5DevRef_GridColumn_sizedByCnt.png)
+![ZK5 Dev Ref Grid Column sized By Cnt](/zk_dev_ref/images/zk5devref_gridcolumn_sizedbycnt.png)
 
 ## Data Length : Long
 
@@ -202,7 +202,7 @@ As you can see, there might be blank space on the right of the listbox.
 - **Default** : ZK data component will wrap the text to fit the width of
   column.
 
-![ZK5 Dev Ref Grid Column Default Long](/zk_dev_ref/images/ZK5DevRef_GridColumn_DefaultLong.png)
+![ZK5 Dev Ref Grid Column Default Long](/zk_dev_ref/images/zk5devref_gridcolumn_defaultlong.png)
 
 ### Scrollbar
 
@@ -227,7 +227,7 @@ beforehand.
     </listhead>
 ```
 
-![ZK5 Dev Ref Grid Column Default Width](/zk_dev_ref/images/ZK5DevRef_GridColumn_DefaultWidth.png)
+![ZK5 Dev Ref Grid Column Default Width](/zk_dev_ref/images/zk5devref_gridcolumn_defaultwidth.png)
 
 ### Minimum Flexibility
 
@@ -247,7 +247,7 @@ beforehand.
  
 ```
 
-![ZK5 Dev Ref Grid Column Long Hflex](/zk_dev_ref/images/ZK5DevRef_GridColumn_LongHflex.png)
+![ZK5 Dev Ref Grid Column Long Hflex](/zk_dev_ref/images/zk5devref_gridcolumn_longhflex.png)
 
 ### Mixed Flexibility and width
 
@@ -262,7 +262,7 @@ beforehand.
  
 ```
 
-![ZK5 Dev Ref Grid Column Mixhflexnum Width](/zk_dev_ref/images/ZK5DevRef_GridColumn_MixhflexnumWidth.png)
+![ZK5 Dev Ref Grid Column Mixhflexnum Width](/zk_dev_ref/images/zk5devref_gridcolumn_mixhflexnumwidth.png)
 
 #### Width + Hflex min
 
@@ -275,7 +275,7 @@ beforehand.
  
 ```
 
-![ZK5 Dev Ref Grid Column Mixhflex Min Width](/zk_dev_ref/images/ZK5DevRef_GridColumn_MixhflexMinWidth.png)
+![ZK5 Dev Ref Grid Column Mixhflex Min Width](/zk_dev_ref/images/zk5devref_gridcolumn_mixhflexminwidth.png)
 
 #### Width + Hflex min + Hflex proportion
 
@@ -288,12 +288,12 @@ beforehand.
  
 ```
 
-![ZK5 Dev Ref Grid Column Mixhfl Allh](/zk_dev_ref/images/ZK5DevRef_GridColumn_MixhflAllh.png)
+![ZK5 Dev Ref Grid Column Mixhfl Allh](/zk_dev_ref/images/zk5devref_gridcolumn_mixhflallh.png)
 
 ## Data Length : Dynamic
 
 If users can't control the data size, that means, you should take both
-the [short data](#Data_Length_:_Short "wikilink") and the [long data](#Data_Length_:_Long "wikilink") situation into consideration.
+the [short data](#data-length--short "wikilink") and the [long data](#data-length--long "wikilink") situation into consideration.
 
 Now we have several attributes, rules, and situations, please choose the
 right solution for your case.

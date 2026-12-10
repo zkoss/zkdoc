@@ -16,7 +16,7 @@ Implementing your own
 ([org.zkoss.zul.ItemRenderer](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/ItemRenderer.html))
 can customize how a component renders data in a browser without javascript.
 (For the concepts about component, model, and renderer, please refer to
-[the Model-driven Display section]({{site.baseurl}}/zk_dev_ref/mvc/list_model#Model-driven_Display)).
+[the Model-driven Display section]({{site.baseurl}}/zk_dev_ref/mvc/list_model#model-driven-rendering)).
 Notice that `ItemRenderer` should return an HTML snippet that is different from
 [org.zkoss.zul.ListitemRenderer](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/ListitemRenderer.html)
 that creates components.

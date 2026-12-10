@@ -5,8 +5,8 @@ title: "Video"
 - **Java API:** [org.zkoss.zhtml.Video](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zhtml/Video.html)
 - **JavaScript API:** [zkmax.med.Video](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zkmax.med.Video.html)
 
-<!--REQUIRED ZK EDITION: PE -->
-{% include edition-availability.html edition="pe" %} {% include supported-since.html version="8.6.0" %}
+<!--REQUIRED ZK EDITION: EE -->
+{% include edition-availability.html edition="ee" %} {% include supported-since.html version="8.6.0" %}
 
 # Employment/Purpose
 
@@ -187,7 +187,7 @@ Supported formats include mp4, WebM, and ogg. For details, see [MDN: Supported m
 |---|---|---|
 | `onStateChange` | [org.zkoss.zkmax.zul.event.StateChangeEvent](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zkmax/zul/event/StateChangeEvent.html) | Notifies when invoking `play()`, `stop()`, or `pause()`. Video has four states: `Video.PLAY`, `Video.STOP`, `Video.PAUSE`, and `Video.END` (since ZK 9.6.0). |
 
-- Inherited Supported Events: [XulElement]({{site.baseurl}}/zk_component_ref/xulelement#Supported_Events)
+- Inherited Supported Events: [XulElement]({{site.baseurl}}/zk_component_ref/xulelement#supported-events)
 
 # Supported Children
 

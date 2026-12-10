@@ -160,7 +160,7 @@ public class CustomerResolver implements org.zkoss.xel.VariableResolver {
 ```
 
 Then, you could specify it in a
-[variable-resolver](/zuml_ref/variable_resolver)
+[variable-resolver](/zuml_ref/processing_instructions/variable_resolver)
 directive, such as:
 
 ```xml
@@ -179,7 +179,7 @@ every page.
 
 This can be done by specifying a variable resolver you have implemented
 in `WEB-INF/zk.xml` as follows. For more information, please refer to
-[ZK Configuration Reference]({{site.baseurl}}/zk_config_ref/the_listener_element).
+[ZK Configuration Reference]({{site.baseurl}}/zk_config_ref/zkxml/the_listener_element).
 
 ```xml
 <listener>
@@ -188,7 +188,7 @@ in `WEB-INF/zk.xml` as follows. For more information, please refer to
 ```
 
 Then, when a page is created each time, an instance of the specified
-class will be instantiated and registered as if it is specified in [the variable-resolver element](/zuml_ref/variable_resolver).
+class will be instantiated and registered as if it is specified in [the variable-resolver element](/zuml_ref/processing_instructions/variable_resolver).
 
 Notice that since a new instance of the variable resolver is created on
 each page, there will not be any concurrency issues.
@@ -215,7 +215,7 @@ public class Customer {
 ```
 
 Then, we could retrieve them with the
-[xel-method](/zuml_ref/xel_method)
+[xel-method](/zuml_ref/processing_instructions/xel_method)
 directive:
 
 ```xml
@@ -247,7 +247,7 @@ called taglib, such as
 </taglib>
 ```
 
-Then, you can use them by specifying it in a [taglib directive](/zuml_ref/taglib).
+Then, you can use them by specifying it in a [taglib directive](/zuml_ref/processing_instructions/taglib).
 
 ```xml
 <?taglib uri="/WEB-INF/tld/my.tld" prefix="my"?>

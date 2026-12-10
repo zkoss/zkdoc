@@ -42,7 +42,7 @@ identifiable by a URL.
 
 # File Upload
 
-A button or a [ Toolbarbutton]({{site.baseurl}}/zk_component_ref/toolbarbutton#File_Upload)
+A button or a [ Toolbarbutton]({{site.baseurl}}/zk_component_ref/toolbarbutton#file-upload)
 can be used to upload files. All you need to do is:
 
 1.  Specify the `upload` attribute with `true`
@@ -128,7 +128,7 @@ by adding the following to `/WEB-INF/zk.xml`
 
 # File Download and browser processed links
 
-Similar to [ file download link problem]({{site.baseurl}}/zk_component_ref/a#File_download_link_problem),
+Similar to [ file download link problem]({{site.baseurl}}/zk_component_ref/a#file-download-via-download-attribute),
 if you specify `href` to use a button for downloading, or if you are
 using a browser-processed link such as `mailto:`, `tel:`, or other
 similar user-processed instruction which would trigger a page unloading
@@ -366,7 +366,7 @@ upload="true,maxsize=-1,multiple=true,accept=audio/*|video/*|image/*|MIME_type, 
 
 ### Customize Upload Size Exceeding Message
 
-{% include supported-since.html version="8.0.0" %} Please refer to [ZK Developer's Reference/Internationalization]({{site.baseurl}}/zk_dev_ref/internationalization/warning_and_error_messages#Change_particular_message).
+{% include supported-since.html version="8.0.0" %} Please refer to [ZK Developer's Reference/Internationalization]({{site.baseurl}}/zk_dev_ref/internationalization/warning_and_error_messages#change-particular-message).
 
 For Example, (in `WEB-INF/zk-label.properties`)
 
@@ -377,6 +377,8 @@ MZul.2105=The request was rejected because its size ({0}) exceeds the configured
 Notice that you can change the index `{0}` and `{1}` to display different file
 size unit. (Auto:{0},{1} Byte:{2},{3} KB:{4},{5} MB:{6},{7})
 
+{% include Skeleton.md %}
+
 # Supported Events
 
 | Name | Event Type | Description |
@@ -385,7 +387,7 @@ size unit. (Auto:{0},{1} Byte:{2},{3} KB:{4},{5} MB:{6},{7})
 | `onBlur` | [org.zkoss.zk.ui.event.Event](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/event/Event.html) | Denotes when a component loses the focus. |
 | `onUpload` | [org.zkoss.zk.ui.event.UploadEvent](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/event/UploadEvent.html) | Denotes user has uploaded a file to the component. |
 
-- Inherited Supported Events: [ LabelImageElement]({{site.baseurl}}/zk_component_ref/labelimageelement#Supported_Events)
+- Inherited Supported Events: [ LabelImageElement]({{site.baseurl}}/zk_component_ref/labelimageelement#supported-events)
 
 # Supported Molds
 
@@ -394,9 +396,9 @@ zul.jar.
 
 | Name | Snapshot |
 |---|---|
-| default | ![Button mold default](/zk_component_ref/images/button_mold_default.png) |
-| trendy | ![Button mold trendy](/zk_component_ref/images/button_mold_trendy.png) |
-| os | ![Button mold os](/zk_component_ref/images/button_mold_os.png) |
+| default | ![Button mold default](/zk_component_ref/images/Button_mold_default.png) |
+| trendy | ![Button mold trendy](/zk_component_ref/images/Button_mold_trendy.png) |
+| os | ![Button mold os](/zk_component_ref/images/Button_mold_os.png) |
 
 # Supported Children
 

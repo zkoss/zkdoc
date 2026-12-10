@@ -260,7 +260,7 @@ zk_mvvm_ref:
       - title: Using NavigationModel
         url: /zk_mvvm_ref/advanced/using_navigationmodel
       - title: Performance Tips
-        url: /zk_mvvm_ref/advanced/performance_tips
+        url: /zk_mvvm_ref/advanced/performance-tips
   - title: Configuration
     url: /zk_mvvm_ref/configuration/index
   - title: Annotations in ViewModel
@@ -302,6 +302,8 @@ zk_mvvm_ref:
         url: /zk_mvvm_ref/syntax/smartnotifychange
       - title: "@AutoNotifyChange"
         url: /zk_mvvm_ref/syntax/autonotifychange
+      - title: "@ClientCommand"
+        url: /zk_mvvm_ref/syntax/clientcommand
       - title: "@ToClientCommand"
         url: /zk_mvvm_ref/syntax/toclientcommand
       - title: "@ToServerCommand"
@@ -412,6 +414,7 @@ zk_pivottable_essentials:
         url: /zk_pivottable_essentials/setting_up_zk_pivottable
       - title: Using Maven
         url: /zk_pivottable_essentials/using_maven
+      - { title: Migration Guide for 4.0.0, url: /zk_pivottable_essentials/migration_guide_4_0_0 }
   - title: Working With Pivottable
     url: /zk_pivottable_essentials/working_with_pivottable
     children:
@@ -968,11 +971,15 @@ zk_installation_guide:
         url: /zk_installation_guide/xml_editor
   - title: Building ZK from Source
     url: /zk_installation_guide/building_from_source
+  - title: Software Bill of Materials
+    url: /zk_installation_guide/software_bill_of_materials
 zk_style_customization_guide:
   - title: Introduction
     url: /zk_style_customization_guide/introduction
   - title: Example Project
     url: https://github.com/zkoss/zkbooks/tree/master
+  - title: Marble Theme
+    url: /zk_style_customization_guide/marble_theme
   - title: ZK CSS Class Design
     url: /zk_style_customization_guide/zk_css_class_design
     children:
@@ -1036,12 +1043,16 @@ zk_style_customization_guide:
         url: /zk_style_customization_guide/migration_guides/guide-breeze-to-iceblue-9.6.6
       - title: Iceblue 9.X to 10.X
         url: /zk_style_customization_guide/migration_guides/guide-iceblue-9.6.6-to-10.3.0
+      - title: CSS Variables from ZK 10.3 to 11
+        url: /zk_style_customization_guide/migration_guides/css_variables_10_3_to_11
       - title: CSS variable migration
         url: /zk_style_customization_guide/migration_guides/breeze-iceblue-variable-crossreference
       - title: Color variables reference
         url: /zk_style_customization_guide/migration_guides/color-variable-reference
       - title: Component-level variable reference
         url: /zk_style_customization_guide/migration_guides/component-level-variable-reference
+      - title: Theme Pack themes with IceBlue variables
+        url: /zk_style_customization_guide/migration_guides/theme_pack_to_iceblue_css_variables
 zk_config_ref:
   - title: The Library Properties
     url: /zk_config_ref/the_library_properties
@@ -1066,12 +1077,14 @@ zk_config_ref:
     url: /zk_config_ref/zk_xml
     children:
       - title: client-config
-        url: /zk_config_ref/the_client_config_element
+        url: /zk_config_ref/zkxml/the_client_config_element
         children:
           - title: debug-js
             url: /zk_config_ref/the_debug_js_element
           - title: disable-behind-modal
             url: /zk_config_ref/the_disable_behind_modal_element
+          - title: enable-history-state
+            url: /zk_config_ref/the_enable_history_state_element
           - title: enable-source-map
             url: /zk_config_ref/the_enable_source_map_element
           - title: error-reload
@@ -1114,7 +1127,7 @@ zk_config_ref:
           - title: theme-provider-class
             url: /zk_config_ref/the_theme_provider_class_element
       - title: device-config
-        url: /zk_config_ref/the_device_config_element
+        url: /zk_config_ref/zkxml/the_device_config_element
         children:
           - title: device-class
             url: /zk_config_ref/the_device_class_element
@@ -1129,7 +1142,7 @@ zk_config_ref:
       - title: error-page
         url: /zk_config_ref/the_error_page_element
       - title: language-config
-        url: /zk_config_ref/the_language_config_element
+        url: /zk_config_ref/zkxml/the_language_config_element
       - title: library-property
         url: /zk_config_ref/the_library_property_element
         children:
@@ -1155,8 +1168,14 @@ zk_config_ref:
             url: /zk_config_ref/org_zkoss_bind_viewmodel_autonotifychange_enable
           - title: org.zkoss.lang.contextClassLoader.class
             url: /zk_config_ref/org_zkoss_lang_contextclassloader_class
+          - title: org.zkoss.zul.model.selectiveComponentUpdate.enable
+            url: /zk_config_ref/org_zkoss_model_selectivecomponentupdate_enable
           - title: org.zkoss.theme.atlantic.useGoogleFont.disabled
             url: /zk_config_ref/org_zkoss_theme_atlantic_usegooglefont_disabled
+          - title: org.zkoss.theme.marble.brand
+            url: /zk_config_ref/org_zkoss_theme_marble_brand
+          - title: org.zkoss.theme.marble.density
+            url: /zk_config_ref/org_zkoss_theme_marble_density
           - title: org.zkoss.theme.preferred
             url: /zk_config_ref/org_zkoss_theme_preferred
           - title: org.zkoss.util.label.cache
@@ -1243,6 +1262,8 @@ zk_config_ref:
             url: /zk_config_ref/org_zkoss_zk_wcs_cache
           - title: org.zkoss.zk.ZUML.cache
             url: /zk_config_ref/org_zkoss_zk_zuml_cache
+          - title: org.zkoss.zkex.ui.comet.modernEvent
+            url: /zk_config_ref/org_zkoss_zkex_ui_comet_modernevent
           - title: org.zkoss.zkex.ui.comet.smartconnection.disabled
             url: /zk_config_ref/org_zkoss_zkex_ui_comet_smartconnection_disabled
           - title: org.zkoss.zkplus.cdi.beanManager.jndiName
@@ -1285,6 +1306,14 @@ zk_config_ref:
             url: /zk_config_ref/org_zkoss_zul_client_rod
           - title: org.zkoss.zul.css.flex
             url: /zk_config_ref/org_zkoss_zul_css_flex
+          - title: org.zkoss.zul.daterangebox.numberOfMonths
+            url: /zk_config_ref/org_zkoss_zul_daterangebox_numberofmonths
+          - title: org.zkoss.zul.daterangebox.numberOfMonths.max
+            url: /zk_config_ref/org_zkoss_zul_daterangebox_numberofmonths_max
+          - title: org.zkoss.zul.daterangebox.hoverPreview
+            url: /zk_config_ref/org_zkoss_zul_daterangebox_hoverpreview
+          - title: org.zkoss.zul.daterangebox.separator
+            url: /zk_config_ref/org_zkoss_zul_daterangebox_separator
           - title: org.zkoss.zul.drop.allowNullDragged
             url: /zk_config_ref/org_zkoss_zul_drop_allownulldragged
           - title: org.zkoss.zul.Filedownload.contentTypeAsIs
@@ -1305,6 +1334,10 @@ zk_config_ref:
             url: /zk_config_ref/org_zkoss_zul_grid_autohidepaging
           - title: org.zkoss.zul.grid.rod
             url: /zk_config_ref/org_zkoss_zul_grid_rod
+          - title: org.zkoss.zul.grid.responsive
+            url: /zk_config_ref/org_zkoss_zul_grid_responsive
+          - title: org.zkoss.zul.grid.responsive.columns
+            url: /zk_config_ref/org_zkoss_zul_grid_responsive_columns
           - title: org.zkoss.zul.listbox.checkmarkDeselectOthers
             url: /zk_config_ref/org_zkoss_zul_listbox_checkmarkdeselectothers
           - title: org.zkoss.zul.listbox.rightSelect
@@ -1323,6 +1356,10 @@ zk_config_ref:
             url: /zk_config_ref/org_zkoss_zul_listbox_autohidepaging
           - title: org.zkoss.zul.listbox.selectOnHighlight.disabled
             url: /zk_config_ref/org_zkoss_zul_listbox_selectonhighlight_disabled
+          - title: org.zkoss.zul.listbox.responsive
+            url: /zk_config_ref/org_zkoss_zul_listbox_responsive
+          - title: org.zkoss.zul.listbox.responsive.columns
+            url: /zk_config_ref/org_zkoss_zul_listbox_responsive_columns
           - title: org.zkoss.zul.nativebar
             url: /zk_config_ref/org_zkoss_zul_nativebar
           - title: org.zkoss.zul.numberFormat
@@ -1364,7 +1401,7 @@ zk_config_ref:
           - title: preserve-all-blank
             url: /zk_config_ref/preserve_all_blank
       - title: listener
-        url: /zk_config_ref/the_listener_element
+        url: /zk_config_ref/zkxml/the_listener_element
         children:
           - title: The org.zkoss.zk.ui.event.EventThreadCleanup interface
             url: /zk_config_ref/the_org_zkoss_zk_ui_event_eventthreadcleanup_interface
@@ -1415,7 +1452,7 @@ zk_config_ref:
           - title: The org.zkoss.xel.VariableResolver interface
             url: /zk_config_ref/the_org_zkoss_xel_variableresolver_interface
       - title: preference
-        url: /zk_config_ref/the_preference_element
+        url: /zk_config_ref/zkxml/the_preference_element
         children:
           - title: The Preferences
             url: /zk_config_ref/the_preferences
@@ -1449,7 +1486,7 @@ zk_config_ref:
           - title: timer-keep-alive
             url: /zk_config_ref/the_timer_keep_alive_element
       - title: system-config
-        url: /zk_config_ref/the_system_config_element
+        url: /zk_config_ref/zkxml/the_system_config_element
         children:
           - title: au-decoder-class
             url: /zk_config_ref/the_au_decoder_class_element
@@ -1518,7 +1555,7 @@ zk_config_ref:
       - title: system-property
         url: /zk_config_ref/the_system_property_element
       - title: zscript-config
-        url: /zk_config_ref/the_zscript_config_element
+        url: /zk_config_ref/zkxml/the_zscript_config_element
   - title: JAR File's config.xml
     url: /zk_config_ref/jar_files_config_xml
     children:
@@ -1683,6 +1720,8 @@ zk_dev_ref:
             url: /zk_dev_ref/mvc/searchbox_template
           - title: Renderer
             url: /zk_dev_ref/mvc/renderer
+          - title: Grid Renderer
+            url: /zk_dev_ref/mvc/grid_renderer
           - title: Listbox Renderer
             url: /zk_dev_ref/mvc/listbox_renderer
           - title: Tree Renderer
@@ -2103,7 +2142,7 @@ zk_dev_ref:
       - title: Intellij IDEA ZK Plugin
         url: /zk_dev_ref/zkidea
       - title: eclipse puling - ZK Studio
-        url: /zk_studio_essentials/
+        url: /zk_studio_essentials/introduction
       - title: Visual Studio (VS) Code Plugin
         url: /zk_installation_guide/create_and_run_your_first_zk_application_with_visual_studio_code
 zk_component_ref:
@@ -2275,12 +2314,26 @@ zk_component_ref:
         url: /zk_component_ref/a
       - title: Anchornav
         url: /zk_component_ref/anchornav
+      - title: Avatar
+        url: /zk_component_ref/avatar
+      - title: Avatargroup
+        url: /zk_component_ref/avatargroup
+      - title: Badge
+        url: /zk_component_ref/badge
+      - title: Breadcrumb
+        url: /zk_component_ref/breadcrumb
       - title: Button
         url: /zk_component_ref/button
       - title: Captcha
         url: /zk_component_ref/captcha
+      - title: Carousel
+        url: /zk_component_ref/carousel
+      - title: Chip
+        url: /zk_component_ref/chip
       - title: Combobutton
         url: /zk_component_ref/combobutton
+      - title: Confirmpopup
+        url: /zk_component_ref/confirmpopup
       - title: Dropupload
         url: /zk_component_ref/dropupload
       - title: Filedownload
@@ -2369,6 +2422,8 @@ zk_component_ref:
         children:
           - title: CKEditor5
             url: /zk_component_ref/ckeditor5
+      - title: Codeeditor
+        url: /zk_component_ref/codeeditor
       - title: Colorbox
         url: /zk_component_ref/colorbox
       - title: Combobox
@@ -2378,6 +2433,8 @@ zk_component_ref:
             url: /zk_component_ref/comboitem
       - title: Datebox
         url: /zk_component_ref/datebox
+      - title: Daterangebox
+        url: /zk_component_ref/daterangebox
       - title: Decimalbox
         url: /zk_component_ref/decimalbox
       - title: Doublebox
@@ -3117,3 +3174,10 @@ eval_guide:
         url: /eval-guide/zk-in-ai-driven-development
   - title: "Note"
     url: /eval-guide/note
+  - title: "Practical Selection Guides"
+    url: /eval-guide/selection-guides
+    children:
+      - title: "Java Web UI Frameworks"
+        url: /eval-guide/java-web-ui-frameworks-for-java-teams
+      - title: "UI Frameworks for Spring Boot"
+        url: /eval-guide/choosing-ui-framework-spring-boot-application

@@ -100,5 +100,5 @@ Database icon in the Database Connections folder.
 2.  If you had specify the right **MySQL Connector/J** jar file before,
     then Step **4** & **5** can be skipped, you can directly modify the
     following field to match your MySQL Database configuration:  
-    ![modify_MySQL_DB_connection_setting](images/12_modify_mysql_db_connection_setting.png)  
+    ![modify_MySQL_DB_connection_setting](images/012_modify_mysql_db_connection_setting.png)  
     then proceed the subsequent steps to finish setup.

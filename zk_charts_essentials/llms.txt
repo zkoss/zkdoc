@@ -1,0 +1,8 @@
+---
+layout: null
+title: "ZK Charts Essentials"
+permalink: /zk_charts_essentials/llms.txt
+sitemap: false
+llms_nav: zk_charts_essentials
+---
+{% include llms/book.txt %}

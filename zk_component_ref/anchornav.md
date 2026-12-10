@@ -6,8 +6,8 @@ title: "Anchornav"
 - **Java API:** [Anchornav](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zkmax/zul/Anchornav.html)
 - **JavaScript API:** [Anchornav](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zkmax.nav.Anchornav.html)
 
-<!--REQUIRED ZK EDITION: PE -->
-{% include edition-availability.html edition="pe" %} {% include supported-since.html version="9.0.0" %}
+<!--REQUIRED ZK EDITION: EE -->
+{% include edition-availability.html edition="ee" %} {% include supported-since.html version="9.0.0" %}
 
 # Employment/Purpose
 
@@ -49,7 +49,7 @@ The `$sec1` notation is a ZK widget selector that resolves to the widget whose c
 
 By default, the Anchornav will watch the scroll position of a page.
 
-![Anchornav]({{site.baseurl}}/zk_component_ref/images/anchornav.gif)
+![Anchornav]({{site.baseurl}}/zk_component_ref/images/Anchornav.gif)
 
 ```xml
 <zk xmlns:ca="client/attribute">
@@ -135,7 +135,7 @@ position of the page.
 
 # Supported Events
 
-- Inherited Supported Events: [XulElement]({{site.baseurl}}/zk_component_ref/xulelement#Supported_Events)
+- Inherited Supported Events: [XulElement]({{site.baseurl}}/zk_component_ref/xulelement#supported-events)
 
 # Supported Children
 

@@ -28,7 +28,7 @@ public class MyRenderer implements ComboitemRenderer {
 | 6.0.0   | February 2012 | The index argument was introduced. |
 
 [^1]: For the concept about component, model and renderer, please refer
-    to [the Model-driven Display section]({{site.baseurl}}/zk_dev_ref/mvc/list_model#Model-driven_Display).
+    to [the Model-driven Display section]({{site.baseurl}}/zk_dev_ref/mvc/list_model#model-driven-rendering).
 
 [^2]: If the tree is assigned a template called `model`, then the
     template will be used to render the tree. For more information,

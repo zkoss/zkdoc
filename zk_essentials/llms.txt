@@ -1,0 +1,8 @@
+---
+layout: null
+title: "ZK Essentials"
+permalink: /zk_essentials/llms.txt
+sitemap: false
+llms_nav: zk_essentials
+---
+{% include llms/book.txt %}

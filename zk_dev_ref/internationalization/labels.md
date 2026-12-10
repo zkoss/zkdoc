@@ -4,7 +4,7 @@ For a multilingual application, it is common to display the content in
 the language that the end user prefers. Here we discuss the built-in
 support called *internationalization labels*.
 
-However, if you prefer to use other approaches, please refer to [the Use Other Implementation section](#Use_Other_Implementation).
+However, if you prefer to use other approaches, please refer to [the Use Other Implementation section](#use-other-implementation).
 
 # Creating Internationalization Labels
 
@@ -42,7 +42,7 @@ search the following files and load them if found:
 
 By default, one properties file is used to contain all labels of a given
 locale. If you prefer to split it into multiple properties files (such
-as one file per module), please refer to [the Loading Labels from Multiple Resources section](#Loading_Labels_from_Multiple_Resources).
+as one file per module), please refer to [the Loading Labels from Multiple Resources section](#loading-labels-from-multiple-resources).
 
 Also, notice that all files that match the given locale will be loaded
 and merged, and the property specified in, say,
@@ -145,7 +145,7 @@ Notice that [the l function](/zuml_ref/l)
 belongs to the TLD file called
 [<http://www.zkoss.org/dsp/web/core>](/zuml_ref/core_methods),
 so we have to specify it with the
-[taglib](/zuml_ref/taglib)
+[taglib](/zuml_ref/processing_instructions/taglib)
 directive as shown above.
 
 ## Use `c:l2('key')` to format the message
@@ -381,7 +381,7 @@ Test result: ${foo} ${another.whatever}
 
 If you prefer to use other implementation (such as property bundle), you
 could implement a static method and map it with
-[xel-method](/zuml_ref/xel_method).
+[xel-method](/zuml_ref/processing_instructions/xel_method).
 Then, you could reference it in EL expressions. For example,
 
 ```xml
@@ -404,7 +404,7 @@ ${c:label('another.key')}
     [org.zkoss.util.Locales#getCurrent()](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/util/Locales.html#getCurrent()). For
     more information, please refer to [the Locale section]({{site.baseurl}}/zk_dev_ref/internationalization/locale).
 
-[^2]: If you prefer a different charset, please refer to [the Encoding Character Set section](#Encoding_character_set).
+[^2]: If you prefer a different charset, please refer to [the Encoding Character Set section](#encoding-character-set).
 
 [^3]: Please refer to
     [here]({{site.baseurl}}/zk_dev_ref/internationalization/the_format_of_properties_files)

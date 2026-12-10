@@ -1,0 +1,25 @@
+{%- comment -%}
+Emits the llms.txt list item for one navigation entry, then recurses into its children.
+Params:
+  item - a navigation entry (title, url, children) from _data/navigation.yml
+Reads `llms_map` and `llms_desc`, assigned by llms/book.txt: a page description
+is looked up in llms_map and skipped when it equals the book-level description.
+{%- endcomment -%}
+{%- assign llms_item = include.item -%}
+{%- if llms_item.url -%}
+{%- assign llms_note = '' -%}
+{%- if llms_item.url contains '://' -%}
+{%- assign llms_href = llms_item.url -%}
+{%- else -%}
+{%- assign llms_href = llms_origin | append: llms_item.url -%}
+{%- assign llms_key = llms_item.url | remove: '.html' | prepend: '|@' | append: '@|' -%}
+{%- if llms_map contains llms_key -%}
+{%- assign llms_note = llms_map | split: llms_key | last | split: '|@' | first | strip -%}
+{%- if llms_note == llms_desc -%}{%- assign llms_note = '' -%}{%- endif -%}
+{%- endif -%}
+{%- endif %}
+- [{{ llms_item.title }}]({{ llms_href }}){% if llms_note != '' %}: {{ llms_note }}{% endif %}
+{%- endif -%}
+{%- for llms_child in llms_item.children -%}
+{%- include llms/nav-item.txt item=llms_child -%}
+{%- endfor -%}

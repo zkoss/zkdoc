@@ -1,0 +1,8 @@
+---
+layout: null
+title: "ZK Installation Guide"
+permalink: /zk_installation_guide/llms.txt
+sitemap: false
+llms_nav: zk_installation_guide
+---
+{% include llms/book.txt %}

@@ -5,7 +5,7 @@ description: "Groups Model: Here we describe how to implement a groups model (or
 
 Here we describe how to implement a groups model
 ([org.zkoss.zul.GroupsModel](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/GroupsModel.html)). For the
-concept of component, model and render, please refer to [the Model-driven Display section]({{site.baseurl}}/zk_dev_ref/mvc/list_model#Model-driven_Display).
+concept of component, model and render, please refer to [the Model-driven Display section]({{site.baseurl}}/zk_dev_ref/mvc/list_model#model-driven-rendering).
 
 A groups model is used to drive components that support groups of data.
 The groups of data is a two-level tree of data: a list of grouped data
@@ -97,7 +97,7 @@ and re-grouping as described below:
     and
     [org.zkoss.zul.Column#setSortDescending(java.util.Comparator)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Column.html#setSortDescending(java.util.Comparator)).
 
-![Grouping model explain](/zk_dev_ref/images/Grouping_model_explain.png)
+![Grouping model explain](/zk_dev_ref/images/grouping_model_explain.png)
 
 # Example: Grouping Tabular Data
 
@@ -467,4 +467,4 @@ public class FoodGroupsModel extends GroupsModelArray {
 
 | Version | Date          | Content                                                                                                |
 |---------|---------------|--------------------------------------------------------------------------------------------------------|
-| 5.0.6   | December 2010 | Enhanced the support of tabular data as described in [\#5.0.6 and Later](#5.0.6_and_Later). |
+| 5.0.6   | December 2010 | Enhanced the support of tabular data as described in [\#5.0.6 and Later](#506-and-later). |

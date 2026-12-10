@@ -7,8 +7,8 @@ description: "Navbar: Provide a roadmap to help user navigate through website. I
 - **Java API:** [Navbar](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zkmax/zul/Navbar.html)
 - **JavaScript API:** [Navbar](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zkmax.nav.Navbar.html)
 
-<!--REQUIRED ZK EDITION: PE -->
-{% include edition-availability.html edition="pe" %}
+<!--REQUIRED ZK EDITION: EE -->
+{% include edition-availability.html edition="ee" %}
 
 # Employment/Purpose
 
@@ -77,8 +77,8 @@ Bind `selectedItem` to a ViewModel property to control which `navitem` is highli
 
 # Accessibility
 
-{% include supported-since.html version="9.5.0" %} <!--REQUIRED ZK EDITION: PE -->
-{% include edition-availability.html edition="pe" %}
+{% include supported-since.html version="9.5.0" %} <!--REQUIRED ZK EDITION: EE -->
+{% include edition-availability.html edition="ee" %}
 
 ## Keyboard Support
 
@@ -88,6 +88,13 @@ Bind `selectedItem` to a ViewModel property to control which `navitem` is highli
 | ArrowUp / ArrowDown | <b>Horizontal:</b> Close / open the nav menu popup<br/> <b>Vertical:</b> Navigate nav items |
 | Enter / Spacebar | Select the nav item / Open the nav menu popup |
 | Escape | Close the nav menu popup |
+
+In a [collapsed](#collapsed) Navbar, the pointer over a top-level nav
+item shows the item's label.
+
+{% include supported-since.html version="11.0.0" %} Press Escape to hide
+the label without moving the pointer (WCAG 1.4.13 Content on Hover or
+Focus).
 
 {% include ZKComponentReferenceAccessibilityNamingReference.md %}
 
@@ -170,7 +177,7 @@ In MVVM, bind via a ViewModel property:
 |---|---|---|
 | `onSelect` | [SelectEvent](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/event/SelectEvent.html) | Notifies one that the user has selected a navitem in the navbar. |
 
-- Inherited Supported Events: [ LabelImageElement]({{site.baseurl}}/zk_component_ref/labelimageelement#Supported_Events)
+- Inherited Supported Events: [ LabelImageElement]({{site.baseurl}}/zk_component_ref/labelimageelement#supported-events)
 
 # Supported Children
 

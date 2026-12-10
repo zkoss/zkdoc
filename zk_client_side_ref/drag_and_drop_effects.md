@@ -54,7 +54,7 @@ zk.override(zul.inp.Combobox.prototype, supercomobox, {
 Custom widget class approach: you can extend a default ZK widget class
 into your own extended widget class. This class can be assigned from zul
 using the `xmlns:w="client"` namespace, and the
-`w:use="custom.MyCustomClass"` [attribute on the target component]({{site.baseurl}}/zk_client_side_ref/widget_customization#Specify_Your_Own_Widget_Class),
+`w:use="custom.MyCustomClass"` [attribute on the target component]({{site.baseurl}}/zk_client_side_ref/widget_customization#specify-your-own-widget-class),
 or using [component.setWidgetClass(...)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/AbstractComponent.html#setWidgetClass(java.lang.String)) from Java.
 
 ```javascript
@@ -87,10 +87,10 @@ please refer to [zk.Widget](https://www.zkoss.org/javadoc/latest/jsdoc/classes/z
 ## Droppable Visual Feedback
 
 When you drag a listitem to a droppable component, it shows a plus icon:
-![Is droppable](images/is-droppable.png)
+![Is droppable](images/Is-droppable.png)
 
 If drag it to a non-droppable component, it shows a ban icon:
-![Not droppable](images/not-droppable.png)
+![Not droppable](images/Not-droppable.png)
 
 But other components don't provide this visual feedback by default, you
 need to override a Widget's `getDragMessage_()` and return a text, see

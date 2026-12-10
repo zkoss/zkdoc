@@ -7,7 +7,7 @@ description: "Rangeslider: A rangeslider component represents a slider with a st
 - **Java API:** [org.zkoss.zkex.zul.Rangeslider](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zkex/zul/Rangeslider.html)
 - **JavaScript API:** [zkex.slider.Rangeslider](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zkex.slider.Rangeslider.html)
 
-{% include edition-availability.html edition="ee" %}
+{% include edition-availability.html edition="pe" %}
 {% include supported-since.html version="9.0.0" %}
 
 # Employment/Purpose
@@ -60,8 +60,8 @@ Set `orient="vertical"` to embed the rangeslider alongside a chart axis or timel
 
 # Accessibility
 
-{% include supported-since.html version="9.5.0" %} <!--REQUIRED ZK EDITION: PE -->
-{% include edition-availability.html edition="pe" %}
+{% include supported-since.html version="9.5.0" %} <!--REQUIRED ZK EDITION: EE -->
+{% include edition-availability.html edition="ee" %}
 
 ## Keyboard Support
 
@@ -71,6 +71,17 @@ Set `orient="vertical"` to embed the rangeslider alongside a chart axis or timel
 | ArrowLeft / ArrowRight | Move the slider button. |
 | Home / End | Move the slider button to the minimum/maximum. |
 | PageUp / PageDown | Move the slider button in the large step. |
+
+## Close a Slider Button Tooltip with Escape
+
+{% include supported-since.html version="11.0.0" %}
+
+When the pointer is over a slider button, a tooltip shows its value.
+Press Escape to hide it without moving the pointer or the focus (WCAG 1.4.13
+Content on Hover or Focus). It shows again when the pointer leaves the
+slider button and comes back. The pointer can also move onto the tooltip
+without it disappearing. With [tooltipVisible](#tooltipvisible) set, the
+tooltips always show, and Escape doesn't hide them.
 
 ## ARIA Attributes
 
@@ -107,6 +118,28 @@ Sets the marks information map for displaying value marks. In this map,
 the key represents the number value of slider, and the value represents
 the displayed scale text.
 
+The attribute accepts only a `Map<Integer, String>`, so assign it with an
+EL expression or data binding. A literal string such as
+`marks="10:10%, 20:20%"` is not converted and causes a
+`ClassCastException`.
+
+```xml
+<rangeslider marks="@init(vm.marks)" startValue="20" endValue="80"/>
+```
+
+```java
+// in the ViewModel
+public Map<Integer, String> getMarks() {
+    Map<Integer, String> marks = new LinkedHashMap<>();
+    marks.put(10, "10%");
+    marks.put(50, "50%");
+    marks.put(90, "90%");
+    return marks;
+}
+```
+
+`marks` and a positive `markScale` cannot be used at the same time.
+
 ## MarkScale
 
 {% include DefaultValue.md value="20" %}
@@ -116,10 +149,12 @@ Sets the marks information for displaying value marks.
 By default, the value marks will be displayed every 20 starting from the
 minimum value. (if min is 0, then it displays "0 20 40 ...")
 
-If the MarkScale is 0 and there is no Map information in Marks (see
-above), the marks will be empty.
+Setting `markScale="0"` does not hide the marks: a value of 0 is not sent
+to the browser, so the marks are still displayed every 20.
 
-![Rangeslider No Marks](/zk_component_ref/images/ZKComRef_RangesliderNoMarks.png)
+```xml
+<rangeslider markScale="25"/> <!-- displays 0 25 50 75 100 -->
+```
 
 ## Max
 
@@ -177,7 +212,7 @@ always be visible.
 |---|---|---|
 | onRangeValueChange | [RangeValueChangeEvent](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zkex/zul/event/RangeValueChangeEvent.html) | Denotes the range value of a component has been changed by the user. |
 
-- Inherited Supported Events: [ XulElement]({{site.baseurl}}/zk_component_ref/xulelement#Supported_Events)
+- Inherited Supported Events: [ XulElement]({{site.baseurl}}/zk_component_ref/xulelement#supported-events)
 
 # Supported Children
 

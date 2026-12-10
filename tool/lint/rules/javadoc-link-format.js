@@ -1,4 +1,4 @@
-// ZK004 — javadoc-link-format
+// ZK009 — javadoc-link-format
 // Flags malformed zkoss.org API-doc link destinations. Every check here fails
 // *silently in a browser*: the page still returns 200, so the link looks fine
 // and only the jump to the member is lost. That is how ~350 of these survived
@@ -94,7 +94,7 @@ function check(lines) {
                 issues.push({
                     lineNumber: i + 1,
                     column: start + 1,
-                    message: `ZK004: ${problem}`,
+                    message: `ZK009: ${problem}`,
                     rule: 'javadoc-link-format',
                 });
             }

@@ -382,7 +382,7 @@ These methods can be used as follows:
 
 This feature is similar to the Bean Validator, as it integrates JavaBean
 Validation and validates a bean's all saving properties. For the
-configuration and JavaBean usage, please refer to [Prepare_to_Use_JSR_303](/zk_mvvm_ref/data_binding/validator#prepare-to-use-jsr-303)
+configuration and JavaBean usage, please refer to [Prepare_to_Use_JSR_303](/zk_mvvm_ref/data_binding/validator#preparing-to-use-jsr-303)
 
 ## Usage
 
@@ -453,7 +453,7 @@ then it is possible to use them by the validator name.
 ```
 
 for more information please consult the [developer's
-reference](/zk_mvvm_ref/data_binding/validator#register-application-level-validators).
+reference](/zk_mvvm_ref/data_binding/validator#registering-application-level-validators).
 
 # Access multiple validators
 
@@ -487,13 +487,13 @@ syntax`@bind(vmsgs.texts)` and get messages of a self-defined key with
 syntax `@bind(vmsgs.texts['a_self_defined_key'])`.
 
 For more information on validators please refer to the [developer's
-reference](/zk_mvvm_ref/data_binding/validator#display-multiple-messages).
+reference](/zk_mvvm_ref/data_binding/validator#displaying-multiple-messages).
 
 # Download & other resources
 
-- [Download ZK 6 here](http://www.zkoss.org/download/zk)
+- [Download ZK 6 here](http://www.zkoss.org/download/zk){:target="_blank"}
 - [Take a look at ZK 6's release notes
   here](http://www.zkoss.org/product/zk/releasenote/6.0.0)
 - View the
-  [ZK 6: Upgrade Notes](https://www.zkoss.org/wiki/Small_Talks/2011/November/ZK_6:_Upgrade_Notes)
+  [ZK 6: Upgrade Notes](https://www.zkoss.org/wiki/Small_Talks/2011/November/ZK_6:_Upgrade_Notes){:target="_blank"}
 

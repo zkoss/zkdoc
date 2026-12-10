@@ -73,7 +73,7 @@ can use it directly as follows.
 ...
 ```
 
-Please refer to [Button: Upload]({{site.baseurl}}/zk_component_ref/button#Upload)
+Please refer to [Button: Upload]({{site.baseurl}}/zk_component_ref/button#upload)
 for details.
 
 # Invoke the Static Method: get
@@ -298,10 +298,10 @@ Fileupload.setTemplate("~./WEB-INF/zul/myupload.zul");
 
 # Supported Events
 
-- Inherited Supported Events: [ Button]({{site.baseurl}}/zk_component_ref/button#Supported_Events)
+- Inherited Supported Events: [ Button]({{site.baseurl}}/zk_component_ref/button#supported-events)
 
 # Supported Children
 
 `*NONE`
 
-[^1]: Prior to 5.0, it is default to enabled. Refer to [ ZK Configuration Reference: disable-event-thread]({{site.baseurl}}/zk_config_ref/the_system_config_element#The_disable-event-thread_Element).
+[^1]: Prior to 5.0, it is default to enabled. Refer to [ ZK Configuration Reference: disable-event-thread]({{site.baseurl}}/zk_config_ref/the_disable_event_thread_element).

@@ -1,0 +1,8 @@
+---
+layout: null
+title: "ZK MVVM Reference"
+permalink: /zk_mvvm_ref/llms.txt
+sitemap: false
+llms_nav: zk_mvvm_ref
+---
+{% include llms/book.txt %}

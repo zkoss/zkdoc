@@ -53,7 +53,7 @@ the URL.
 
 If you press the BACK button, you will see as follows.
 
-![Add Bookmarks to Browser's History](/zk_dev_ref/images/1000000000000284000000226A7DEE65.png)
+![Add Bookmarks to Browser's History](/zk_dev_ref/images/1000000000000284000000226a7dee65.png)
 
 ## Listen to onBookmarkChange and Change the State Accordingly
 
@@ -165,7 +165,7 @@ The `onURIChange` event is sent as an instance of
 
 Notice that the `onURIChange` event is sent only if the iframe contains
 another ZK page. If it contains a non-ZK page, you have to handle it
-manually. Please refer to [ZK Component Reference: iframe]({{site.baseurl}}/zk_component_ref/iframe#Integrate_with_Other_Technologies)
+manually. Please refer to [ZK Component Reference: iframe]({{site.baseurl}}/zk_component_ref/iframe#integrate-with-other-technologies)
 for more information.
 
 [^1]: Each bookmark is an arbitrary string added to the browser's

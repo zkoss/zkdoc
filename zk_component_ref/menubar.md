@@ -99,8 +99,8 @@ When the menubar width is constrained and there are many top-level menus, enable
 
 # Accessibility
 
-{% include supported-since.html version="9.5.0" %} <!--REQUIRED ZK EDITION: PE -->
-{% include edition-availability.html edition="pe" %}
+{% include supported-since.html version="9.5.0" %} <!--REQUIRED ZK EDITION: EE -->
+{% include edition-availability.html edition="ee" %}
 
 ## Keyboard Support
 
@@ -176,7 +176,7 @@ Sets the orientation of the menubar. Accepted values:
 The code below demonstrates how easy it is to make the Menubar
 scrollable!
 
-![Scrollable Menu](/zk_component_ref/images/scrollableMenu.gif)
+![Scrollable Menu](/zk_component_ref/images/ScrollableMenu.gif)
 
 ```xml
 <menubar width="200px" scrollable="true">
@@ -186,7 +186,7 @@ scrollable!
 
 # Supported Events
 
-No own events — see [Inherited Supported Events]({{site.baseurl}}/zk_component_ref/xulelement#Supported_Events)
+No own events — see [Inherited Supported Events]({{site.baseurl}}/zk_component_ref/xulelement#supported-events)
 
 # Supported Children
 

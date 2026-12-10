@@ -1,3 +1,8 @@
+---
+title: "Enhancing Security with Strict-Dynamic"
+redirect_from:
+  - /zk_dev_ref/security_tips/securing_zk_without_unsafe_eval_and_unsafe_inline_csp
+---
 # General considerations
 
 ## 'unsafe-eval' and 'unsafe-inline' script sources
@@ -199,6 +204,23 @@ documents returned by the ZK layout servlet.
     <filter>
         <filter-name>zkCspFilter</filter-name>
         <filter-class>org.zkoss.support.zkdemo_csp_filter.ZkCspFilterStrictDynamic</filter-class>
+<!--        optional init-param to choose the digest algorithm, default SHA-1 -->
+<!--        <init-param> -->
+<!--            <param-name>digest-algorithm</param-name> -->
+<!--            <param-value>SHA-256</param-value> -->
+<!--        </init-param> -->
+
+<!--        optional init-param to write a different CSP header, use %s as placeholder for the nonce value. -->
+<!--        <init-param> -->
+<!--            <param-name>csp-header</param-name> -->
+<!--            <param-value>script-src 'strict-dynamic' 'nonce-%s' 'unsafe-inline' 'unsafe-eval';object-src 'none';base-uri 'none';</param-value> -->
+<!--        </init-param> -->
+
+<!--        optional init-param to compress the resulting response after adding CSP content -->
+<!--        <init-param> -->
+<!--            <param-name>compress</param-name> -->
+<!--            <param-value>false</param-value> -->
+<!--        </init-param> -->
     </filter>
     <filter-mapping>
         <filter-name>zkCspFilter</filter-name>
@@ -214,9 +236,9 @@ As a result, the page response should contain both a CSP header
 including our nonce, as well as a nonce on all script elements generated
 by the ZK page.
 
-![Cspheader](/zk_dev_ref/images/Cspheader.png)
+![Cspheader](/zk_dev_ref/images/cspheader.png)
 
-![Cspnonce](/zk_dev_ref/images/Cspnonce.png)
+![Cspnonce](/zk_dev_ref/images/cspnonce.png)
 
 ## Notes
 

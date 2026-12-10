@@ -57,8 +57,8 @@ to represent the popup window as a search dialog.
 
 # Accessibility
 
-{% include supported-since.html version="9.5.0" %} <!--REQUIRED ZK EDITION: PE -->
-{% include edition-availability.html edition="pe" %}
+{% include supported-since.html version="9.5.0" %} <!--REQUIRED ZK EDITION: EE -->
+{% include edition-availability.html edition="ee" %}
 
 ## Keyboard Support
 
@@ -271,7 +271,7 @@ Sets the width of the bandpopup dropdown. Accepts any valid CSS length value (e.
 |---|---|---|
 | `onOpen` | [org.zkoss.zk.ui.event.OpenEvent](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/event/OpenEvent.html) | Denotes user has opened or closed a component. Note: unlike onClose, this event is only a notification. The client sends this event after opening or closing the component. |
 
-- Inherited Supported Events: [ Textbox]({{site.baseurl}}/zk_component_ref/textbox#Supported_Events)
+- Inherited Supported Events: [ Textbox]({{site.baseurl}}/zk_component_ref/textbox#supported-events)
 
 # Supported Molds
 
@@ -280,8 +280,10 @@ zul.jar.
 
 | Name | Snapshot |
 |---|---|
-| default | ![Bandbox mold default](/zk_component_ref/images/bandbox_mold_default.png) |
-| rounded | ![Bandbox mold rounded](/zk_component_ref/images/bandbox_mold_rounded.png) {% include supported-since.html version="5.0.0" %} |
+| default | ![Bandbox mold default](/zk_component_ref/images/Bandbox_mold_default.png) |
+| rounded | ![Bandbox mold rounded](/zk_component_ref/images/Bandbox_mold_rounded.png) {% include supported-since.html version="5.0.0" %} |
+
+These snapshots were taken with ZK 6.5 or earlier, when the rounded mold had its own look. Since ZK 7.0.0, the rounded mold renders exactly like the default mold.
 
 # Supported Children
 

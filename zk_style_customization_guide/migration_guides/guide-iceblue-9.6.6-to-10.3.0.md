@@ -7,7 +7,7 @@ Bringing an iceblue theme from ZK 9.6.6 up to ZK 10.3.0. This is the most **arch
 3. A **Maven layout move** — `src/archive/...` → `src/main/resources/...`, `src/org/...` → `src/main/java/...`.
 4. **Java 11** as the minimum compile target.
 
-If you're starting from ZK 8 or breeze, run the earlier guides first  [guide: Breeze 8.x to 9.X]({{site.baseurl}}/ zk_style_customization_guide/migration_guides/guide-breeze-8.x-to-9.6.6), then  [guide: Breeze to iceblue 9.6.6]({{site.baseurl}}/zk_style_customization_guide/migration_guides/guide-breeze-to-iceblue-9.6.6).
+If you're starting from ZK 8 or breeze, run the earlier guides first  [guide: Breeze 8.x to 9.X]({{site.baseurl}}/zk_style_customization_guide/migration_guides/guide-breeze-8.x-to-9.6.6), then  [guide: Breeze to iceblue 9.6.6]({{site.baseurl}}/zk_style_customization_guide/migration_guides/guide-breeze-to-iceblue-9.6.6).
 
 ---
 

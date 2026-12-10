@@ -7,8 +7,8 @@ description: "GoldenPanel is the only child type of GoldenLayout. It allows you 
 - **Java API:** [org.zkoss.zkmax.zul.GoldenPanel](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zkmax/zul/GoldenPanel.html)
 - **JavaScript API:** [zkmax.goldenlayout.GoldenPanel](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zkmax.goldenlayout.GoldenPanel.html)
 
-<!--REQUIRED ZK EDITION: PE -->
-{% include edition-availability.html edition="pe" %}
+<!--REQUIRED ZK EDITION: EE -->
+{% include edition-availability.html edition="ee" %}
 
 {% include supported-since.html version="8.6.0" %}
 
@@ -116,7 +116,7 @@ If `false`, the close button does not appear, preventing users from closing the 
 | `onMinimize` | [org.zkoss.zk.ui.event.Event](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/event/Event.html) | Denotes user has minimized this GoldenPanel. |
 | `onAreaRename` | [org.zkoss.zk.ui.event.Event](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/event/Event.html) | Denotes the area identifier of this GoldenPanel has been renamed on the client side, typically after the panel is repositioned by a drag-and-drop operation. The server-side `area` property is updated automatically. |
 
-- Inherited Supported Events: [ XulElement]({{site.baseurl}}/zk_component_ref/xulelement#Supported_Events)
+- Inherited Supported Events: [ XulElement]({{site.baseurl}}/zk_component_ref/xulelement#supported-events)
 
 # Supported Children
 

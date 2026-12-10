@@ -43,7 +43,7 @@ public class FooComposer extends SelectorComposer<Window> {
 
 There are two approaches to register a variable resolver: the
 [org.zkoss.zk.ui.select.annotation.VariableResolver](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/select/annotation/VariableResolver.html)
-annotation or [the variable-resolver directive](/zuml_ref/variable_resolver).
+annotation or [the variable-resolver directive](/zuml_ref/processing_instructions/variable_resolver).
 Here is the example of registering variable resolvers with annotations.
 
 ```java

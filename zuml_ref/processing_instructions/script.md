@@ -1,3 +1,8 @@
+---
+title: "script"
+redirect_from:
+  - /zuml_ref/script
+---
 {% include supported-since.html version="3.6.2" %}
 
 **Syntax:**

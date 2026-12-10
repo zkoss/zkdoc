@@ -47,7 +47,7 @@ If you need a splitter, please use [ splitlayout](/zk_component_ref/splitlayout)
 
 # Properties
 
-- **Inherited** Properties: [ Box]({{site.baseurl}}/zk_component_ref/box#Properties)
+- **Inherited** Properties: [ Box]({{site.baseurl}}/zk_component_ref/box#properties)
 
 ## Align and Pack
 
@@ -126,7 +126,7 @@ You will see the Box width exceed 200px. Also check the
 
 # Supported Events
 
-- Inherited Supported Events: [ Box]({{site.baseurl}}/zk_component_ref/box#Supported_Events)
+- Inherited Supported Events: [ Box]({{site.baseurl}}/zk_component_ref/box#supported-events)
 
 # Supported Children
 

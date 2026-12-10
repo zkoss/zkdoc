@@ -26,7 +26,7 @@ If it is set to `true`, it is redirected as soon as timeout, no matter
 the user takes any action.
 
 Notice that this setting is applied only to the specified device
-([\<device-type\>](#The_device-type_Element)), so remember to
+([\<device-type\>](/zk_config_ref/the_device_type_element)), so remember to
 specify the correct device. For example,
 
 ```xml
@@ -43,7 +43,7 @@ for more information.
 ### Page-level Automatic Timeout
 
 If you want to specify whether or not to automatically timeout for
-particular pages, you can use [ the page directive](/zuml_ref/page#automaticTimeout).
+particular pages, you can use [ the page directive](/zuml_ref/processing_instructions/page#automatictimeout).
 
 Moreover, it is better to turn off the automatic timeout for the timeout
 page you want to redirect to (if the page is a ZUML page). For example,

@@ -1,0 +1,41 @@
+{%- comment -%}
+Body of a per-book llms.txt (https://llmstxt.org/).
+The calling page sets `title` and `llms_nav` (a key of _data/navigation.yml).
+Its `description` comes from the book's scope in _config.yml defaults.
+Childless top-level navigation entries are grouped under "Pages";
+each top-level entry with children becomes its own H2 section.
+`llms_map` is a one-pass lookup string of "|@<url>@|<description>" entries for
+this book's pages, so each link does not scan site.pages again.
+{%- endcomment -%}
+{%- assign llms_origin = site.url | default: 'https://docs.zkoss.org' -%}
+{%- assign llms_nav = site.data.navigation[page.llms_nav] -%}
+{%- assign llms_desc = page.description | strip_newlines | strip -%}
+{%- assign llms_prefix = page.llms_nav | append: '/' -%}
+{%- capture llms_map -%}
+{%- for llms_p in site.pages -%}
+{%- if llms_p.description and llms_p.path contains llms_prefix -%}
+|@{{ llms_p.url | remove: '.html' }}@|{{ llms_p.description | strip_newlines }}
+{%- endif -%}
+{%- endfor -%}
+|@
+{%- endcapture -%}
+# {{ page.title }}
+
+> {{ llms_desc }}
+
+This file lists the pages of the {{ page.title }} in the order of its navigation menu. For the other ZK books, see [ZK Documentation]({{ llms_origin }}/llms.txt).
+{%- assign llms_flat = llms_nav | where_exp: "i", "i.children == nil" -%}
+{%- if llms_flat.size > 0 %}
+
+## Pages
+{%- for llms_top in llms_flat -%}
+{%- include llms/nav-item.txt item=llms_top -%}
+{%- endfor -%}
+{%- endif -%}
+{%- for llms_top in llms_nav -%}
+{%- if llms_top.children %}
+
+## {{ llms_top.title }}
+{%- include llms/nav-item.txt item=llms_top -%}
+{%- endif -%}
+{%- endfor %}

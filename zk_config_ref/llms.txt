@@ -1,0 +1,8 @@
+---
+layout: null
+title: "ZK Configuration Reference"
+permalink: /zk_config_ref/llms.txt
+sitemap: false
+llms_nav: zk_config_ref
+---
+{% include llms/book.txt %}

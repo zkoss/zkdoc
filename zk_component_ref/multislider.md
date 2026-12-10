@@ -9,8 +9,8 @@ description: "Multislider: A multislider component represents a slider with mult
 - **JavaScript API:**
   [Multislider](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zkmax.slider.Multislider.html)
 
-<!--REQUIRED ZK EDITION: PE -->
-{% include edition-availability.html edition="pe" %} {% include supported-since.html version="9.0.0" %}
+<!--REQUIRED ZK EDITION: EE -->
+{% include edition-availability.html edition="ee" %} {% include supported-since.html version="9.0.0" %}
 
 # Employment/Purpose
 
@@ -46,8 +46,8 @@ property.
 
 # Accessibility
 
-{% include supported-since.html version="9.5.0" %} <!--REQUIRED ZK EDITION: PE -->
-{% include edition-availability.html edition="pe" %}
+{% include supported-since.html version="9.5.0" %} <!--REQUIRED ZK EDITION: EE -->
+{% include edition-availability.html edition="ee" %}
 
 ## Keyboard Support
 
@@ -57,6 +57,16 @@ property.
 | ArrowLeft / ArrowRight | Move the slider button. |
 | Home / End | Move the slider button to the minimum/maximum. |
 | PageUp / PageDown | Move the slider button in the large step. |
+
+## Close a Slider Button Tooltip with Escape
+
+{% include supported-since.html version="11.0.0" %}
+
+When the pointer is over a slider button, a tooltip shows its value.
+Press Escape to hide it without moving the pointer or the focus (WCAG 1.4.13
+Content on Hover or Focus). It shows again when the pointer leaves the
+slider button and comes back. The pointer can also move onto the tooltip
+without it disappearing.
 
 ## ARIA Attributes
 
@@ -99,7 +109,7 @@ min property.
 
 # Supported Events
 
-- Inherited Supported Events: [ Rangeslider]({{site.baseurl}}/zk_component_ref/rangeslider#Supported_Events)
+- Inherited Supported Events: [ Rangeslider]({{site.baseurl}}/zk_component_ref/rangeslider#supported-events)
 
 # Supported Children
 

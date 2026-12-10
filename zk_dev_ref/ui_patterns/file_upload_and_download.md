@@ -80,7 +80,7 @@ server to a local folder. For example,
 <button label="Download a file" onClick='Filedownload.save("~./zklogo.png", null);'/>
 ```
 
-![File Download](/zk_dev_ref/images/10000000000002AF000001BB582C2DD7.png)
+![File Download](/zk_dev_ref/images/10000000000002af000001bb582c2dd7.png)
 
 The file could be a static resource, an input stream, a file, a URL and
 others. Please refer to [ZK Component Reference]({{site.baseurl}}/zk_component_ref/filedownload)
@@ -90,7 +90,7 @@ and [org.zkoss.zul.Filedownload](https://www.zkoss.org/javadoc/latest/zk/org/zko
 
 Clicking a file download link terminates client engine to work, please
 refer to
-[{{site.baseurl}}/zk_component_ref/a#File_Download_Link]({{site.baseurl}}/zk_component_ref/a#File_Download_Link)
+[{{site.baseurl}}/zk_component_ref/a#file-download-via-download-attribute]({{site.baseurl}}/zk_component_ref/a#file-download-via-download-attribute)
 for correct usages.
 
 [^1]: If you enabled the use of event threads, you could use

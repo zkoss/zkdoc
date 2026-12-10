@@ -3,6 +3,11 @@ title: "The resend-delay Element"
 description: "The resend-delay Element: It specifies the time, in milliseconds, to wait before resending the AU requests to the server."
 ---
 
+**Removed**: ZK 6.0.0 removed this element, and setting it has no effect. The
+last version that read it is the ZK 5.0 line (ZK 5.0.4 still applied it, as the
+version table below shows). To configure the retry of timed-out AU requests
+since ZK 6.5.2, use [auto-resend-timeout](/zk_config_ref/the_auto_resend_timeout_element).
+
 **Syntax:**
 
 ```xml

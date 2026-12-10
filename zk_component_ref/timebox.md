@@ -30,8 +30,8 @@ An edit box for holding a time value. By default it works with a `java.util.Date
 
 # Accessibility
 
-{% include supported-since.html version="9.5.0" %} <!--REQUIRED ZK EDITION: PE -->
-{% include edition-availability.html edition="pe" %}
+{% include supported-since.html version="9.5.0" %} <!--REQUIRED ZK EDITION: EE -->
+{% include edition-availability.html edition="ee" %}
 
 ## Keyboard Support
 
@@ -137,7 +137,7 @@ convert the specified text well.
 
 # Supported Events
 
-- Inherited Supported Events: [ FormatInputElement]({{site.baseurl}}/zk_component_ref/formatinputelement#Supported_Events)
+- Inherited Supported Events: [ FormatInputElement]({{site.baseurl}}/zk_component_ref/formatinputelement#supported-events)
 
 # Supported Molds
 
@@ -154,16 +154,18 @@ zul.jar.
   <tbody>
     <tr>
       <td>default</td>
-      <td><img src="/zk_component_ref/images/timebox_mold_default.png"/></td>
+      <td><img src="/zk_component_ref/images/Timebox_mold_default.png"/></td>
     </tr>
     <tr>
       <td>rounded</td>
       <td> {% include supported-since.html version="5.0.0" %}
-        <img src="/zk_component_ref/images/timebox_mold_rounded.png" alt="rounded mold"/>
+        <img src="/zk_component_ref/images/Timebox_mold_rounded.png" alt="rounded mold"/>
     </td>
     </tr>
   </tbody>
 </table>
+
+These snapshots were taken with ZK 6.5 or earlier, when the rounded mold had its own look. Since ZK 7.0.0, the rounded mold renders exactly like the default mold.
 
 # Supported Children
 

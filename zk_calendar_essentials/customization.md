@@ -3,7 +3,7 @@
 If there is not enough space to show events in one day, the Calendar
 will show a "more items" link:
 
-![More Event Link](/zk_calendar_essentials/images/moreEventLink.png)
+![More Event Link](/zk_calendar_essentials/images/MoreEventLink.png)
 
 The default text is from a javascript object.
 
@@ -25,7 +25,7 @@ zk.afterLoad('calendar', function() {
 });//zk.afterLoad
 ```
 
-Then load the script with [ land-addon.xml]({{site.baseurl}}/zk_dev_ref/internationalization/warning_and_error_messages#Defined_in_a_JS_File)
+Then load the script with [ land-addon.xml]({{site.baseurl}}/zk_dev_ref/internationalization/warning_and_error_messages#defined-in-a-js-file)
 
 # Date Format in Captions
 

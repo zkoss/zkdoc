@@ -7,7 +7,8 @@ description: "Step: A step is used for displaying user navigation, it should be 
 - **Java API:** [org.zkoss.zkmax.zul.Step](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zkmax/zul/Step.html)
 - **JavaScript API:** [zkmax.wgt.Step](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zkmax.wgt.Step.html)
 
-{% include edition-availability.html edition="pe" %}
+<!--REQUIRED ZK EDITION: EE -->
+{% include edition-availability.html edition="ee" %}
 {% include supported-since.html version="9.0.0" %}
 
 # Employment/Purpose
@@ -93,7 +94,7 @@ Set the icon CSS class to apply a custom icon.
 If you set this property, it will override the complete and error icons
 accordingly.
 
-[center ](File:Step-iconsclass.png)
+[center ](/zk_component_ref/images/Step-iconsclass.png)
 
 ```xml
     <stepbar width="800px">
@@ -104,7 +105,7 @@ accordingly.
 ```
 
 Please read
-[{{site.baseurl}}/zk_component_ref/labelimageelement#IconSclass]({{site.baseurl}}/zk_component_ref/labelimageelement#IconSclass)
+[{{site.baseurl}}/zk_component_ref/labelimageelement#IconSclass]({{site.baseurl}}/zk_component_ref/labelimageelement#iconsclass)
 to know more available build-in icons.
 
 ## Title
@@ -115,7 +116,7 @@ Set the title (label) of each step. (Default: empty)
 
 | Name | Event Type | Description |
 |------|------------|-------------|
-| (Inherited) | [XulElement]({{site.baseurl}}/zk_component_ref/xulelement#Supported_Events) | See parent component for supported events |
+| (Inherited) | [XulElement]({{site.baseurl}}/zk_component_ref/xulelement#supported-events) | See parent component for supported events |
 
 # Supported Children
 

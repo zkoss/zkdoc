@@ -9,7 +9,7 @@ Steps to use this feature:
 2.  Bind a parent component's **children** attribute with`@init` or`@load` to the ViewModel's property
 3.  Use ` <template> ` to enclose child components and set its **name** attribute to **children**. Because children binding chooses the default template with name **children**.
 
-[1]: It must be a ` List ` object under CE edition.
+\[1\]: It must be a ` List ` object under CE edition.
 
 #### Basic usage example
 

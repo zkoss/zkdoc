@@ -6,8 +6,8 @@ description: "Camera: The Camera component is used to record videos and take sna
 - **Java API:** [org.zkoss.zkmax.zul.Camera](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zkmax/zul/Camera.html)
 - **JavaScript API:** [zkmax.med.Camera](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zkmax.med.Camera.html)
 
-<!--REQUIRED ZK EDITION: PE -->
-{% include edition-availability.html edition="pe" %} {% include supported-since.html version="8.6.0" %}
+<!--REQUIRED ZK EDITION: EE -->
+{% include edition-availability.html edition="ee" %} {% include supported-since.html version="8.6.0" %}
 
 # Employment/Purpose
 
@@ -128,7 +128,7 @@ For plain JSON-string constraints, prefer the [`constraintsString`](#constraints
 
 ## ConstraintsString
 
-{% include supported-since.html version="8.6.0" %} The value is passed as
+The value is passed as
 [MediaTrackConstraints](https://developer.mozilla.org/en-US/docs/Web/API/MediaTrackConstraints)
 which is used to describe a camera's capabilities.
 
@@ -317,7 +317,7 @@ css classes like the following:
 | `onStateChange` | [org.zkoss.zkmax.zul.event.StateChangeEvent](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zkmax/zul/event/StateChangeEvent.html) | Notifies when invoking start(), stop(), pause() or resume(). |
 | `onCameraUnavailable` | [org.zkoss.zk.ui.event.DOMExceptionEvent](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/event/DOMExceptionEvent.html) | Notifies if camera is unavailable after requesting media devices from user. |
 
-- Inherited Supported Events: [ XulElement]({{site.baseurl}}/zk_component_ref/xulelement#Supported_Events)
+- Inherited Supported Events: [ XulElement]({{site.baseurl}}/zk_component_ref/xulelement#supported-events)
 
 # Supported Children
 

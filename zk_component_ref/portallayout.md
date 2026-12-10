@@ -7,8 +7,8 @@ description: "Portallayout: A portallayout lays out a container which can have m
 - **Java API:** [org.zkoss.zkmax.zul.Portallayout](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zkmax/zul/Portallayout.html)
 - **JavaScript API:** [zkmax.layout.Portallayout](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zkmax.layout.Portallayout.html)
 
-<!--REQUIRED ZK EDITION: PE -->
-{% include edition-availability.html edition="pe" %}
+<!--REQUIRED ZK EDITION: EE -->
+{% include edition-availability.html edition="ee" %}
 
 # Employment/Purpose
 
@@ -31,7 +31,7 @@ depend on the browser, and not as expected.
 
 # Example
 
-![Portallayout](/zk_component_ref/images/zkcomref_portallayout.gif)
+![Portallayout](/zk_component_ref/images/Zkcomref_portallayout.gif)
 
 ```xml
     <portallayout height="100%">
@@ -64,19 +64,40 @@ inside a Portallayout. You can disable this by `draggable="false"`.
 
 # Accessibility
 
-{% include supported-since.html version="9.5.0" %} <!--REQUIRED ZK EDITION: PE -->
-{% include edition-availability.html edition="pe" %}
+{% include supported-since.html version="9.5.0" %} <!--REQUIRED ZK EDITION: EE -->
+{% include edition-availability.html edition="ee" %}
+
+## Move a Panel Without Dragging
+
+Users can move a panel through a popup instead of dragging it. Press
+Spacebar while the panel has the focus, or click its title bar
+{% include supported-since.html version="11.0.0" %} (WCAG 2.5.7 Dragging
+Movements). The popup lists the columns the panel can be moved to, that is,
+the Portalchildren of the Portallayout. Choose a target column to move the
+panel to it.
+
+{% include supported-since.html version="11.0.0" %} If the target column
+already holds panels, a second list asks where in that column the panel
+goes: **Move to top** or **Move to bottom**. The panel moves once users
+choose one. The panel's own column is listed too when it holds other panels,
+with **Move up** and **Move down** as well. Only the moves that change the
+panel's place are listed. In a horizontal Portallayout, the popup lists
+rows, and the positions are **Move to start**, **Move to end**,
+**Move left** and **Move right**.
 
 ## Keyboard Support
 
-To move the Panel from a Portalchildren to another with a keyboard:
-
 | Key | Description |
 |---|---|
-| Spacebar | When the target Panel is focused, press spacebar will open a popup list with optional Portalchildren. |
-| ArrowUp / ArrowDown | When the popup is opened, move the current selection in the popup list. |
-| Enter | When the popup is opened, select the target Portalchildren. The target Panel will move to the target Portalchildren then close the popup list. |
-| Esc | When the popup is opened, close the popup list. |
+| Spacebar | When a panel has the focus, open the move popup. |
+| ArrowUp / ArrowDown | Move through the columns, or through the positions of a column. |
+| ArrowRight | On a column, show its positions. |
+| ArrowLeft | On a position, go back to the columns. |
+| Enter | On a column, show its positions, or move the panel there if the column is empty. On a position, move the panel there. |
+| Esc | On a position, go back to the columns. Otherwise, close the popup. |
+| Tab | Close the popup. |
+
+When the popup closes, the focus returns to the panel.
 
 {% include ZKComponentReferenceAccessibilityNamingReference.md %}
 
@@ -158,7 +179,7 @@ Returns or places a specific `Panel` at a given column and row position within t
 |---|---|---|
 | `onPortalDrop` | [org.zkoss.zkmax.ui.event.PortalDropEvent](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zkmax/ui/event/PortalDropEvent.html) | Represents an event after a portal is dropped and before a portal is moved. {% include supported-since.html version="9.5.1" %} |
 
-- Inherited Supported Events: [ XulElement]({{site.baseurl}}/zk_component_ref/xulelement#Supported_Events)
+- Inherited Supported Events: [ XulElement]({{site.baseurl}}/zk_component_ref/xulelement#supported-events)
 
 # Supported Children
 

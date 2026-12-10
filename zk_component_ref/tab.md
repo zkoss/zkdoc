@@ -60,7 +60,7 @@ Use the `value` property to attach a domain object or identifier to each tab. In
 
 The example below demonstrates a `tabbox` with two tabs, each displaying a label and an image. The first tab is not closable, while the second tab is closable with a close button that allows the user to remove it.
 
-![Tab Example](images/ZKComRef_Containers_Tab.png)
+![Tab Example](images/ZKComRef_Containers_Tab.PNG)
 
 ```xml
 <tabbox width="400px">
@@ -126,7 +126,7 @@ Stores an application-defined value on the tab. The value is a generic Java obje
 
 Tabs can have a caption by declaring a child component called `caption`. The example below shows a tab with a search caption containing a textbox component. This feature is available in ZK Enterprise Edition starting from version 6.5.0.
 
-![Tab Caption Example](images/ZKComRef_Containers_Tab_Caption.png)
+![Tab Caption Example](images/ZKComRef_Containers_Tab_Caption.PNG)
 
 ```xml
 <tabbox width="400px">

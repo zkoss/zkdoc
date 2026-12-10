@@ -37,7 +37,7 @@ for a tutorial.
 
 ## Installing ZK Studio
 
-Please follow the [ installation guide]({{site.baseurl}}/zk_studio_essentials/installation#Installation_Guide)
+Please follow the [ installation guide]({{site.baseurl}}/zk_studio_essentials/installation)
 to install ZK Studio.
 
 ## Application Servers

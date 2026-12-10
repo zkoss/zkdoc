@@ -75,8 +75,8 @@ When a toolbar is placed in a constrained width, enable `overflowPopup` so items
 
 # Accessibility
 
-{% include supported-since.html version="9.5.0" %} <!--REQUIRED ZK EDITION: PE -->
-{% include edition-availability.html edition="pe" %}
+{% include supported-since.html version="9.5.0" %} <!--REQUIRED ZK EDITION: EE -->
+{% include edition-availability.html edition="ee" %}
 
 ## Keyboard Support
 
@@ -180,7 +180,7 @@ When `overflowPopup="true"`, you can customize the overflow popup trigger icon b
 
 # Supported Events
 
-- Inherited Supported Events: [XulElement]({{site.baseurl}}/zk_component_ref/xulelement#Supported_Events)
+- Inherited Supported Events: [XulElement]({{site.baseurl}}/zk_component_ref/xulelement#supported-events)
 
 # Supported Molds
 
@@ -190,8 +190,8 @@ footer of a panel.
 
 | Name | Snapshot |
 |---|---|
-| default | ![Toolbar mold default](/zk_component_ref/images/toolbar_mold_default.png) |
-| panel | ![Toolbar mold panel](/zk_component_ref/images/toolbar_mold_panel.png) |
+| default | ![Toolbar mold default](/zk_component_ref/images/Toolbar_mold_default.png) |
+| panel | ![Toolbar mold panel](/zk_component_ref/images/Toolbar_mold_panel.png) |
 
 # Supported Children
 

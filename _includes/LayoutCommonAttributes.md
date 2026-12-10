@@ -35,4 +35,4 @@ of the collapsed region. It opens the region like a drawer overlapping
 on the `<center>`, so it doesn't affect the size of `<center>` which is
 different from opening the region. Require `collapsible="true"`.
 
-![Layout slidable](/zk_component_ref/images/layout_slidable.gif)
+![Layout slidable](/zk_component_ref/images/Layout_slidable.gif)

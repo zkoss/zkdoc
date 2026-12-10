@@ -78,7 +78,7 @@ ${z:setCWRCacheControl()}
 3.  The *zul.lang.wpd* is an I18N message, so you don't need to include
     it.
 4.  In ZK 5.0.4 we introduced a new
-    feature([\#System-wide_Minimizing_the_Number_of_JavaScript_Files](#System-wide_Minimizing_the_Number_of_JavaScript_Files)).
+    feature([\#System-wide_Minimizing_the_Number_of_JavaScript_Files](#system-wide-minimizing-the-number-of-javascript-files)).
     However, since the release of this new feature the packages **zul,
     zul.wgt, and zkmax** will be merged automatically into the ZK
     package, so you don't specify them in the the *zksandbox.js.dsp*
@@ -98,7 +98,7 @@ ${z:setCWRCacheControl()}
 
 If a package is used by all your pages, you could configure it system
 wide by specifying the packages in the language add-on. Please refer to
-[ZK Configuration Reference/zk.xml/The language-config Element]({{site.baseurl}}/zk_config_ref/the_language_config_element)
+[ZK Configuration Reference/zk.xml/The language-config Element]({{site.baseurl}}/zk_config_ref/zkxml/the_language_config_element)
 for how to specify a language add-on.
 
 For example, if the zul.wnd package

@@ -7,7 +7,7 @@ description: "Biglistbox: A component to handle a huge data sets and provides th
 - **Java API:** [org.zkoss.zkmax.zul.Biglistbox](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zkmax/zul/Biglistbox.html)
 - **JavaScript API:** [zkmax.big.Biglistbox](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zkmax.big.Biglistbox.html)
 
-{% include edition-availability.html edition="pe" %}
+{% include edition-availability.html edition="ee" %}
 
 # Employment/Purpose
 
@@ -108,8 +108,8 @@ can use either <i><b>MatrixRenderer</b></i> interface or
 
 # Accessibility
 
-{% include supported-since.html version="9.5.0" %} <!--REQUIRED ZK EDITION: PE -->
-{% include edition-availability.html edition="pe" %}
+{% include supported-since.html version="9.5.0" %} <!--REQUIRED ZK EDITION: EE -->
+{% include edition-availability.html edition="ee" %}
 
 ## Keyboard Support
 
@@ -308,7 +308,7 @@ request from the client. It is used only if live data
 | `onAdjustCols` | [org.zkoss.zk.ui.event.Event](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/event/Event.html) | Fired after the number of visible columns in the viewport is automatically adjusted (e.g. on component resize when `autoCols="true"`). |
 | `onAdjustFrozenCols` | [org.zkoss.zk.ui.event.Event](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/event/Event.html) | Fired after the user drags the frozen column boundary to resize it (when `fixFrozenCols="false"`). |
 
-- Inherited Supported Events: [ XulElement]({{site.baseurl}}/zk_component_ref/xulelement#Supported_Events)
+- Inherited Supported Events: [ XulElement]({{site.baseurl}}/zk_component_ref/xulelement#supported-events)
 
 # Supported Molds
 

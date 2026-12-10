@@ -7,7 +7,8 @@ description: "Cascader is used to select an item from a hierarchical structure o
 - **Java API:** [org.zkoss.zkmax.zul.Cascader](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zkmax/zul/Cascader.html)
 - **JavaScript API:** [zkmax.inp.Cascader](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zkmax.inp.Cascader.html)
 
-{% include edition-availability.html edition="pe" %}
+<!--REQUIRED ZK EDITION: EE -->
+{% include edition-availability.html edition="ee" %}
 {% include supported-since.html version="9.0.0" %}
 
 # Employment/Purpose
@@ -24,7 +25,7 @@ data. It accepts a TreeModel.
 
 # Example
 
-![Cascader basic](/zk_component_ref/images/cascader-basic.png)
+![Cascader basic](/zk_component_ref/images/Cascader-basic.png)
 
 ```xml
     <zscript><![CDATA[
@@ -48,8 +49,8 @@ text. (Default: joining by slashes, i.g. "A/B/C")
 
 # Accessibility
 
-{% include supported-since.html version="9.5.0" %} <!--REQUIRED ZK EDITION: PE -->
-{% include edition-availability.html edition="pe" %}
+{% include supported-since.html version="9.5.0" %} <!--REQUIRED ZK EDITION: EE -->
+{% include edition-availability.html edition="ee" %}
 
 ## Keyboard Support
 
@@ -116,7 +117,7 @@ selected.
 | `onFocus` | [org.zkoss.zk.ui.event.Event](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/event/Event.html) | Fires when the cascader gains input focus. |
 | `onBlur` | [org.zkoss.zk.ui.event.Event](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/event/Event.html) | Fires when the cascader loses input focus. |
 
-- Inherited Supported Events: [ HtmlBasedComponent]({{site.baseurl}}/zk_component_ref/htmlbasedcomponent#Supported_Events)
+- Inherited Supported Events: [ HtmlBasedComponent]({{site.baseurl}}/zk_component_ref/htmlbasedcomponent#supported-events)
 
 # Supported Children
 

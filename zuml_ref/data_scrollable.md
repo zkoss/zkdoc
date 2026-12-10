@@ -11,7 +11,7 @@ attribute), combobox popup, datebox popup, inside the container
 component will also move by scrolling. (For more information, please refer to [zul.ContainerWidget](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zul.ContainerWidget.html) Those popups will disappear
 when you scroll them out of the visible area.
 
-![Errobox scrollable](images/errobox-scrollable.gif)
+![Errobox scrollable](images/Errobox-scrollable.gif)
 
 **Usage example**
 
@@ -69,9 +69,9 @@ When a user swipes on the content of Listbox, Grid, Tree in a tablet
 device, the friendly scrollbar will appear. To disable the friendly
 scrollbar, please use the following setting.
 
-For more information, please refer to [ZK Component Reference Tablet Devices: Listbox]({{site.baseurl}}/zk_component_ref/tablet_devices/listbox#Friendly_Scrolling_Support),
-[ZK Component Reference Tablet Devices: Grid]({{site.baseurl}}/zk_component_ref/tablet_devices/grid#Friendly_Scrolling_Support),
-[ZK Component Reference Tablet Devices: Tree]({{site.baseurl}}/zk_component_ref/tablet_devices/tree#Friendly_Scrolling_Support).
+For more information, please refer to [ZK Component Reference Tablet Devices: Listbox]({{site.baseurl}}/zk_component_ref/tablet_devices/listbox#friendly-scrolling-support),
+[ZK Component Reference Tablet Devices: Grid]({{site.baseurl}}/zk_component_ref/tablet_devices/grid#friendly-scrolling-support),
+[ZK Component Reference Tablet Devices: Tree]({{site.baseurl}}/zk_component_ref/tablet_devices/tree#friendly-scrolling-support).
 
 **tablet only**
 

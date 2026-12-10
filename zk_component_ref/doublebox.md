@@ -77,7 +77,7 @@ Notes:
 
 # Supported Events
 
-- Inherited Supported Events: [ NumberInputElement]({{site.baseurl}}/zk_component_ref/numberinputelement#Supported_Events)
+- Inherited Supported Events: [ NumberInputElement]({{site.baseurl}}/zk_component_ref/numberinputelement#supported-events)
 
 # Supported Molds
 
@@ -87,6 +87,8 @@ Available molds of a component are defined in lang.xml embedded in zul.jar.
 |---|---|
 | default | ![Doublebox mold default](/zk_component_ref/images/Doublebox_mold_default.png) |
 | rounded | ![Doublebox mold rounded](/zk_component_ref/images/Doublebox_mold_rounded.png) |
+
+Since ZK 7.0.0, the rounded mold renders exactly like the default mold. Only ZK 6.5 and earlier drew a distinct rounded look.
 
 # Supported Children
 

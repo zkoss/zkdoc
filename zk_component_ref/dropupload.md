@@ -15,7 +15,7 @@ description: "Dropupload: users can simply drag and drop the file(s) they want t
 users can simply drag and drop the file(s) they want to upload into
 `Dropupload` and the uploading process will start automatically. The
 behaviour and operation of this `Dropupload` component is similar to
-ZK's [**file upload button**]({{site.baseurl}}/zk_component_ref/button#File_Upload)
+ZK's [**file upload button**]({{site.baseurl}}/zk_component_ref/button#file-upload)
 but with better user experience and performance.
 
 ## Common Use Cases
@@ -52,12 +52,12 @@ Another example, it will detect the drag action:
 </zk>
 ```
 
-**Drop area** ![Initial run](/zk_component_ref/images/initial-run.png)
+**Drop area** ![Initial run](/zk_component_ref/images/Initial-run.png)
 
-**File dragged over area** ![Dragged over](/zk_component_ref/images/dragged-over.png)
+**File dragged over area** ![Dragged over](/zk_component_ref/images/Dragged-over.png)
 
 **Image uploaded and displayed**
-![Uploaded image](/zk_component_ref/images/uploaded-image.png)
+![Uploaded image](/zk_component_ref/images/Uploaded-image.png)
 
 # Properties
 
@@ -120,8 +120,6 @@ Controls when the `Dropupload` component and its content are visible relative to
 | `self` | Visible initially; content appears when the user drags files over the component itself. |
 | `<componentId>` | Like `self`, but the trigger area is the component with the given id. |
 
-**Note:** A `Dropupload` with `detection="browser"` cannot coexist on the same page with another `Dropupload` that uses a different `detection` value.
-
 ```xml
 <dropupload detection="none" content="Drop files here" onUpload="doUpload(event)"/>
 ```
@@ -177,7 +175,7 @@ Specifies upload error types that should be silently suppressed (no error messag
 
 ## ViewerClass
 
-Sets the fully-qualified JavaScript class name of a custom file-viewer that handles upload progress display. When not specified, ZK's built-in pop-up progress bar is used. See the [Customized File Viewer](#Customized_File_Viewer) section for the required interface (`$init`, `update`, `destroy`).
+Sets the fully-qualified JavaScript class name of a custom file-viewer that handles upload progress display. When not specified, ZK's built-in pop-up progress bar is used. See the [Customized File Viewer](#customized-file-viewer) section for the required interface (`$init`, `update`, `destroy`).
 
 ```xml
 <dropupload viewerClass="foo.MyFileViewer" content="custom viewer" detection="none"/>
@@ -190,11 +188,11 @@ Sets the fully-qualified JavaScript class name of a custom file-viewer that hand
 | `onUpload` | [org.zkoss.zk.ui.event.UploadEvent](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/event/UploadEvent.html) | This event fires once a user has uploaded a file. |
 | `onMaxFileCountExceed` | [org.zkoss.zk.ui.event.Event](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/event/Event.html) | This event fires when the number of upload files exceeds the `maxFileCount`. |
 
-- Inherited Supported Events: [XulElement]({{site.baseurl}}/zk_component_ref/xulelement#Supported_Events)
+- Inherited Supported Events: [XulElement]({{site.baseurl}}/zk_component_ref/xulelement#supported-events)
 
 # Customized File Viewer
 
-Similar to [**file upload button**]({{site.baseurl}}/zk_component_ref/button#File_Upload),
+Similar to [**file upload button**]({{site.baseurl}}/zk_component_ref/button#file-upload),
 the default file viewer will show the uploading progress via a pop-up
 bar as illustrated below.
 
@@ -245,7 +243,7 @@ In the code snippet above, you can see that there are three functions -
 
 1.  **\$init(uplder, file)**: When the user selects a file from the file
     chooser, this function will be invoked.
-    - *uplder*: [An uploader object](#Uploader)
+    - *uplder*: [An uploader object](#uploader)
     - *file*: The file user uploads. It is a
       [File](http://www.w3.org/TR/FileAPI/) object.
 2.  **update(send, total)**: After the uploading engine receives the
@@ -325,7 +323,7 @@ public void showFileName(org.zkoss.zk.ui.event.UploadEvent event){
 
 # Customize Upload Size Exceeding Message
 
-Please refer to [Customize Upload Size Exceeding Message]({{site.baseurl}}/zk_component_ref/button#Customize_Upload_Size_Exceeding_Message).
+Please refer to [Customize Upload Size Exceeding Message]({{site.baseurl}}/zk_component_ref/button#customize-upload-size-exceeding-message).
 
 # Browser Support
 

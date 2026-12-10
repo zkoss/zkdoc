@@ -110,7 +110,7 @@ time. You might have multiple overlapped windows and each for different
 set of information. If you want to show the information that will appear
 only temporarily (dismissed as soon as a user clicks somewhere else),
 you could use the popup mode as described in the next section, or the
-<a href="ZK_Component_Reference/Essential_Components/Popup"
+<a href="/zk_component_ref/popup"
 class="wikilink" title="Popup">Popup</a> component.
 
 ## Popup
@@ -205,7 +205,7 @@ default, events are processed in the same thread that serves the HTTP
 request (so-called Servlet thread). However, you could configure ZK to
 process events in an individual thread, such that the event listener
 could suspend the execution at any time, and resume later. For how to
-enable the event processing thread, please refer to [The_disable-event-thread_Element](/zk_config_ref/the_system_config_element#The_disable-event-thread_Element) 
+enable the event processing thread, please refer to [The_disable-event-thread_Element](/zk_config_ref/the_disable_event_thread_element) 
 
 > Notice that, for better integration with other frameworks, such as
 > Spring, it is suggested to *disable* the event processing thread
@@ -561,7 +561,7 @@ Sets whether to render a drop-shadow beneath an overlapped, popup, or modal wind
 | `onSize` | [org.zkoss.zk.ui.event.SizeEvent](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/event/SizeEvent.html) | Denotes the panel's size is updated by a user. |
 | `onZIndex` | [org.zkoss.zk.ui.event.ZIndexEvent](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/event/ZIndexEvent.html) | Denotes the panel's zindex is updated by a user. |
 
-- [Inherited Supported Events](/zk_component_ref/xulelement#Supported_Events)
+- [Inherited Supported Events](/zk_component_ref/xulelement#supported-events)
 
 # Supported Children
 ALL

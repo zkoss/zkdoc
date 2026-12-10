@@ -225,7 +225,7 @@ You can make CKEditor read-only with its config.
 3.  setup in a custom config js
       
     Then provide a **config.js** mentioned at
-    <a href="#Custom_Configuration" class="wikilink"
+    <a href="#custom-configuration" class="wikilink"
     title=" Custom Configuration"> Custom Configuration</a>.
 
 {% include Notice.html text="Since ZK Ckeditor is a Java wrapper of js

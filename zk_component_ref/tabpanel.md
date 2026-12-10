@@ -63,7 +63,7 @@ The example demonstrates the usage of `tabpanel` within a tabbox and tabpanels i
 - Another tabbox with accordion mold and tabs labeled 'Tab 3' and 'Tab 4'.
 - Tabpanels within the accordion tabbox showcasing 'This is panel 3' and 'This is panel 4'.
 
-![Tabs](images/zkcomref_containers_tabs.png)
+![Tabs](images/ZKComRef_Containers_Tabs.PNG)
 
 ```xml
 <zk>

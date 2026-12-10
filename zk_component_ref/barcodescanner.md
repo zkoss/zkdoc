@@ -5,7 +5,8 @@
 - **Java API:** [org.zkoss.zkmax.zul.Barcodescanner](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zkmax/zul/Barcodescanner.html)
 - **JavaScript API:** [zkmax.barscanner.Barcodescanner](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zkmax.barscanner.Barcodescanner.html)
 
-{% include edition-availability.html edition="pe" %}
+<!--REQUIRED ZK EDITION: EE -->
+{% include edition-availability.html edition="ee" %}
 {% include supported-since.html version="8.6.0" %}
 
 # Employment/Purpose
@@ -30,7 +31,7 @@ by enable="false".
 # Request Camera API permission
 
 Barcodescanner requires access to the camera API from the client's
-browser. Please refer to the [Camera component, Request Permission First]({{site.baseurl}}/zk_component_ref/camera#Request_Permission_First)
+browser. Please refer to the [Camera component, Request Permission First]({{site.baseurl}}/zk_component_ref/camera#request-permission-first)
 documentation section regarding API permissions requests and secure
 access.
 
@@ -59,8 +60,8 @@ localhost.
 
 # Accessibility
 
-{% include supported-since.html version="9.5.0" %} <!--REQUIRED ZK EDITION: PE -->
-{% include edition-availability.html edition="pe" %}
+{% include supported-since.html version="9.5.0" %} <!--REQUIRED ZK EDITION: EE -->
+{% include edition-availability.html edition="ee" %}
 
 ## Keyboard Support
 
@@ -332,7 +333,7 @@ Defaults to 3. The number of buffered events with the same value necessary to fi
 |---|---|---|
 | `onDetect` | [org.zkoss.zkmax.zul.event.DetectEvent](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zkmax/zul/event/DetectEvent.html) | Notifies if the barcode scanner detect a barcode message. |
 
-- Inherited Supported Events: [ XulElement]({{site.baseurl}}/zk_component_ref/xulelement#Supported_Events)
+- Inherited Supported Events: [ XulElement]({{site.baseurl}}/zk_component_ref/xulelement#supported-events)
 
 # Supported Children
 

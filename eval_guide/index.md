@@ -10,7 +10,7 @@ Choosing a UI framework is one of those decisions that feels small at the time �
 
 The wrong choice doesn't break your project on day one. It slows you down gradually. New developers take longer to get productive. Simple features require workarounds.
 
-Most framework comparisons are written from the outside — theoretical benchmarks, popularity charts, and opinion pieces disconnected from real project experience. We took a different approach. We built the same applications across six solutions and documented what we found. The results are here.
+Most framework comparisons are written from the outside — theoretical benchmarks, popularity charts, and opinion pieces disconnected from real project experience. We took a different approach. We built the same applications across six solutions and documented what we found. The results are here, and the applications and measurement reports they come from are public at [zkoss-demo/web-ui-framework-comparison](https://github.com/zkoss-demo/web-ui-framework-comparison).
 
 ## What this guide covers
 
@@ -29,3 +29,5 @@ The guide is organized around how real decisions actually get made — not by re
 - **If you already know your context and want direct comparisons:** jump to Part 3 (mapping) or Part 4 (deep comparison). The decision matrix in Part 3-2 is a fast summary.
 - **If you're evaluating ZK specifically:** Part 4 covers ZK head-to-head against every major alternative.
 - **If you're thinking about migration:** go directly to Part 5.
+
+Looking for a focused answer? Start with our [practical selection guides](/eval-guide/selection-guides) for [Java teams](/eval-guide/java-web-ui-frameworks-for-java-teams) and [Spring Boot applications](/eval-guide/choosing-ui-framework-spring-boot-application). Each article can be read independently and links to the detailed comparisons and supporting research.

@@ -97,7 +97,7 @@ For example:
 ```xml
 <textbox value="@bind(vm.person.firstname)"/>
 ```
-[1]: `@bind(...)` is shortcut for "`@load(...) @save(...)`", and `@save` is automatically ignored if the property doesn't support it
+\[1\]: `@bind(...)` is shortcut for "`@load(...) @save(...)`", and `@save` is automatically ignored if the property doesn't support it
 
 ## Bind to Any Attributes
 * Bind to all attributes of UI components

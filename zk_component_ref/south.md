@@ -48,8 +48,8 @@ child.
 <borderlayout height="450px">
     <north title="North" maxsize="300" size="50%" splittable="true" collapsible="true">
         <borderlayout>
-            <west title="West" size="25%" flex="true" maxsize="250" splittable="true" collapsible="true">
-                <div style="background:#B8D335">
+            <west title="West" size="25%" maxsize="250" splittable="true" collapsible="true">
+                <div style="background:#B8D335" vflex="1">
                     <label value="25%"
                         style="color:white;font-size:50px" />
                 </div>
@@ -117,7 +117,7 @@ South declares no own events.
 # How to Layout
 
 For more details, please refer to
-[Borderlayout]({{site.baseurl}}/zk_component_ref/borderlayout#How_to_Layout).
+[Borderlayout]({{site.baseurl}}/zk_component_ref/borderlayout#how-to-layout).
 
 # Supported Children
 
@@ -125,4 +125,4 @@ For more details, please refer to
 
 # Use Cases
 
-[Borderlayout]({{site.baseurl}}/zk_component_ref/borderlayout#Use_Cases)
+[Borderlayout]({{site.baseurl}}/zk_component_ref/borderlayout#common-use-cases)

@@ -145,7 +145,7 @@ Use `nonselectableTags` to prevent clicks on buttons or links inside tree cells 
 
 ## Default Selection
 
-![Tree on After Render](/zk_component_ref/images/tree_onAfterRender.png)
+![Tree on After Render](/zk_component_ref/images/Tree_onAfterRender.png)
 
 ```xml
     <zscript><![CDATA[
@@ -446,8 +446,8 @@ Treecols's header checkmark also support tristate
 
 # Accessibility
 
-{% include supported-since.html version="9.5.0" %} <!--REQUIRED ZK EDITION: PE -->
-{% include edition-availability.html edition="pe" %}
+{% include supported-since.html version="9.5.0" %} <!--REQUIRED ZK EDITION: EE -->
+{% include edition-availability.html edition="ee" %}
 
 ## Keyboard Support
 
@@ -688,7 +688,7 @@ Sets the selection type of the tree. This is a convenience alias for the `multip
 Like grids, you can specify auxiliary headers with the `auxhead` and
 `auxheader` components.
 
-Please refer to the [ Grid]({{site.baseurl}}/zk_component_ref/grid#Auxiliary_Headers) for
+Please refer to the [ Grid]({{site.baseurl}}/zk_component_ref/grid#auxiliary-headers) for
 more details.
 
 ## SizedByContent
@@ -751,7 +751,7 @@ A tree will be scrollable if you specify the rows attribute or the
 height attribute and there is not enough space to display all the tree
 items.
 
-![Scrollable tree](/zk_component_ref/images/scrollable_tree.png)
+![Scrollable tree](/zk_component_ref/images/Scrollable_tree.png)
 
 ```xml
 <tree rows="4">
@@ -831,7 +831,7 @@ If the Tree is controlled by a
 such as [org.zkoss.zul.AbstractTreeModel](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/AbstractTreeModel.html) or
 [org.zkoss.zul.DefaultTreeModel](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/DefaultTreeModel.html), the
 model open state is authoritative and will override the individual
-component's open state. please refer to [ the TreeModel documentation]({{site.baseurl}}/zk_dev_ref/mvc/tree_model#Open_Tree_Nodes)
+component's open state. please refer to [ the TreeModel documentation]({{site.baseurl}}/zk_dev_ref/mvc/tree_model#open-tree-nodes)
 on this topic.
 
 ```xml
@@ -860,6 +860,8 @@ header becomes floating and sticky on the top of the page.
     <!-- treecols, treeitem... -->
   </tree>
 ```
+
+{% include Skeleton.md %}
 
 # Create-on-Open for Tree Controls
 
@@ -956,7 +958,7 @@ component.
 | `onAnchorPos` | [org.zkoss.zk.ui.event.Event](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/event/Event.html) | Notifies the server of the anchor position (top/left offsets) used for virtual rendering alignment. The server stores these values for consistent item positioning. |
 | `onCheckSelectAll` | [org.zkoss.zk.ui.event.CheckEvent](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/event/CheckEvent.html) | Fired when the user clicks the select-all checkbox in the column header. Delegates to the model's `SelectionControl.setSelectAll(boolean)`. Only fired when a `TreeSelectableModel` with `SelectionControl` is assigned. |
 
-- Inherited Supported Events: [ XulElement]({{site.baseurl}}/zk_component_ref/xulelement#Supported_Events)
+- Inherited Supported Events: [ XulElement]({{site.baseurl}}/zk_component_ref/xulelement#supported-events)
 
 # Supported Molds
 
@@ -965,8 +967,8 @@ zul.jar.
 
 | Name | Snapshot |
 |---|---|
-| default | ![Tree mold default](/zk_component_ref/images/tree_mold_default.png) |
-| paging | ![Tree mold paging](/zk_component_ref/images/tree_mold_paging.png) |
+| default | ![Tree mold default](/zk_component_ref/images/Tree_mold_default.png) |
+| paging | ![Tree mold paging](/zk_component_ref/images/Tree_mold_paging.png) |
 
 # Supported Children
 

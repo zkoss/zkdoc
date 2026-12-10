@@ -442,7 +442,7 @@ also accesses a detached `Order` object's items collection, we should
 re-load the object with Hibernate session or we'll get
 `LazyInitializationException`.
 
-![Hibernate beginning]({{site.baseurl}}/zk_dev_ref/images/hibernate-beginning.png)
+![Hibernate beginning]({{site.baseurl}}/zk_dev_ref/images/hibernate_beginning.png)
 
 <div style="text-align:center">
 

@@ -122,7 +122,7 @@ Adding a header to traffic between a page and a server is common requirement of 
 
 Using Spring-Security, the X-CSRF-TOKEN header can be added to a request to protect against CSRF attacks.
 
-In a ZK page, user actions [may trigger zkau requests](/overture/architecture_overview#execution-flow-of-serving-an-ajax-request), which carry commands to the server and receive page updates in response. 
+In a ZK page, user actions [may trigger zkau requests](/zk_dev_ref/overture/architecture_overview#execution-flow-of-serving-an-ajax-request), which carry commands to the server and receive page updates in response. 
 
 If the ZK page was opened in a Spring context, for example in an iframe located in a spring-security protected page, the outer page may need to transmit the X-CSRF-TOKEN value to the ZK client, which can then add it as a header in communications to the server.
 

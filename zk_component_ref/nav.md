@@ -7,8 +7,8 @@ description: "Nav: A container is used to display navitem, it should be placed i
 - **Java API:** [Nav](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zhtml/Nav.html)
 - **JavaScript API:** [Nav](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zkmax.nav.Nav.html)
 
-<!--REQUIRED ZK EDITION: PE -->
-{% include edition-availability.html edition="pe" %}
+<!--REQUIRED ZK EDITION: EE -->
+{% include edition-availability.html edition="ee" %}
 
 # Employment/Purpose
 
@@ -79,7 +79,7 @@ Add a `badgeText` attribute to surface a count badge on the group header without
 </navbar>
 ```
 
-- Inherited Supported Events: [LabelImageElement]({{site.baseurl}}/zk_component_ref/labelimageelement#Supported_Events)
+- Inherited Supported Events: [LabelImageElement]({{site.baseurl}}/zk_component_ref/labelimageelement#supported-events)
 
 # Supported Children
 

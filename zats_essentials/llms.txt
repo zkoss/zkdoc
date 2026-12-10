@@ -1,0 +1,8 @@
+---
+layout: null
+title: "ZATS Essentials"
+permalink: /zats_essentials/llms.txt
+sitemap: false
+llms_nav: zats_essentials
+---
+{% include llms/book.txt %}

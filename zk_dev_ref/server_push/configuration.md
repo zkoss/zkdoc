@@ -98,7 +98,7 @@ milliseconds).
   seconds. Default: 5.
 - The larger the factor, the longer the delay tends to be.
 
-It could be configured in `WEB-INF/zk.xml` by use of [the preference element]({{site.baseurl}}/zk_config_ref/the_preference_element)
+It could be configured in `WEB-INF/zk.xml` by use of [the preference element]({{site.baseurl}}/zk_config_ref/zkxml/the_preference_element)
 as follows.
 
 ```xml
@@ -147,7 +147,7 @@ the server, and leaving immediately if no data is available.
 its own configuration parameters such as retry delay, retry count, and
 ajax timeout.
 
-Configure these parameters by using [the preference element]({{site.baseurl}}/zk_config_ref/the_preference_element)
+Configure these parameters by using [the preference element]({{site.baseurl}}/zk_config_ref/zkxml/the_preference_element)
 in your `WEB-INF/zk.xml` e.g.
 
 ```xml

@@ -39,8 +39,8 @@ the calendar at the client by JavaScript code that overrides
 
 # Accessibility
 
-{% include supported-since.html version="9.5.0" %} <!--REQUIRED ZK EDITION: PE -->
-{% include edition-availability.html edition="pe" %}
+{% include supported-since.html version="9.5.0" %} <!--REQUIRED ZK EDITION: EE -->
+{% include edition-availability.html edition="ee" %}
 
 ## Keyboard Support
 
@@ -311,8 +311,8 @@ multiple-eras calendar systems including:
 - Buddhist: `locale="th-TH-u-ca-buddhist"`
 
 ![Roc calendar](/zk_component_ref/images/Roc-calendar.jpg)
-![Jp calendar](/zk_component_ref/images/jp-calendar.jpg)
-![Buddhist calendar](/zk_component_ref/images/buddhist-calendar.jpg)
+![Jp calendar](/zk_component_ref/images/Jp-calendar.jpg)
+![Buddhist calendar](/zk_component_ref/images/Buddhist-calendar.jpg)
 
 See [complete locale list](https://www.oracle.com/java/technologies/javase/jdk8-jre8-suported-locales.html).
 
@@ -325,7 +325,7 @@ Reference:
 
 By default, the popup position is set to `after_start`, for other
 possible popup positions please refer to
-[Popup#Position]({{site.baseurl}}/zk_component_ref/popup#Position).
+[Popup#Position]({{site.baseurl}}/zk_component_ref/popup#position).
 
 ## The First Day of the Week
 
@@ -421,7 +421,7 @@ example:
 |---|---|---|
 | `onTimeZoneChange` | [org.zkoss.zk.ui.event.Event](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/event/Event.html) | Denotes the time zone of the component is changed by user. |
 
-- Inherited Supported Events: [ FormatInputElement]({{site.baseurl}}/zk_component_ref/formatinputelement#Supported_Events)
+- Inherited Supported Events: [ FormatInputElement]({{site.baseurl}}/zk_component_ref/formatinputelement#supported-events)
 
 # Supported Molds
 
@@ -430,10 +430,10 @@ zul.jar.
 
 | Name | Snapshot |
 |---|---|
-| default | ![Datebox mold default](/zk_component_ref/images/datebox_mold_default.png) |
-| rounded | ![Datebox mold rounded](/zk_component_ref/images/datebox_mold_rounded.png) **|
+| default | ![Datebox mold default](/zk_component_ref/images/Datebox_mold_default.png) |
+| rounded | ![Datebox mold rounded](/zk_component_ref/images/Datebox_mold_rounded.png) {% include supported-since.html version="5.0.0" %} |
 
-** `rounded`: {% include supported-since.html version="5.0.0" %}
+These snapshots were taken with ZK 6.5 or earlier, when the rounded mold had its own look. Since ZK 7.0.0, the rounded mold renders exactly like the default mold.
 
 # Supported Children
 

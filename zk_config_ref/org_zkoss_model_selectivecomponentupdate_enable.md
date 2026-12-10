@@ -1,11 +1,11 @@
 ---
-title: "org.zkoss.model.selectiveComponentUpdate.enable"
-description: "org.zkoss.model.selectiveComponentUpdate.enable: Enable selective update of model-driven components so that not all sequential components are re-rendered."
+title: "org.zkoss.zul.model.selectiveComponentUpdate.enable"
+description: "org.zkoss.zul.model.selectiveComponentUpdate.enable: Enable selective update of model-driven components so that not all sequential components are re-rendered."
 ---
 
 **Property:**
 
-`org.zkoss.model.selectiveComponentUpdate.enable`
+`org.zkoss.zul.model.selectiveComponentUpdate.enable`
 
 {% include all-scopes-available.html  %}
 

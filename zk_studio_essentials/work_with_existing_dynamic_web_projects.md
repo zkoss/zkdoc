@@ -12,4 +12,4 @@ project.
 3.  Check **ZK Studio Supports**on right panel and click **Apply**.
 4.  Click **OK** to close project preference window.
 
-![Add ZKto Exist Project 1](images/addZKtoExistProject_1.png)
+![Add ZKto Exist Project 1](images/AddZKtoExistProject_1.png)

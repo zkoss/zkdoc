@@ -17,7 +17,7 @@ description: "The language-config Element: It specifies the additional language 
 
 It specifies the additional [language addons and/or definitions]({{site.baseurl}}/zk_client_side_ref/language_definition).
 
-The use is the same as [ZK Configuration Reference/The language-config Element]({{site.baseurl}}/zk_config_ref/the_language_config_element),
+The use is the same as [ZK Configuration Reference/The language-config Element]({{site.baseurl}}/zk_config_ref/zkxml/the_language_config_element),
 except it is specified in a JAR file's `config.xml` rather than
 `WEB-INF/zk.xml`.
 

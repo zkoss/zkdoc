@@ -33,7 +33,7 @@ Agent Skills are specialized capabilities that can be added to AI agents to impr
 
 # Our Experience with AI Tools
 
-We are actively exploring and testing various AI tools to understand their effectiveness for developing zk app. For instance, we conducted an experiment with [Context7](https://context7.com/), an MCP server designed to provide AI models with up-to-date documentation. Our findings, detailed in [We Tested Context7 with ZK Documentation — Here's What We Learned](/2025/10/15/we-tested-context7.html), showed that while the concept is promising, direct access to ZK documentation by AI models currently yields better results than through Context7 for complex ZK-related queries. We continue to evaluate and provide feedback on these tools to ensure the best possible experience for ZK developers.
+We are actively exploring and testing various AI tools to understand their effectiveness for developing zk app. For instance, we conducted an experiment with [Context7](https://context7.com/), an MCP server designed to provide AI models with up-to-date documentation. Our findings, detailed in [We Tested Context7 with ZK Documentation — Here's What We Learned](/small-talk/2025/10/15/we-tested-context7), showed that while the concept is promising, direct access to ZK documentation by AI models currently yields better results than through Context7 for complex ZK-related queries. We continue to evaluate and provide feedback on these tools to ensure the best possible experience for ZK developers.
 
 # ZK's Role: A UI Framework
 

@@ -6,7 +6,7 @@ title: "Fisheye"
 - **Java API:** [org.zkoss.zkex.zul.Fisheye](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zkex/zul/Fisheye.html)
 - **JavaScript API:** [zkex.menu.Fisheye](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zkex.menu.Fisheye.html)
 
-{% include edition-availability.html edition="ee" %}
+{% include edition-availability.html edition="pe" %}
 
 {% include supported-since.html version="5.0.0" %}
 
@@ -55,7 +55,7 @@ A fisheye item
 
 # Supported Events
 
-Inherited Supported Events: [LabelImageElement]({{site.baseurl}}/zk_component_ref/labelimageelement#Supported_Events)
+Inherited Supported Events: [LabelImageElement]({{site.baseurl}}/zk_component_ref/labelimageelement#supported-events)
 
 # Supported Children
 

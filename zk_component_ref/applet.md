@@ -29,7 +29,7 @@ should not have to encode it again.
 
 # Example
 
-![Applet Examples](/zk_component_ref/images/ZKComRef_Applet_Examples.PNG)
+![Applet Examples](/zk_component_ref/images/ZKComRef_Applet_Examples.png)
 
 ```xml
     <applet codebase="img/" code="ticker.class" msg="ZK is Simple and Rich!" width="580px" />
@@ -37,7 +37,7 @@ should not have to encode it again.
 
 # Supported Events
 
-- Inherited Supported Events: [ HtmlBasedComponent]({{site.baseurl}}/zk_component_ref/htmlbasedcomponent#Supported_Events)
+- Inherited Supported Events: [ HtmlBasedComponent]({{site.baseurl}}/zk_component_ref/htmlbasedcomponent#supported-events)
 
 # Supported Children
 

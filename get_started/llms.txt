@@ -1,0 +1,8 @@
+---
+layout: null
+title: "ZK Getting Started"
+permalink: /get_started/llms.txt
+sitemap: false
+llms_nav: get_started
+---
+{% include llms/book.txt %}

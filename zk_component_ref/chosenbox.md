@@ -7,7 +7,7 @@ description: "Chosenbox: A component similar to Combobox but handles the multi-s
 - **Java API:** [org.zkoss.zkmax.zul.Chosenbox](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zkmax/zul/Chosenbox.html)
 - **JavaScript API:** [zkmax.inp.Chosenbox](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zkmax.inp.Chosenbox.html)
 
-{% include edition-availability.html edition="pe" %}
+{% include edition-availability.html edition="ee" %}
 
 {% include supported-since.html version="6.0.1" %}
 
@@ -96,7 +96,7 @@ list. This might produce some delay at the client side because of server
 processing time and network latency.
 
 See also:
-[Combobox#Autocomplete_by_ListSubModel]({{site.baseurl}}/zk_component_ref/combobox#Autocomplete_by_ListSubModel)
+[Combobox#Autocomplete_by_ListSubModel]({{site.baseurl}}/zk_component_ref/combobox#autocomplete-by-listsubmodel)
 
 ```xml
     <zscript><![CDATA[
@@ -106,12 +106,29 @@ See also:
     <chosenbox width="400px" model="${subModel}"/>
 ```
 
+## Contains Filtering
+
+{% include supported-since.html version="11.0.0" %}
+{% include edition-availability.html edition="ee" %}
+
+The default text filter matches the beginning of an option. Set the inherited custom attribute `org.zkoss.zul.chosenbox.filterLogic` to `contains` to match text anywhere in an option instead:
+
+```xml
+<chosenbox model="${model}" width="400px">
+    <custom-attributes org.zkoss.zul.chosenbox.filterLogic="contains"/>
+</chosenbox>
+```
+
+For example, typing `land` can match both `Finland` and `Iceland`. The default value is `startsWith`. This is a custom attribute, not a `filterLogic` ZUL property.
+
+For a `ListSubModel`, the model still decides which candidates to return. Use a contains-aware submodel or comparator as well; the Chosenbox setting cannot restore candidates already excluded by a prefix-only submodel. See [Combobox autocomplete by ListSubModel]({{site.baseurl}}/zk_component_ref/combobox#autocomplete-by-listsubmodel).
+
 {% include   CustomItemRendering.md component=chosenbox %}
 
 # Accessibility
 
-{% include supported-since.html version="9.5.0" %} <!--REQUIRED ZK EDITION: PE -->
-{% include edition-availability.html edition="pe" %}
+{% include supported-since.html version="9.5.0" %} <!--REQUIRED ZK EDITION: EE -->
+{% include edition-availability.html edition="ee" %}
 
 ## Keyboard Support
 
@@ -167,6 +184,18 @@ See the **Custom Item Rendering** section on this page and [Item Renderer]({{sit
 
 ## name
 specify the name of the input element of this component
+
+## inputAttributes
+
+{% include supported-since.html version="11.0.0" %}
+
+Sets additional attributes on the input element where users type, as a Map
+or a String of `name=value` pairs separated by `;`. Use it to set the HTML
+`autocomplete` attribute, for example:
+
+```xml
+<chosenbox inputAttributes="autocomplete=country-name"/>
+```
 
 ## noResultsText
 displayed a popup window if nothing matches the input value and creatable is false; syntax "{0}" will be replaced with
@@ -239,7 +268,7 @@ the key, it will an send onSearch or onSelect event depending on the situation. 
 | `onFocus` | [Event](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/event/Event.html) | Fired when the component gains focus. |
 | `onBlur` | [Event](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/event/Event.html) | Fired when the component loses focus. |
 
-Also inherit Supported Events from [HtmlBasedComponent]({{site.baseurl}}/zk_component_ref/htmlbasedcomponent#Supported_Events).
+Also inherit Supported Events from [HtmlBasedComponent]({{site.baseurl}}/zk_component_ref/htmlbasedcomponent#supported-events).
 
 # Supported Molds
 

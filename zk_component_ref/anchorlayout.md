@@ -51,7 +51,7 @@ A negative offset value in `anchor` shrinks the child by that many pixels relati
 
 # Example
 
-![Anchorlayout example]({{site.baseurl}}/zk_component_ref/images/zkcomref_anchorlayout_example.png)
+![Anchorlayout example]({{site.baseurl}}/zk_component_ref/images/ZKComRef_Anchorlayout_Example.png)
 
 ```xml
 <window title="anchorlayout Demo" border="normal" 

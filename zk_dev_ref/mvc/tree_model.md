@@ -6,7 +6,7 @@ description: "Tree Model: Here we describe how to implement a tree model (org.zk
 Here we describe how to implement a tree model
 ([org.zkoss.zul.TreeModel](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/TreeModel.html)). You shall
 understand the interaction among a component, a model, and a renderer,
-please refer to [the Model-driven Display section]({{site.baseurl}}/zk_dev_ref/mvc/list_model#Model-driven_Display).
+please refer to [the Model-driven Display section]({{site.baseurl}}/zk_dev_ref/mvc/list_model#model-driven-rendering).
 
 # Choose a Proper Model Class
 
@@ -502,7 +502,7 @@ The [org.zkoss.zul.DefaultTreeNode](https://www.zkoss.org/javadoc/latest/zk/org/
 ZK renders a rotating triangle to expand/collapse a node in front of a
 branch node, but a leaf node doesn't have that triangle.
 
-![Leafbranch]({{site.baseurl}}/zk_dev_ref/images/leafbranch.jpg)
+![Leafbranch]({{site.baseurl}}/zk_dev_ref/images/LeafBranch.jpg)
 
 If you want to display a leaf node, you should use
 `DefaultTreeNode(data)`, otherwise even if you provide a zero-size list

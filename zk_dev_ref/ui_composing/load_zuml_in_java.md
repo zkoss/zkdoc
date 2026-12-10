@@ -152,18 +152,18 @@ ZUML document directly[^2].
 
 1.  The
     [\<?page?\>](/zuml_ref/page),
-    [\<?script?\>](/zuml_ref/script),
-    [\<?link?\>](/zuml_ref/link),
+    [\<?script?\>](/zuml_ref/processing_instructions/script),
+    [\<?link?\>](/zuml_ref/processing_instructions/link),
     [\<?header?\>](/zuml_ref/header)
     and other directives controlling a page
     ([org.zkoss.zk.ui.Page](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Page.html)) have no function. It means
     that you could not change the page's title, add JavaScript code, or
     add CSS with these directives in a ZUML document loaded in this way.
 2.  On the other hand, when
-    [\<?function-mapper?\>](/zuml_ref/function_mapper),
-    [\<?variable-resolver?\>](/zuml_ref/variable_resolver)
+    [\<?function-mapper?\>](/zuml_ref/processing_instructions/function_mapper),
+    [\<?variable-resolver?\>](/zuml_ref/processing_instructions/variable_resolver)
     and
-    [\<?component?\>](/zuml_ref/component)
+    [\<?component?\>](/zuml_ref/processing_instructions/component)
     work correctly, they decide how a ZUML document is parsed rather
     than how the current page ([org.zkoss.zk.ui.Page](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Page.html))
     should be.
@@ -186,4 +186,4 @@ ZUML document directly[^2].
 [^2]: Don't confuse a ZUML page with
     [org.zkoss.zk.ui.Page](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Page.html). The former refers to a file
     containing a ZUML document. The latter is a Java object of
-    [org.zkoss.zk.ui.Page](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Page.html) that represents [a portion of a desktop]({{site.baseurl}}/zk_dev_ref/ui_composing/component_based_ui#Desktop.2C_Page_and_Component).
+    [org.zkoss.zk.ui.Page](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Page.html) that represents [a portion of a desktop]({{site.baseurl}}/zk_dev_ref/ui_composing/component_based_ui#desktop-page-and-component).

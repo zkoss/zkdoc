@@ -7,7 +7,8 @@ description: "Rowchildren: The column of Rowlayout."
 - **Java API:** [org.zkoss.zkmax.zul.Rowchildren](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zkmax/zul/Rowchildren.html)
 - **JavaScript API:** [zkmax.layout.Rowchildren](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zkmax.layout.Rowchildren.html)
 
-{% include edition-availability.html edition="pe" %}
+<!--REQUIRED ZK EDITION: EE -->
+{% include edition-availability.html edition="ee" %}
 
 # Employment/Purpose
 
@@ -67,7 +68,7 @@ By default, the offset of Rowchildren is 0.
 
 # Supported Events
 
-Inherited Supported Events: [XulElement]({{site.baseurl}}/zk_component_ref/xulelement#Supported_Events)
+Inherited Supported Events: [XulElement]({{site.baseurl}}/zk_component_ref/xulelement#supported-events)
 
 # Supported Children
 

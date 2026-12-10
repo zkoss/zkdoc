@@ -47,8 +47,8 @@ This component can only be used inside a [ Box]({{site.baseurl}}/zk_component_re
 
 # Accessibility
 
-{% include supported-since.html version="9.5.0" %} <!--REQUIRED ZK EDITION: PE -->
-{% include edition-availability.html edition="pe" %}
+{% include supported-since.html version="9.5.0" %} <!--REQUIRED ZK EDITION: EE -->
+{% include edition-availability.html edition="ee" %}
 
 ## Keyboard Support
 
@@ -113,12 +113,16 @@ OS-look:
     <panel title="Splitter" border="normal" width="500px">
         <panelchildren>
             <hbox spacing="0"  height="100%">
-                <vbox spacing="0"  heights="60px,60px">
-                    Column 1-1: The left-top box. To know whether a splitter
-                    is collapsed, you can listen to the onOpen event.
+                <vbox spacing="0">
+                    <cell height="60px">
+                        Column 1-1: The left-top box. To know whether a splitter
+                        is collapsed, you can listen to the onOpen event.
+                    </cell>
                     <splitter id="s1" collapse="before"/>
-                    Column 1-2: You can enforce to open or collapse programming
-                    by calling setOpen method.
+                    <cell height="60px">
+                        Column 1-2: You can enforce to open or collapse programming
+                        by calling setOpen method.
+                    </cell>
                 </vbox>
                 <splitter id="s2" collapse="before"/>
                 Column 2: Whether a splitter allows users to open or collapse
@@ -147,7 +151,7 @@ OS-look:
 |---|---|---|
 | `onOpen` | [OpenEvent](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/event/OpenEvent.html) | Fired when a splitter is collapsed or opened by the user. Use `event.isOpen()` to check the new state. |
 
-- Inherited Supported Events: [ XulElement]({{site.baseurl}}/zk_component_ref/xulelement#Supported_Events)
+- Inherited Supported Events: [ XulElement]({{site.baseurl}}/zk_component_ref/xulelement#supported-events)
 
 # Supported Molds
 
@@ -156,8 +160,8 @@ zul.jar.
 
 | Name | Snapshot |
 |---|---|
-| default | ![Splitter mold default](/zk_component_ref/images/splitter_mold_default.png) |
-| os | ![Splitter mold os](/zk_component_ref/images/splitter_mold_os.png) |
+| default | ![Splitter mold default](/zk_component_ref/images/Splitter_mold_default.png) |
+| os | ![Splitter mold os](/zk_component_ref/images/Splitter_mold_os.png) |
 
 # Supported Children
 

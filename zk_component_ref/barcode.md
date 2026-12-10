@@ -7,7 +7,8 @@ description: "Barcode: The barcode component generates and displays barcodes at 
 - **Java API:** [org.zkoss.zkmax.zul.Barcode](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zkmax/zul/Barcode.html)
 - **JavaScript API:** [zkmax.barcode.Barcode](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zkmax.barcode.Barcode.html)
 
-{% include edition-availability.html edition="pe" %}
+<!--REQUIRED ZK EDITION: EE -->
+{% include edition-availability.html edition="ee" %}
 
 # Employment/Purpose
 
@@ -42,13 +43,13 @@ Use EL to bind the `value` attribute to a ViewModel property so the barcode upda
 
 # Example
 
-![Qrcode](/zk_component_ref/images/qrcode.png)
+![Qrcode](/zk_component_ref/images/Qrcode.png)
 
 ```xml
 <barcode type="qr" value="https://www.zkoss.org/" height="100px"/>
 ```
 
-![Code128](/zk_component_ref/images/code128.png)
+![Code128](/zk_component_ref/images/Code128.png)
 
 ```xml
 <barcode type="code128" value="https://www.zkoss.org/" height="100px"/>
@@ -56,8 +57,8 @@ Use EL to bind the `value` attribute to a ViewModel property so the barcode upda
 
 # Accessibility
 
-{% include supported-since.html version="9.5.0" %} <!--REQUIRED ZK EDITION: PE -->
-{% include edition-availability.html edition="pe" %}
+{% include supported-since.html version="9.5.0" %} <!--REQUIRED ZK EDITION: EE -->
+{% include edition-availability.html edition="ee" %}
 
 ## Keyboard Support
 

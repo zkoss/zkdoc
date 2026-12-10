@@ -55,7 +55,7 @@ Use a negative pixel offset when a child should occupy almost all of the parent 
 
 # Example
 
-![Anchorlayout example]({{site.baseurl}}/zk_component_ref/images/zkcomref_anchorlayout_example.png)
+![Anchorlayout example]({{site.baseurl}}/zk_component_ref/images/ZKComRef_Anchorlayout_Example.png)
 
 ```xml
 <window title="anchorlayout Demo" border="normal" 
@@ -146,7 +146,7 @@ If only one token is provided it applies to width only; height is unconstrained.
 
 # Supported Events
 
-This component fires no events of its own. For inherited events, see [XulElement]({{site.baseurl}}/zk_component_ref/xulelement#Supported_Events).
+This component fires no events of its own. For inherited events, see [XulElement]({{site.baseurl}}/zk_component_ref/xulelement#supported-events).
 
 # Supported Children
 

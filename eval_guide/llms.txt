@@ -1,0 +1,8 @@
+---
+layout: null
+title: "Evaluator's Guide"
+permalink: /eval_guide/llms.txt
+sitemap: false
+llms_nav: eval_guide
+---
+{% include llms/book.txt %}

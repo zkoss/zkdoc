@@ -158,7 +158,7 @@ To turn off ROD for a tree, you need to specify [ org.zkoss.zul.tree.initRodSize
 
 # Limitation
 
-`hflex="min"` [ has a not-resizing limitation]({{site.baseurl}}/zk_dev_ref/ui_patterns/hflex_and_vflex#Minimum_Flexibility_Doesn.27t_Change_a_Component.27s_Size_Dynamically),
+`hflex="min"` [ has a not-resizing limitation]({{site.baseurl}}/zk_dev_ref/ui_patterns/hflex_and_vflex#minimum-flexibility),
 so if you specify it on a `<grid>`/`<column>` (`<listbox>`/`<listheader>`, or `<tree>`/`<treecol>`), a component doesn't
 resize the column when you scrolls down to see a wider item. Because the
 wider item is not rendered initially for render-on-demand. At the moment

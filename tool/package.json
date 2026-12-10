@@ -5,10 +5,9 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "validate-links": "node validate-links.js",
-    "validate-links-save": "node validate-links.js --save",
-    "validate-by-books": "node validate-links.js --by-books",
-    "validate-by-books-save": "node validate-links.js --by-books --save",
+    "verify": "node verify/verify.js",
+    "verify-baseline": "node verify/verify.js --update-baseline",
+    "check-site-links": "node links/check-site-links.js",
     "lowercase-links": "node lowercase-links.js",
     "lowercase-links-dry": "node lowercase-links.js --dry-run",
     "lowercase-links-save": "node lowercase-links.js --save-report",
@@ -24,7 +23,9 @@
     "lint-docs-fix": "node lint/lint-docs.js --fix",
     "lint-rendered": "node lint/lint-rendered.js",
     "fix-alt-text": "node fix-alt-text.js",
-    "fix-alt-text-apply": "node fix-alt-text.js --apply"
+    "fix-alt-text-apply": "node fix-alt-text.js --apply",
+    "validate-llms": "node llms/validate-llms.js",
+    "validate-llms-live": "node llms/validate-llms.js --live"
   },
   "keywords": [],
   "author": "",

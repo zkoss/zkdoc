@@ -456,9 +456,9 @@ One more issue about performance is *Listbox* re-renders all items <sub>[1]</sub
 
 But if you have huge amount of data, and getting them takes unbearable long time. You should implement your own model object which we will talk in [Advance](../advanced/displaying_huge_amount_of_data) section.
 
-[1]: If ROD enabled, it only renders visible items .
+\[1\]: If ROD enabled, it only renders visible items .
 
-[2]: If you still specify property notification for `ListModelList` property, *Listbox* renders all items (If ROD is disabled). Then you won't gain performance improvement.
+\[2\]: If you still specify property notification for `ListModelList` property, *Listbox* renders all items (If ROD is disabled). Then you won't gain performance improvement.
 
 #### Use Java List as a model
 

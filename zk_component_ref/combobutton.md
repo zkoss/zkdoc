@@ -108,6 +108,21 @@ popup/menupopup of the Combobutton will be displayed.
 </zk>
 ```
 
+# Accessibility
+
+{% include supported-since.html version="9.5.0" %} <!--REQUIRED ZK EDITION: EE -->
+{% include edition-availability.html edition="ee" %}
+
+## Close the Autodrop Popup with Escape
+
+{% include supported-since.html version="11.0.0" %}
+
+With [autodrop](#autodrop), the popup drops down when the pointer moves
+over the drop-down button. Press Escape to close it without moving the
+pointer or the focus (WCAG 1.4.13 Content on Hover or Focus).
+
+{% include ZKComponentReferenceAccessibilityNamingReference.md %}
+
 # Properties
 
 ## Autodrop
@@ -139,7 +154,7 @@ Sets whether the child popup or menupopup is dropped down (`true`) or closed (`f
 </combobutton>
 ```
 
-Moreover, it support other [properties inherited from Button]({{site.baseurl}}/zk_component_ref/button#Properties)
+Moreover, it support other [properties inherited from Button]({{site.baseurl}}/zk_component_ref/button#properties)
 in stead of upload.
 
 # Supported Events
@@ -149,7 +164,7 @@ in stead of upload.
 | `onClick` | [org.zkoss.zk.ui.event.MouseEvent](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/event/MouseEvent.html) | Denotes when left button of Combobutton is clicked. |
 | `onOpen` | [org.zkoss.zk.ui.event.OpenEvent](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/event/OpenEvent.html) | Denotes when the child popup is opened or closed. |
 
-- Inherited Supported Events: [Button]({{site.baseurl}}/zk_component_ref/button#Supported_Events)
+- Inherited Supported Events: [Button]({{site.baseurl}}/zk_component_ref/button#supported-events)
 
 # Supported Molds
 

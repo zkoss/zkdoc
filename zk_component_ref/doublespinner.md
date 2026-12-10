@@ -112,7 +112,7 @@ For simple literal values, the attribute form is sufficient:
 
 # Supported Events
 
-- Inherited Supported Events: [ NumberInputElement]({{site.baseurl}}/zk_component_ref/numberinputelement#Supported_Events)
+- Inherited Supported Events: [ NumberInputElement]({{site.baseurl}}/zk_component_ref/numberinputelement#supported-events)
 
 # Supported Molds
 
@@ -121,8 +121,10 @@ zul.jar.
 
 | Name | Snapshot |
 |---|---|
-| default | ![Spinner mold default](/zk_component_ref/images/spinner_mold_default.png) |
-| rounded | ![Spinner mold rounded](/zk_component_ref/images/spinner_mold_rounded.png) |
+| default | ![Spinner mold default](/zk_component_ref/images/Spinner_mold_default.png) |
+| rounded | ![Spinner mold rounded](/zk_component_ref/images/Spinner_mold_rounded.png) |
+
+These snapshots were taken with ZK 6.5 or earlier, when the rounded mold had its own look. Since ZK 7.0.0, the rounded mold renders exactly like the default mold.
 
 # Supported Children
 

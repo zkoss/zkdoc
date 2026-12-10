@@ -96,7 +96,7 @@ instantiation).
 
 In addition, the class's names specified in the import attribute must be
 a fully qualified name (including the package's name). In other words,
-it ignores the classes imported by [the import directive](/zuml_ref/import).
+it ignores the classes imported by [the import directive](/zuml_ref/processing_instructions/import).
 
 # Version History
 

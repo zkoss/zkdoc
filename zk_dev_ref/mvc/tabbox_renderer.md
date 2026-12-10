@@ -5,7 +5,7 @@ description: "Tabbox Renderer: Here we describe how to implement a custom render
 
 Here we describe how to implement a custom renderer for a tabbox
 ([org.zkoss.zul.TabboxRenderer](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/TabboxRenderer.html)). For
-the concepts about component, model and renderer, please refer to [the Model-driven Display section]({{site.baseurl}}/zk_dev_ref/mvc/list_model#Model-driven_Display).
+the concepts about component, model and renderer, please refer to [the Model-driven Display section]({{site.baseurl}}/zk_dev_ref/mvc/list_model#model-driven-rendering).
 
 When a tabbox ([org.zkoss.zul.Tabbox](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Tabbox.html)) is assigned with
 a model, a default renderer is assigned too. The default renderer will

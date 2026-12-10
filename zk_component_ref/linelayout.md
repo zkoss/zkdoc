@@ -104,8 +104,8 @@ Set `orient="horizontal"` to arrange items left-to-right instead of top-to-botto
 
 # Accessibility
 
-{% include supported-since.html version="9.5.0" %} <!--REQUIRED ZK EDITION: PE -->
-{% include edition-availability.html edition="pe" %}
+{% include supported-since.html version="9.5.0" %} <!--REQUIRED ZK EDITION: EE -->
+{% include edition-availability.html edition="ee" %}
 
 ## Keyboard Support
 
@@ -255,7 +255,7 @@ Please refer to FirstScale.
 
 | Name | Event Type | Description |
 |------|------------|-------------|
-| | | Inherited Supported Events: [XulElement]({{site.baseurl}}/zk_component_ref/xulelement#Supported_Events) |
+| | | Inherited Supported Events: [XulElement]({{site.baseurl}}/zk_component_ref/xulelement#supported-events) |
 
 # Supported Children
 
