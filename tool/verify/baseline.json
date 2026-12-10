@@ -545,9 +545,7 @@
     "zuml_ref/zk.md  ZK007: page has no front matter": 1,
     "zuml_ref/zscript.md  ZK007: page has no front matter": 1
   },
-  "check-site-links": {
-    "/zk_config_ref/the_debug_js_element: LINK /ZK_Configuration_Reference-debug-js.png": 1
-  },
+  "check-site-links": {},
   "lint-rendered": {},
   "validate-llms": {}
 }
