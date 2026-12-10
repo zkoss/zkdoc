@@ -71,7 +71,7 @@ The standard rectangular input box appearance.
 
 **rounded**
 
-Renders the input with rounded corners, matching the rounded style used by other input components.
+Since ZK 7.0.0, the rounded mold renders exactly like the default mold. Only ZK 6.5 and earlier drew a distinct rounded look.
 
 ```xml
 <decimalbox mold="rounded" value="3.14"/>
