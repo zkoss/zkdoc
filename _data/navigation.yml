@@ -43,6 +43,8 @@ main:
     url: /zk_jsp_tags_essentials/
   - title: ZK Studio Essentials
     url: /zk_studio_essentials/
+  - title: Customer's Guide
+    url: /customers_guide/
   - title: Latest JavaDoc
     url: https://zkoss.org/javadoc/latest/zk/
   - title: Latest JavaScript Doc
@@ -2761,6 +2763,9 @@ zk_component_ref:
         url: /zk_component_ref/applet
       - title: Fusionchart
         url: /zk_component_ref/fusionchart
+customers_guide:
+  - title: Customer FAQ
+    url: /customers_guide/customer_faq
 zk_studio_essentials:
   - title: Introduction
     url: /zk_studio_essentials/introduction

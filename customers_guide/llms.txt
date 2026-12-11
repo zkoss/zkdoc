@@ -1,0 +1,8 @@
+---
+layout: null
+title: "Customer's Guide"
+permalink: /customers_guide/llms.txt
+sitemap: false
+llms_nav: customers_guide
+---
+{% include llms/book.txt %}

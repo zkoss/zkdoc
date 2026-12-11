@@ -18,6 +18,7 @@ const DOCS_DIRECTORIES = [
     '../../zats_essentials',
     '../../zk_jsp_tags_essentials',
     '../../zk_studio_essentials',
+    '../../customers_guide',
 ];
 
 module.exports = { DOCS_DIRECTORIES };

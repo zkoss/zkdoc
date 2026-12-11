@@ -146,6 +146,12 @@ defaults:
       sidebar:
         nav: "zk_studio_essentials"
   - scope:
+      path: "customers_guide"
+    values:
+      description: "Customer's Guide: licensed software access, professional support, updates, and upgrades for ZK customers."
+      sidebar:
+        nav: "customers_guide"
+  - scope:
       path: "zk_style_customization_guide"
     values:
       description: "ZK Style Customization Guide: theme, skin, and CSS customization for ZK applications."

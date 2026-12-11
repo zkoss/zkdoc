@@ -7,7 +7,7 @@ Certificate number when you submit your question so that we can
 associate you with the right company.
 
 If you do not have remote consulting hours or if you are not sure,
-please read [Customer FAQ](https://www.zkoss.org/wiki/Customers/FAQ#What_is_my_current_ZK_Package.3F)
+please read [Customer FAQ](/customers_guide/customer_faq#what-is-my-current-zk-package)
 or contact us at info@zkoss.org.
 
 # [Find Known Issues](https://tracker.zkoss.org/issues/)

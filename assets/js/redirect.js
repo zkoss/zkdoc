@@ -10,6 +10,7 @@ if (segments.length > 0) {
     var bookName = segments[0];
     // An array of your valid book directories to prevent redirect loops
     var validBooks = [
+        "customers_guide",
         "get_started",
         "zats_essentials",
         "zk_calendar_essentials",

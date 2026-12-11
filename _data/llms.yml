@@ -28,6 +28,9 @@ sections:
       - book: zk_webdriver
       - book: zk_jsp_tags_essentials
       - book: zk_studio_essentials
+  - title: For Customers
+    items:
+      - book: customers_guide
   - title: API Documentation
     items:
       - title: ZK Java API (Javadoc)

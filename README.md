@@ -204,6 +204,11 @@ Path: /zk_studio_essentials/
 Overview: Guide to using ZK Studio IDE for ZK application development.
 Keywords: IDE, development tools, debugging, design, productivity
 
+### Customer's Guide
+Path: /customers_guide/
+Overview: Information for ZK customers on accessing licensed software, requesting professional support, and planning updates and upgrades.
+Keywords: customer, license, support, support hours, upgrade, FAQ
+
 ### ZK Style Customization Guide
 Path: /zk_style_customization_guide/
 Overview: Comprehensive guide to customizing the look and feel of ZK applications.
