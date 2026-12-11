@@ -25,8 +25,6 @@ If you upgrade from ZK 8.5–10.x and want to keep the IceBlue appearance, add t
 
 ZK Theme Pack provides light, dark, and mix-and-match palettes based on IceBlue. Use a Theme Pack version that matches your ZK release. [Theme Pack live demo](https://www.zkoss.org/zkthemepackdemo/).
 
-**Note:** ZK Theme Pack is no longer maintained as of ZK 11. ZK 11 uses Marble as its default theme, which supports CSS variables. If you keep IceBlue and want the look of a Theme Pack theme, see [Theme Pack Themes with IceBlue CSS Variables]({{site.baseurl}}/zk_style_customization_guide/migration_guides/theme_pack_to_iceblue_css_variables).
-
 ## How to Apply
 
 Add the [Theme Pack dependency](#theme-artifact) and select a theme by name in `zk.xml`. [Installation example](#installation).
