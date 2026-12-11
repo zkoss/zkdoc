@@ -66,7 +66,7 @@ next section.
 # Fire Event Directly to Server
 
 If you would like to fire an event to the server directly, you could
-invoke [zAu.send(Event, int)](https://www.zkoss.org/javadoc/latest/jsdoc/_global_/zAu.html).
+invoke [zAu.send(Event, int)](https://www.zkoss.org/javadoc/latest/jsdoc/_global_/zAu.html#send-zk.Event-int-).
 In other words, the event won't go through the target widget's listeners
 and will be sent to the server, no matter if it has a peer component or
 anything else.
