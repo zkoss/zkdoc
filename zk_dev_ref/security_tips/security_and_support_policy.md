@@ -15,7 +15,7 @@ To manage the software supply chain predictably, we categorize our software vers
 Security updates are triaged and delivered based on the lifecycle classification of the software:
 
 - **Active Tier**: Vulnerabilities are addressed continuously via our regular 4–6 month release cadence.
-- **Legacy Tier**: Standard security fixes and third-party dependency updates are batched and systematically back-ported once per year to maintain deployment stability.
+- **Legacy Tier**: Security fixes and third-party dependency updates are batched and backported once per year, provided they remain compatible with the legacy branch’s supported environments and do not introduce breaking changes.
 - **High-Severity Exceptions**: For all supported tiers, critical or high-severity vulnerabilities are fast-tracked outside our scheduled release calendar to ensure rapid remediation.
 - **On-Demand Triage**: If a commercial customer reports an unaddressed security issue, our security team evaluates the report independently to determine if an expedited patch or mitigation guidance can be delivered ahead of the scheduled release.
 
@@ -31,4 +31,4 @@ Once a major version officially reaches its published End-of-Support (EOS) date,
 | ZK 9.x (First released in Dec. 2019) | Legacy Support | Extended from 5-Year Min | December 9, 2027 |
 | ZK 8.x and older (First released in Oct. 2015 or earlier) | Post-Lifecycle | Concluded | Contact Sales for Custom Support |
 
-*(last update: June, 2026)*
+*(last update: Dec, 2026)*
