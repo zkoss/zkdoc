@@ -19,8 +19,6 @@ Security updates are triaged and delivered based on the lifecycle classification
 - **High-Severity Exceptions**: For all supported tiers, critical or high-severity vulnerabilities are prioritized outside our scheduled release calendar. Where a fix cannot be delivered within the affected generation’s supported environment, we provide mitigation guidance and recommend upgrading to the Active Maintenance Generation.
 - **On-Demand Triage**: If a commercial customer reports an unaddressed security issue, our security team evaluates the report independently to determine if an expedited patch or mitigation guidance can be delivered ahead of the scheduled release.
 
-After a generation’s final scheduled maintenance release, critical and high-severity issues reported before its End-of-Support date continue to be addressed through out-of-band patches or mitigation guidance.
-
 For the most complete security coverage, we recommend running the Active Maintenance Generation. Customers with specific security requirements on legacy versions are encouraged to contact us to discuss their options.
 
 ## 3. Post-Lifecycle & Custom Extended Support
