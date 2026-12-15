@@ -1,11 +1,55 @@
 ---
 title: ZK IntelliJ IDEA Plugin
-description: "The ZK IntelliJ IDEA Plugin adds ZUL layout preview, code completion, MVVM binding navigation, live templates, and ZK config validation to IntelliJ IDEA."
+description: "The ZK IntelliJ IDEA Plugin adds ZUL layout preview, ZK 11 completion and checks, code completion, MVVM binding navigation, live templates, and ZK config validation to IntelliJ IDEA."
 ---
 
 The ZK IntelliJ IDEA Plugin is a dedicated tool designed to enhance the development experience for ZK applications within the IntelliJ IDEA environment. It provides robust features such as intelligent code completion, syntax validation, and seamless navigation, helping developers to write ZK applications more efficiently and with greater accuracy.
 
 {% include zkidea-install-button.html %}
+
+# ZK 11 Support
+
+{% include supported-since.html version="2.0.0" %}
+
+Plugin version 2.0.0 completes and checks ZK 11 markup, and it follows the ZK version of each module in your project. It requires IntelliJ IDEA 2023.3 or later.
+
+## ZK 11 Schema
+
+The bundled `zul.xsd` and `zk.xsd` cover ZK 11: its new components, `skeleton`, `stubonlyDescendants`, and the `csp-*` elements of `zk.xml`. Invoke basic code completion (**Code > Code Completion > Basic**) in a `.zul` file or in `zk.xml` to complete them.
+
+![ZK 11 components offered in code completion](/zk_dev_ref/images/zkidea_2_0_0/marketplace-01-zk11-schema.png)
+
+## Completion Follows the Module's ZK Version
+
+Completion reads `zul.xsd` and `zk.xsd` from the ZK jar that each module depends on. A module on ZK 10 is no longer offered ZK 11 components, and the editor flags them if they appear. Only when no ZK jar is found on the module's classpath, for example when ZK is declared but not downloaded yet, does the plugin fall back to the schema it downloaded from zkoss.org at startup, and then to its bundled copy.
+
+![A ZK 10 module flags ZK 11 tags, while a ZK 11 module completes them](/zk_dev_ref/images/zkidea_2_0_0/marketplace-02-version-schema.png)
+
+## Marble Utility Classes
+
+Completion, Quick Documentation (**View > Quick Documentation**), and a spelling warning cover the `z-*` utility classes of Marble. A warning appears only when a class is one edit away from a real one, such as `z-d-flx` for `z-d-flex`, and the quick fix offers the correction. `z-icon-*` classes are not checked.
+
+*   **ZK version:** the module must use ZK 11 or later.
+*   **Theme:** the page's `zk.xml` must not set `org.zkoss.theme.preferred` to a theme other than `marble`. A theme chosen at run time, by cookie or theme-jar priority, cannot be seen, so it counts as Marble.
+*   **ZK 11 declared but not downloaded:** the plugin uses its bundled list, for completion and documentation only, with no warnings.
+
+These classes are checked in `sclass`, in every `*Sclass` attribute of ZUL components, and in `class` on native and XHTML elements. They are not checked in `class`, `zclass` or `style` on ZUL components, or in `@load(...)` and `${...}` values.
+
+![Marble utility class completion with its documentation and a typo warning](/zk_dev_ref/images/zkidea_2_0_0/marketplace-03-utility-classes.png)
+
+## Renamed CSS Variables
+
+ZK 11 renamed some CSS variables. The plugin warns when your code uses a ZK 10 name, such as `--zk-input-disable-color`. The quick fix, `Replace with '<new>'`, changes it to the new name, `--zk-input-disabled-color`, and the IDE's "Fix all" action applies it to the whole file.
+
+The check runs only in ZK 11 modules. It covers `.css` files, `style` attribute values in `.zul` files, and `<style>` content. It skips `.css.dsp` and `.less` files, and in `.zul` files it skips other attributes, comments and zscript. To change its severity, use *Settings > Editor > Inspections > ZK*.
+
+![A warning and one-step fix for a renamed ZK 11 CSS variable](/zk_dev_ref/images/zkidea_2_0_0/marketplace-04-renamed-css-variables.png)
+
+## stubonlyDescendants Names
+
+Invoke basic code completion (**Code > Code Completion > Basic**) in the value of `stubonlyDescendants` to complete component names. An unknown name gets the warning "Unknown ZUL component name". Managed children such as `row`, `listitem`, `treeitem`, `tab` and `comboitem` get a weak warning. Candidates follow the module's schema, so they depend on the ZK version. Values `*`, `null` and empty values, `@...` bindings, and `${...}` are not checked.
+
+![ZUL component names completed in stubonlyDescendants, with unknown names flagged](/zk_dev_ref/images/zkidea_2_0_0/marketplace-05-stubonly-descendants.png)
 
 # Layout Preview for ZUL Files
 
@@ -47,7 +91,15 @@ Two consequences follow from that boundary, and they explain almost everything y
 
 ![Edit, save, and the preview refreshes](/zk_dev_ref/images/zul_preview_loop.gif)
 
-Only `.zul` files get the split editor. Other ZK XML files such as `zk.xml` and `lang-addon.xml` keep the plain XML editor.
+Only `.zul` files get the split editor. Other ZK XML files such as `zk.xml` and `lang-addon.xml` keep the plain XML editor. Saving `zk.xml` refreshes the preview; see *Applying zk.xml* below.
+
+## Applying zk.xml
+
+{% include supported-since.html version="2.0.0" %}
+
+The preview applies the preferred theme, `<theme-uri>` and `<embed>` of your project's `WEB-INF/zk.xml`. Saving `zk.xml` refreshes the preview. Only an allow-listed set of rendering-only settings is applied. A setting that names a class is dropped, and a refused setting appears as a notice bar that you can dismiss.
+
+![Layout Preview rendered with the theme from zk.xml](/zk_dev_ref/images/zkidea_2_0_0/marketplace-11-zkxml-preview.png)
 
 ## What Renders and What Doesn't
 
@@ -71,7 +123,7 @@ The preview renders when all of the following hold. Otherwise the pane explains 
 
 *   **ZK on the module's IntelliJ classpath.** The `.zul` file's module must have at least one ZK jar on its resolved runtime classpath as IntelliJ sees it. Declaring ZK as a Maven or Gradle dependency gives you this automatically; a hand-configured module works too if ZK is attached as a module library. ZK sitting only in `WEB-INF/lib` on disk is not enough.
 *   **An embedded browser (JCEF).** The preview draws in the IDE's embedded browser. See *When JCEF is Unavailable* below if your IDE runtime has it disabled.
-*   **No build tool at render time.** The preview never runs Maven or Gradle and never reads `pom.xml` or `build.gradle`. It reads only IntelliJ's resolved project model, and the render helper is bundled inside the plugin.
+*   **No build tool at render time.** The preview never runs Maven or Gradle and never reads `pom.xml` or `build.gradle`. It reads IntelliJ's resolved project model instead, plus your project's `WEB-INF/zk.xml` for the settings described in *Applying zk.xml*. The render helper is bundled inside the plugin.
 *   **No particular project JDK.** The helper needs Java 17 and uses your project SDK when that SDK is 17 or newer; otherwise it quietly falls back to the IDE's own runtime. A project on JDK 8 or 11 previews normally.
 
 ## Supported Project Layouts
@@ -120,6 +172,12 @@ ZK jars: zkmax-10.1.0-jakarta.jar, zkex-10.1.0-jakarta.jar, zk-10.1.0-jakarta.ja
 
 The last three lines are what make a report actionable: the jar list shows the ZK version, CE versus EE, and any dependency that failed to resolve (a missing `zkex` shows up as an absence), while the layout line explains include and `~./` failures. Only ZK jar file names are listed, never full paths and never your other dependencies.
 
+## Redirects Are Explained
+
+{% include supported-since.html version="2.0.0" %}
+
+A page that navigates away on its first paint, for example through `Executions.sendRedirect` in an initiator, a zscript or a controller, shows where it went and why instead of a bare "not found".
+
 ## When JCEF is Unavailable
 
 If the embedded browser cannot run, the pane names the cause instead of just failing, and offers a way through.
@@ -133,7 +191,7 @@ Switch the boot runtime to a JetBrains Runtime through **Help > Find Action > Ch
 *   **First paint only.** Server-side listeners and AU updates such as paging, sorting, and tree expansion are not simulated.
 *   **No user-class fidelity.** ViewModels, composers, and converters never load, so MVVM values are placeholders and `@command` is unwired. This is the isolation guarantee, not a gap to be closed later.
 *   **Refresh on save**, not on keystroke.
-*   **Idle helper JVMs.** One helper per distinct docroot and classpath pair stays up until the project closes.
+*   **Idle helper JVMs.** One helper per distinct docroot and classpath pair runs while an open preview uses it. It stops about 30 seconds after its last preview closes, and a build or dependency change stops helpers that no open preview uses.
 
 ## Troubleshooting
 
@@ -161,6 +219,40 @@ The plugin offers comprehensive support for ZUL files, the core of ZK's UI defin
     {% include supported-since.html version="0.1.2" %}
     Quickly navigate from a component tag or a view model reference in your ZUL file directly to the corresponding Java class or method declaration in your project.
     ![Go to declaration](/zk_dev_ref/images/go_to_declaration.png)
+
+## ctrlKeys Completion
+
+{% include supported-since.html version="2.0.0" %}
+
+Invoke basic code completion (**Code > Code Completion > Basic**) after `#` in a `ctrlKeys` value to complete key names such as `home`, `end`, `f1` and `tab`. Each invalid token gets a warning, for example `Unknown navigation key "#pageup"`. Completion does not open automatically while you type.
+
+![ctrlKeys completion and an invalid-key warning](/zk_dev_ref/images/zkidea_2_0_0/marketplace-06-ctrlkeys.png)
+
+## Event Listeners in the Gutter
+
+{% include supported-since.html version="2.0.0" %}
+
+A component with event listeners gets a gutter icon. Hovering shows a summary. Clicking opens a popup that lists every listener, and choosing one jumps to its handler. The list covers the `on*` attributes and `<attribute name="onXxx">`, `@command` and `@global-command`, `forward`, `@Listen` in a `SelectorComposer`, `onX$id` in a `GenericForwardComposer`, plain `onX` in a `GenericComposer`, and client `w:onXxx` listeners. You can also reach the list through *Navigate > Related Symbol*.
+
+The analysis is static, so nothing runs. A listener that cannot be determined statically, such as one added with `addEventListener` in code, is shown with "(cannot be determined)". Two inspections are on by default: an `@Listen` selector that matches no component, and a `forward` target that does not exist in the ID space. To hide the icon, turn off *Settings > Editor > General > Gutter Icons > ZK event listeners*.
+
+![Gutter popup listing the event listeners of a component](/zk_dev_ref/images/zkidea_2_0_0/marketplace-08-event-listeners.png)
+
+## Implicit Objects and Component IDs in zscript
+
+{% include supported-since.html version="2.0.0" %}
+
+Inside `on*` attribute values, `<attribute name="onXxx">` and `<zscript>`, basic code completion (**Code > Code Completion > Basic**) offers the implicit objects (`self`, `page`, `event`, `session`, and others) and the IDs of the components the code can reach, nearest ID space first. Only names are offered: nothing after a `.`, and nothing inside strings or comments. IDs that are not Java identifiers are not offered.
+
+![Implicit objects and component IDs offered in an onClick handler](/zk_dev_ref/images/zkidea_2_0_0/marketplace-09-zscript.png)
+
+## custom-attributes Completion
+
+{% include supported-since.html version="2.0.0" %}
+
+Inside `<custom-attributes>`, basic code completion (**Code > Code Completion > Basic**) completes attribute names and their values. Names include the ZK library properties that can be set at page or component scope; typing `rod`, for example, finds `org.zkoss.zul.listbox.rod`. Each item shows its default value, the ZK version it appeared in, an EE marker where it applies, and its restrictions. Only properties introduced at or before your module's ZK version are offered, and all are offered when the version is unknown. Values are completed for `scope`, `composite`, `true`/`false` and enumerated values. Nothing is validated.
+
+![Completion of custom-attributes names with their defaults and ZK versions](/zk_dev_ref/images/zkidea_2_0_0/marketplace-10-custom-attributes.png)
 
 # ZK Configuration File Support
 
@@ -200,6 +292,19 @@ For developers using the MVVM (Model-View-ViewModel) pattern, the plugin provide
 *   **ViewModel Property Completion**: Get smart suggestions for properties and methods based on the current ViewModel's type.
 *   **Command Name Completion**: Offers a list of valid `@Command` and `@GlobalCommand` names defined in the active ViewModel.
 *   **Scope Variable Completion**: Suggests available variables from different ZK scopes, including ViewModel IDs, template variables (e.g., `each`), and custom attributes.
+
+## ViewModel Hint Comment
+{% include supported-since.html version="2.0.0" %}
+
+When a ViewModel comes from a runtime expression such as `@init(arg.viewModel)`, the IDE cannot read its class. Add a comment as the first non-whitespace child of the tag that has the `viewModel` attribute, naming the class:
+
+```xml
+<!-- @init('com.example.FooVM') -->
+```
+
+ZK ignores the comment at runtime. The IDE uses it for navigation and completion of the ViewModel, its properties and its commands. The class name in the comment can be navigated and renamed, and a misspelled name is reported as an error. The comment must be exactly the `@init('...')` call. A resolvable literal `@init('...')` in the attribute takes priority over it.
+
+![A hint comment that makes the ViewModel's properties complete](/zk_dev_ref/images/zkidea_2_0_0/marketplace-07-viewmodel-hint.png)
 
 # Live Templates
 
@@ -241,3 +346,9 @@ You can create new ZK projects easily using the bundled ZK Maven archetypes. Thi
 A "ZK Feedback" menu is available under the "Help" menu in IntelliJ IDEA. This provides convenient links to customer support, documentation, and a bug reporting form.
 
 ![Zk feedback menu](/zk_dev_ref/images/zk_feedback_menu.png)
+
+## Reporting Plugin Errors
+
+{% include supported-since.html version="2.0.0" %}
+
+Exceptions and freezes attributed to the plugin can be sent to JetBrains Marketplace from the IDE's error dialog, through the platform's own error submitter. If you have enabled automatic error reporting to JetBrains, the report is sent without asking.
