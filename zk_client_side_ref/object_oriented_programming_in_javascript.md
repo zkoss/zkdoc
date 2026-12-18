@@ -30,7 +30,7 @@ such as
 ```
 
 You rarely need to define it explicitly, but, if you want, you could use
-[\_global\_.zk#$package(_global_.String)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/\_global\_.zk.html#$package(_global_.String)).
+[\_global\_.zk#$package(_global_.String)](https://www.zkoss.org/javadoc/latest/jsdoc/functions/zk.html#$package(_global_.String)).
 For example,
 
 ```javascript
@@ -39,21 +39,21 @@ zk.$package('com.foo');
 
 Similarly, you could, though rarely needed, import a package by the use
 of
-[\_global\_.zk#$import(_global_.String)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/\_global\_.zk.html#$import(_global_.String)).
+[\_global\_.zk#$import(_global_.String)](https://www.zkoss.org/javadoc/latest/jsdoc/functions/zk.html#$import(_global_.String)).
 
 Notice that, if the package is not loaded yet,
-[\_global\_.zk#$import(_global_.String)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/\_global\_.zk.html#$import(_global_.String))
+[\_global\_.zk#$import(_global_.String)](https://www.zkoss.org/javadoc/latest/jsdoc/functions/zk.html#$import(_global_.String))
 won't load the package but returns null.
 
 ## Load Packages
 
 To force one or multiple packages to load, you could use
-[\_global\_.zk#load(_global_.String, _global_.Function)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/\_global\_.zk.html#load(_global_.String, _global_.Function)).
+[\_global\_.zk#load(_global_.String, _global_.Function)](https://www.zkoss.org/javadoc/latest/jsdoc/functions/zk.html#load(_global_.String, _global_.Function)).
 Since ZK loads the packages asynchronously, you cannot access any of the
 code right after the invocation of
-[\_global\_.zk#load(_global_.String, _global_.Function)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/\_global\_.zk.html#load(_global_.String, _global_.Function)).
+[\_global\_.zk#load(_global_.String, _global_.Function)](https://www.zkoss.org/javadoc/latest/jsdoc/functions/zk.html#load(_global_.String, _global_.Function)).
 Rather, you should specify the code in the second argument as a function
-([\_global\_.Function](https://www.zkoss.org/javadoc/latest/jsdoc/classes/\_global\_.Function.html)). For example,
+(`_global_.Function`). For example,
 
 ```javascript
 zk.load("zul.inp, zul.layout", function () { //load zul.inp and zul.layout
@@ -68,9 +68,9 @@ new zul.inp.Textbox({value: 'foo'}); //WRONG! zul.inp not loaded yet
 
 If you have some code that should execute when a particular package is
 loaded, you could use
-[\_global\_.zk#afterLoad(_global_.String, _global_.Function)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/\_global\_.zk.html#afterLoad(_global_.String, _global_.Function)).
+[\_global\_.zk#afterLoad(_global_.String, _global_.Function)](https://www.zkoss.org/javadoc/latest/jsdoc/functions/zk.html#afterLoad(_global_.String, _global_.Function)).
 Unlike
-[\_global\_.zk#load(_global_.String, _global_.Function)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/\_global\_.zk.html#load(_global_.String, _global_.Function)),
+[\_global\_.zk#load(_global_.String, _global_.Function)](https://www.zkoss.org/javadoc/latest/jsdoc/functions/zk.html#load(_global_.String, _global_.Function)),
 it won't force the package(s) to load. Rather, it only registers a
 function that is called when the specified package(s) is loaded by
 others.
@@ -95,7 +95,7 @@ not loaded yet.
 
 If the customization requires a lot of codes and you prefer to put it in
 a separate package, you could use
-[\_global\_.zk#depends(_global_.String, _global_.String)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/\_global\_.zk.html#depends(_global_.String, _global_.String))
+[\_global\_.zk#depends(_global_.String, _global_.String)](https://www.zkoss.org/javadoc/latest/jsdoc/functions/zk.html#depends(_global_.String, _global_.String))
 as follows.
 
 ```javascript
@@ -108,13 +108,13 @@ In other words, `com.foo` will be loaded when `zul.inp` is loaded.
 # The JavaScript Class
 
 The root of the class hierarchy is
-[zk.Object](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Object.html). To define a new class,
+[zk.Object](https://www.zkoss.org/javadoc/latest/jsdoc/types/zk.Object.html). To define a new class,
 you have to extend from it or one of the deriving classes.
 
 ## Define a Class
 
 To define a new class, you could use
-[\_global\_.zk#$extends(zk.Class, _global_.Map, _global_.Map)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/\_global\_.zk.html#$extends(zk.Class, _global_.Map, _global_.Map)).
+[\_global\_.zk#$extends(zk.Class, _global_.Map, _global_.Map)](https://www.zkoss.org/javadoc/latest/jsdoc/functions/zk.html#$extends(zk.Class, _global_.Map, _global_.Map)).
 
 ```javascript
 zk.$package('com.foo');
@@ -135,7 +135,7 @@ com.foo.Location = zk.$extends(zk.Object, {
 ```
 
 The first argument of
-[\_global\_.zk#$extends(zk.Class, _global_.Map, _global_.Map)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/\_global\_.zk.html#$extends(zk.Class, _global_.Map, _global_.Map))
+[\_global\_.zk#$extends(zk.Class, _global_.Map, _global_.Map)](https://www.zkoss.org/javadoc/latest/jsdoc/functions/zk.html#$extends(zk.Class, _global_.Map, _global_.Map))
 is the base class to extend from. In this case, we extend from
 `zk.Object`. The second argument is the (non-static) members of the
 class. In this case, we define two data members (x and y) and one method
@@ -153,9 +153,9 @@ class object, unlike Java, is not an instance of another class. See more
 ## Access Methods of Superclass
 
 To access the superclass's method, you have to use
-[zk.Object#$super(_global_.String, zk.Object...)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Object.html#$super(_global_.String, zk.Object...))
+[zk.Object#$super(_global_.String, zk.Object...)](https://www.zkoss.org/javadoc/latest/jsdoc/types/zk.Object.html#$super(_global_.String, zk.Object...))
 or
-[zk.Object#$supers(_global_.String, _global_.Array)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Object.html#$supers(_global_.String, _global_.Array)).
+[zk.Object#$supers(_global_.String, _global_.Array)](https://www.zkoss.org/javadoc/latest/jsdoc/types/zk.Object.html#$supers(_global_.String, _global_.Array)).
 
 ```javascript
 com.foo.ShiftLocation = zk.$extends(com.foo.Location, {
@@ -167,7 +167,7 @@ com.foo.ShiftLocation = zk.$extends(com.foo.Location, {
 ```
 
 As shown above, `$super` is a method (inherited from
-[zk.Object](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Object.html)) to invoke a method
+[zk.Object](https://www.zkoss.org/javadoc/latest/jsdoc/types/zk.Object.html)) to invoke a method
 defined in the superclass. The first argument is the method name to
 invoke, and the rest of the arguments are what to pass to the
 superclass's method.
@@ -187,7 +187,7 @@ distance: function (loc) {
 ## Constructor
 
 Unlike Java, the constructor is always called
-[zk.Object#$init()](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Object.html#$init()), and it
+[zk.Object#$init()](https://www.zkoss.org/javadoc/latest/jsdoc/types/zk.Object.html#$init()), and it
 won't invoke the superclass's constructor automatically.
 
 ```javascript
@@ -214,7 +214,7 @@ com.foo.ShiftLocation = zk.$extends(com.foo.Location, {
 
 The class metainfo is available in the class object, which is returned
 from
-[\_global\_.zk#$extends(zk.Class, _global_.Map, _global_.Map)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/\_global\_.zk.html#$extends(zk.Class, _global_.Map, _global_.Map)).
+[\_global\_.zk#$extends(zk.Class, _global_.Map, _global_.Map)](https://www.zkoss.org/javadoc/latest/jsdoc/functions/zk.html#$extends(zk.Class, _global_.Map, _global_.Map)).
 With the class object, you can access the static members, examine the
 class hierarchy and so on.
 
@@ -223,9 +223,9 @@ A class is an instance of [zk.Class](https://www.zkoss.org/javadoc/latest/jsdoc/
 ## \$instanceof
 
 To test if an object is an instance of a class, use
-[zk.Object#$instanceof(zk.Class)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Object.html#$instanceof(zk.Class)),
+[zk.Object#$instanceof(zk.Class)](https://www.zkoss.org/javadoc/latest/jsdoc/types/zk.Object.html#$instanceof(zk.Class)),
 or
-[zk.Object#isInstance(zk.Object)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Object.html#isInstance(zk.Object)).
+[zk.Object#isInstance(zk.Object)](https://www.zkoss.org/javadoc/latest/jsdoc/types/zk.Object.html#isInstance(zk.Object)).
 
 ```javascript
 if (f.$instanceof(com.foo.Location)) {
@@ -237,7 +237,7 @@ if (com.foo.Location.isInstance(f)) { //the same as above
 ## \$class
 
 Each object has a data member called
-[zk.Object#$class](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Object.html#$class), that
+[zk.Object#$class](https://www.zkoss.org/javadoc/latest/jsdoc/types/zk.Object.html#$class), that
 refers to the class it was instantiated from.
 
 ```javascript
@@ -272,9 +272,9 @@ MyDerive.static0(); //OK
 ### isInstance and isAssignableFrom
 
 In addition to static members, each class has two important methods,
-[zk.Object#isInstance(zk.Object)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Object.html#isInstance(zk.Object))
+[zk.Object#isInstance(zk.Object)](https://www.zkoss.org/javadoc/latest/jsdoc/types/zk.Object.html#isInstance(zk.Object))
 and
-[zk.Object#isAssignableFrom(zk.Class)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Object.html#isAssignableFrom(zk.Class)).
+[zk.Object#isAssignableFrom(zk.Class)](https://www.zkoss.org/javadoc/latest/jsdoc/types/zk.Object.html#isAssignableFrom(zk.Class)).
 
 ```javascript
 zk.log(com.foo.Location.isAssignableFrom(com.foo.ShiftLocation)); //true
@@ -341,7 +341,7 @@ $define: {
 which defines four methods: getLocation, setLocation, getLabel and
 setLabel. In addition, setLabel() will invoke the specified function
 when it is called. For more information, please refer to
-[\_global\_.zk#$extends(zk.Class, _global_.Map, _global_.Map)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/\_global\_.zk.html#$extends(zk.Class, _global_.Map, _global_.Map)).
+[\_global\_.zk#$extends(zk.Class, _global_.Map, _global_.Map)](https://www.zkoss.org/javadoc/latest/jsdoc/functions/zk.html#$extends(zk.Class, _global_.Map, _global_.Map)).
 
 However, if a property is read-only, you can still declare it without
 `get`:
@@ -427,7 +427,7 @@ $init: function (widget) {
 ```
 
 - Data member defined in the second argument of
-  [\_global\_.zk#$extends(zk.Class, _global_.Map, _global_.Map)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/\_global\_.zk.html#$extends(zk.Class, _global_.Map, _global_.Map))
+  [\_global\_.zk#$extends(zk.Class, _global_.Map, _global_.Map)](https://www.zkoss.org/javadoc/latest/jsdoc/functions/zk.html#$extends(zk.Class, _global_.Map, _global_.Map))
   are initialized only once. For example, an empty array is assigned to
   the definition of `MyClass` when the class is defined in the following
   example.

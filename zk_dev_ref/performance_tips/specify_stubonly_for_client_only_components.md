@@ -64,7 +64,7 @@ Choose names only for components the server no longer needs after rendering. Avo
 
 When a component is stub only, it will be replaced with a special
 component called a stub component
-([org.zkoss.zk.ui.StubComponent](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/StubComponent.html)) after rendered. In
+([org.zkoss.zk.ui.StubComponent](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/sys/StubComponent.html)) after rendered. In
 addition, the adjacent stub components might be merged to minimize the
 memory further. Thus, the application should not access the component
 again on the server, if it is specified as stub only.

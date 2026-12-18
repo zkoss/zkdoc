@@ -33,7 +33,7 @@ ZK determines the current locale in the following sequence:
     use it.
 2.  It checks if an attribute called `org.zkoss.web.preferred.locale`
     defined in the Servlet context (or
-    [org.zkoss.zk.ui.Application](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Application.html)). If
+    [org.zkoss.zk.ui.WebApp](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/WebApp.html)). If
     so, use it.
 3.  It checks if a property called `org.zkoss.web.preferred.locale`
     defined in the library property (i.e.,

@@ -72,7 +72,7 @@ For example,
 
 # Browser Control
 
-[org.zkoss.ui.util.Clients](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/ui/util/Clients.html) has utilities to control
+[org.zkoss.ui.util.Clients](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/util/Clients.html) has utilities to control
 the client's visual presentation (more precisely, the browser window),
 such as printing, submitting, resizing and so on. For example, you can
 scroll the browser window (aka., the desktop) as follows.
@@ -83,7 +83,7 @@ scroll the browser window (aka., the desktop) as follows.
 
 Here we describe some special controls that are worth noticing. For
 complete functionality, please refer to
-[org.zkoss.ui.util.Clients](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/ui/util/Clients.html).
+[org.zkoss.ui.util.Clients](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/util/Clients.html).
 
 ## Warn Users When Leaving a Page
 
@@ -221,4 +221,4 @@ that support this HTML 5 API.
 | Version | Date           | Content                                                                                        |
 |---------|----------------|------------------------------------------------------------------------------------------------|
 | 5.0.8   | June, 2010     | [org.zkoss.zk.ui.util.Clients#log(java.lang.String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/util/Clients.html#log(java.lang.String)) was introduced. |
-| 6.5.1   | November, 2012 | [org.zkoss.zk.ui.util.VisibilityChangeEvent](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/util/VisibilityChangeEvent.html) was introduced.                  |
+| 6.5.1   | November, 2012 | [org.zkoss.zk.ui.util.VisibilityChangeEvent](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/event/VisibilityChangeEvent.html) was introduced.                  |

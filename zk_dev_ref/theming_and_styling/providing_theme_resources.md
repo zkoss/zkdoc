@@ -120,7 +120,7 @@ The idea is simple: when
 is called, we **inject** a special fragment to denote the content, such
 that each different theme is represented with a different URL. The
 injection can be done easily with the inner class called
-[org.zkoss.zk.ui.util.ThemeProvider.Aide](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/util/ThemeProvider/Aide.html). For example,
+[org.zkoss.zk.ui.util.ThemeProvider.Aide](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/util/ThemeProvider.Aide.html). For example,
 
 ```java
 final String fsc = getFontSizeCookie(exec);
@@ -138,8 +138,8 @@ if (fsc != null && fsc.length() > 0) {
 Then, we can retrieve the fragment we encoded into the URI later when
 [org.zkoss.zk.ui.util.ThemeProvider#beforeWCS(org.zkoss.zk.ui.Execution, java.lang.String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/util/ThemeProvider.html#beforeWCS(org.zkoss.zk.ui.Execution,java.lang.String))
 is called. It can be done easily by use of
-[org.zkoss.zk.ui.util.ThemeProvider.Aide#decodeURI(java.lang.String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/util/ThemeProvider/Aide.html#decodeURI(java.lang.String)).
-[org.zkoss.zk.ui.util.ThemeProvider.Aide#decodeURI(java.lang.String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/util/ThemeProvider/Aide.html#decodeURI(java.lang.String))
+[org.zkoss.zk.ui.util.ThemeProvider.Aide#decodeURI(java.lang.String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/util/ThemeProvider.Aide.html#decodeURI(java.lang.String)).
+[org.zkoss.zk.ui.util.ThemeProvider.Aide#decodeURI(java.lang.String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/util/ThemeProvider.Aide.html#decodeURI(java.lang.String))
 returns a two-element array if the fragment is found. The first element
 is the URI without fragment, and the second element is the fragment. For
 example,
@@ -242,7 +242,7 @@ public class CacheableThemeProvider implements ThemeProvider{
 # How to Specify the Media Types
 
 In addition to String instances, you can return instances of
-[org.zkoss.web.servlet.StyleSheet](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/web/servlet/StyleSheet.html) in the returned
+[org.zkoss.web.servlet.StyleSheet](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/html/StyleSheet.html) in the returned
 collection of
 [org.zkoss.zk.ui.util.ThemeProvider#getThemeURIs(org.zkoss.zk.ui.Execution,java.util.List)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/util/ThemeProvider.html#getThemeURIs(org.zkoss.zk.ui.Execution,java.util.List)),
 such that you can control more about the generated CSS link. For
@@ -260,4 +260,4 @@ public Collection getThemeURIs(Execution exec, List uris) {
 
 | Version | Date      | Content                                                                            |
 |---------|-----------|------------------------------------------------------------------------------------|
-| 5.0.3   | June 2010 | The media type was allowed in [org.zkoss.web.servlet.StyleSheet](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/web/servlet/StyleSheet.html). |
+| 5.0.3   | June 2010 | The media type was allowed in [org.zkoss.web.servlet.StyleSheet](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/html/StyleSheet.html). |

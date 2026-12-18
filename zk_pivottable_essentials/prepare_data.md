@@ -147,7 +147,7 @@ Note:
   numeric, or count their numbers otherwise.
 - A summary is represented by interface
   [Calculator](http://www.zkoss.org/javadoc/latest/zkpvt/org/zkoss/pivot/Calculator.html).
-- [Calculators](http://www.zkoss.org/javadoc/latest/zkpvt/org/zkoss/pivot/Calculators.html)
+- `Calculators`
   is a utility class which provides a set of predefined
   [Calculator](http://www.zkoss.org/javadoc/latest/zkpvt/org/zkoss/pivot/Calculator.html).
 

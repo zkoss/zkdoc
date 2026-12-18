@@ -228,7 +228,7 @@ result of a servlet. This is the most suitable for usage if you would
 like to:
 
 1.  Include a non-ZUML page
-2.  Use a page ([org.zkoss.zul.Page](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Page.html))
+2.  Use a page ([org.zkoss.zul.Page](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Page.html))
     to encapsulate a ZUML page[^1][^2]
 
 The limitation of
@@ -290,7 +290,7 @@ refer to the [Embed ZK Component in Foreign Framework]({{site.baseurl}}/zk_dev_r
 section.
 
 [^1]: You have to specify `mode="defer"` to create a
-    [org.zkoss.zul.Page](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Page.html) instance.
+    [org.zkoss.zul.Page](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Page.html) instance.
 
 [^2]: Whether a page is required really depends on developer's
     preference. Introducing a page is more complicated but logically

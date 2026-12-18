@@ -205,11 +205,11 @@ For more information, please refer to [ZK Configuration Reference]({{site.baseur
 
 Use SLF4J API for logging instead.
 
-Class: [org.zkoss.util.logging.Log](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/util/logging/Log.html)
+Class: `org.zkoss.util.logging.Log`
 
 The logger used by ZK is based on the standard logger,
 `java.util.logging.Logger`. However, we wrap it as
-[org.zkoss.util.logging.Log](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/util/logging/Log.html) to make it more efficient.
+`org.zkoss.util.logging.Log` to make it more efficient.
 
 > ------------------------------------------------------------------------
 >

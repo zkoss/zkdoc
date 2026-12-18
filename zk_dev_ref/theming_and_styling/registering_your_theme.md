@@ -19,7 +19,7 @@ Themes.register("custom");
 
 Starting from ZK 6.5.2, theme resources could also be retrieved from a
 folder. To indicate that a theme is folder-based, please use
-[org.zkoss.web.theme.StandardTheme.ThemeOrigin](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/web/theme/StandardTheme/ThemeOrigin.html) to
+[org.zkoss.web.theme.StandardTheme.ThemeOrigin](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/web/theme/StandardTheme.ThemeOrigin.html) to
 specify the origin of the theme resources, like below.
 
 ```java

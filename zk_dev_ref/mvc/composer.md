@@ -79,7 +79,7 @@ ZUL:
 ```
 
 In addition to wiring components via identifiers, you could wire by a
-CSS3-like selector ([org.zkoss.zk.ui.select.Selector](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/select/Selector.html)),
+CSS3-like selector ([org.zkoss.zk.ui.select.Selector](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/select/impl/Selector.html)),
 such as
 
 - `@Wire("#foo")`
@@ -234,7 +234,7 @@ Then, you could access it as follows.
 ### Wire Spring-managed beans
 
 Here is another example that we wire Spring-managed beans with the
-[org.zkoss.zk.ui.select.WireVariable](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/select/WireVariable.html)
+[org.zkoss.zk.ui.select.WireVariable](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/select/annotation/WireVariable.html)
 annotation.
 
 ```java
@@ -252,7 +252,7 @@ public class UsersComposer extends SelectorComposer<Window> {
 where we register a variable resolver called
 [org.zkoss.zkplus.spring.DelegatingVariableResolver](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zkplus/spring/DelegatingVariableResolver.html)
 with the
-[org.zkoss.zk.ui.select.VariableResolver](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/select/VariableResolver.html)
+[org.zkoss.zk.ui.select.VariableResolver](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/select/annotation/VariableResolver.html)
 annotation. As its name suggests,
 [org.zkoss.zkplus.spring.DelegatingVariableResolver](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zkplus/spring/DelegatingVariableResolver.html)
 will be used to retrieve Spring-managed beans when `@WireVariable` is

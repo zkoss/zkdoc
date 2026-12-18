@@ -5,7 +5,7 @@ description: "GoldenPanel is the only child type of GoldenLayout. It allows you 
 
 - **Demonstration:** [GoldenPanel](https://www.zkoss.org/zkdemo/layout/goldenlayout)
 - **Java API:** [org.zkoss.zkmax.zul.GoldenPanel](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zkmax/zul/GoldenPanel.html)
-- **JavaScript API:** [zkmax.goldenlayout.GoldenPanel](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zkmax.goldenlayout.GoldenPanel.html)
+- **JavaScript API:** [zkmax.goldenlayout.GoldenPanel](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zkmax.layout.GoldenPanel.html)
 
 <!--REQUIRED ZK EDITION: EE -->
 {% include edition-availability.html edition="ee" %}

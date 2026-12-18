@@ -15,7 +15,7 @@ By plugging in an AU service, you could
 - Handle application-specific AU requests
 
 To plug an AU service to a desktop, you could invoke
-[org.zkoss.zk.ui.sys.Desktop#addListener(java.lang.Object)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/sys/Desktop.html#addListener(java.lang.Object)).
+[org.zkoss.zk.ui.sys.Desktop#addListener(java.lang.Object)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Desktop.html#addListener(java.lang.Object)).
 You could plug as many AU services as you want. Once plugged, all AU
 requests will go through the AU services (unless it was ignored by other
 AU service).

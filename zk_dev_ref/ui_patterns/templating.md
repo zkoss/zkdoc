@@ -6,7 +6,7 @@ description: "Templating is a technique that allows developers to define UI frag
 Templating is a technique that allows developers to define UI fragments,
 and how to assemble them into a complete UI at runtime. With ZK, it can
 be done by the use of annotations and composers (or initators,
-[org.zkoss.zk.ui.utilInitiator](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/utilInitiator.html)).
+[org.zkoss.zk.ui.utilInitiator](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/util/Initiator.html)).
 
 In general, templating can be done by specifying the name of a fragment
 as [annotations]({{site.baseurl}}/zk_dev_ref/annotations/annotations) in a

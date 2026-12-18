@@ -97,7 +97,7 @@ in the image below:
 ```
 
 In this case, we can retrieve `UploadAgent` from
-[org.zkoss.zk.ui.DesktopAgent](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/DesktopAgent.html). Following is a typical
+`org.zkoss.zk.ui.DesktopAgent`. Following is a typical
 example of file uploading with
 [org.zkoss.zul.Fileupload#get()](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Fileupload.html#get()):
 
@@ -115,7 +115,7 @@ public void test() throws Exception {
 ```
 
 - **Line 14-15**: After triggering an event leading to an uploading
-  operation, we can cast [org.zkoss.zk.ui.DesktopAgent](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/DesktopAgent.html)
+  operation, we can cast `org.zkoss.zk.ui.DesktopAgent`
   as a `UploadAgent` for uploading.
 - **Line 16-17**: We can also upload multiple files at once using
   [org.zkoss.zul.Fileupload#get()](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Fileupload.html#get()).

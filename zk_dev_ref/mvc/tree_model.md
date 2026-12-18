@@ -378,7 +378,7 @@ And, the result looks like this:
 
 # Sorting
 
-`Interface: `[`org.zkoss.zul.ext.Sortable`](https://www.zkoss.org/javadoc/latest/zk/`org/zkoss/zul/ext/Sortable`.html)  
+`Interface: `[`org.zkoss.zul.ext.Sortable`](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/ext/Sortable.html)  
 `Implementation: You have to implement it explicitly`
 
 To support the sorting, the model must implement
@@ -404,8 +404,8 @@ to sort in the order specified in the `ascending` parameter.
 
 # Selection
 
-`Interface: `[`org.zkoss.zul.ext.TreeSelectableModel`](https://www.zkoss.org/javadoc/latest/zk/`org/zkoss/zul/ext/TreeSelectableModel`.html)  
-`Implementation: Implemented by `[`org.zkoss.zul.AbstractTreeModel`](https://www.zkoss.org/javadoc/latest/zk/`org/zkoss/zul/AbstractTreeModel`.html)
+`Interface: `[`org.zkoss.zul.ext.TreeSelectableModel`](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/ext/TreeSelectableModel.html)  
+`Implementation: Implemented by `[`org.zkoss.zul.AbstractTreeModel`](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/AbstractTreeModel.html)
 
 If your data model also provides the collection of selected elements,
 you shall also implement
@@ -449,7 +449,7 @@ implement a class for the
 to tell the data model which items are selectable and what it will
 perform a "select all" function with. The following implementation which
 extends
-[org.zkoss.zul.AbstractTreeModel.DefaultSelectionControl](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/AbstractTreeModel/DefaultSelectionControl.html)
+[org.zkoss.zul.AbstractTreeModel.DefaultSelectionControl](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/AbstractTreeModel.DefaultSelectionControl.html)
 is a simple example to change "selectable" items.
 
 Please note that if your data model is much larger, you may implement on
@@ -466,8 +466,8 @@ model.setSelectionControl(new AbstractTreeModel.DefaultSelectionControl(model) {
 
 # Open Tree Nodes
 
-`Interface: `[`org.zkoss.zul.ext.TreeOpenableModel`](https://www.zkoss.org/javadoc/latest/zk/`org/zkoss/zul/ext/TreeOpenableModel`.html)  
-`Implementation: Implemented by `[`org.zkoss.zul.AbstractTreeModel`](https://www.zkoss.org/javadoc/latest/zk/`org/zkoss/zul/AbstractTreeModel`.html)
+`Interface: `[`org.zkoss.zul.ext.TreeOpenableModel`](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/ext/TreeOpenableModel.html)  
+`Implementation: Implemented by `[`org.zkoss.zul.AbstractTreeModel`](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/AbstractTreeModel.html)
 
 By default, all tree nodes are closed. To control whether to open a tree
 node, you could implement
@@ -528,7 +528,7 @@ DefaultTreeModel model2 = new DefaultTreeModel(root, true);
 
 [^1]: [org.zkoss.zul.DefaultTreeModel](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/DefaultTreeModel.html) is available
     since 5.0.6. For 5.0.5 or prior, please use
-    [org.zkoss.zul.SimpleModel](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/SimpleModel.html), which is similar
+    `org.zkoss.zul.SimpleModel`, which is similar
     except it assumes the tree structure is immutable
 
 [^2]: [org.zkoss.zul.TreeModel#getIndexOfChild(java.lang.Object, java.langObject)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/TreeModel.html)

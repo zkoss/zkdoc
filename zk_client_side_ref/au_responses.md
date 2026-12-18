@@ -18,14 +18,14 @@ as the widget commands, while the second kind the global commands.
 
 | Class                                          | Object                                                            | Description                                                                                                                                                                                                                                                                                                                   |
 |------------------------------------------------|-------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| [zk.AuCmd0](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.AuCmd0.html) | [\_global\_.zAu#cmd0](https://www.zkoss.org/javadoc/latest/jsdoc/classes/\_global\_.zAu.html#cmd0) | [zk.AuCmd0](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.AuCmd0.html) is the class to handle all **global** commands (i.e., applied to the whole browser). Furthermore, all global commands are handled by an instance of [zk.AuCmd0](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.AuCmd0.html) called [\_global\_.zAu#cmd0](https://www.zkoss.org/javadoc/latest/jsdoc/classes/\_global\_.zAu.html#cmd0).   |
-| [zk.AuCmd1](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.AuCmd1.html) | [\_global\_.zAu#cmd1](https://www.zkoss.org/javadoc/latest/jsdoc/classes/\_global\_.zAu.html#cmd1) | [zk.AuCmd1](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.AuCmd1.html) is the class to handle all **widget** commands (i.e., applied to a particular widget). Furthermore, all widget commands are handled by an instance of [zk.AuCmd1](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.AuCmd1.html) called [\_global\_.zAu#cmd1](https://www.zkoss.org/javadoc/latest/jsdoc/classes/\_global\_.zAu.html#cmd1). |
+| `zk.AuCmd0` | [\_global\_.zAu#cmd0](https://www.zkoss.org/javadoc/latest/jsdoc/modules/zk.au_global.zAu.html#cmd0) | `zk.AuCmd0` is the class to handle all **global** commands (i.e., applied to the whole browser). Furthermore, all global commands are handled by an instance of `zk.AuCmd0` called [\_global\_.zAu#cmd0](https://www.zkoss.org/javadoc/latest/jsdoc/modules/zk.au_global.zAu.html#cmd0).   |
+| `zk.AuCmd1` | [\_global\_.zAu#cmd1](https://www.zkoss.org/javadoc/latest/jsdoc/modules/zk.au_global.zAu.html#cmd1) | `zk.AuCmd1` is the class to handle all **widget** commands (i.e., applied to a particular widget). Furthermore, all widget commands are handled by an instance of `zk.AuCmd1` called [\_global\_.zAu#cmd1](https://www.zkoss.org/javadoc/latest/jsdoc/modules/zk.au_global.zAu.html#cmd1). |
 
 # Add a New Command
 
 If you'd like to add a new command, you could simply add a new property
-to to [\_global\_.zAu#cmd0](https://www.zkoss.org/javadoc/latest/jsdoc/classes/\_global\_.zAu.html#cmd0)
-or [\_global\_.zAu#cmd1](https://www.zkoss.org/javadoc/latest/jsdoc/classes/\_global\_.zAu.html#cmd1),
+to to [\_global\_.zAu#cmd0](https://www.zkoss.org/javadoc/latest/jsdoc/modules/zk.au_global.zAu.html#cmd0)
+or [\_global\_.zAu#cmd1](https://www.zkoss.org/javadoc/latest/jsdoc/modules/zk.au_global.zAu.html#cmd1),
 depending on your requirement. For example,
 
 ```javascript

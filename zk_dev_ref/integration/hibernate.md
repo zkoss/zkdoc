@@ -73,7 +73,7 @@ you need.
 A simple way to implement a DAO is to control Hibernate sessions and
 transactions manually, hence we need a utility class to get
 `SessionFactory`. ZK's
-[org.zkoss.zkplus.hibernate.HibernateUtil](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zkplus/hibernate/HibernateUtil.html) has been
+`org.zkoss.zkplus.hibernate.HibernateUtil` has been
 deprecated since 6.0.2, you can write your own one according to the code
 example in Hibernate Reference Manual.[^4] Here we provide a simple
 example.

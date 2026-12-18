@@ -5,7 +5,7 @@ description: "Google Analytics: To track the Ajax traffic with Google Analytics 
 
 To track the Ajax traffic with [Google Analytics](http://www.google.com/analytics/) or other statistic
 services, you have to override a client-side API:
-[\_global\_.zAu#beforeSend(_global_.String, zk.Event, zk.Desktop)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/\_global\_.zAu.html#beforeSend(_global_.String, zk.Event, zk.Desktop)).
+[\_global\_.zAu#beforeSend(_global_.String, zk.Event, zk.Desktop)](https://www.zkoss.org/javadoc/latest/jsdoc/modules/zk.au_global.zAu.html#beforeSend(_global_.String, zk.Event, zk.Desktop)).
 This method will be called each time ZK Client is about to send an Ajax
 request to the server. You could override it to record the requests on
 any statistic service you prefer.

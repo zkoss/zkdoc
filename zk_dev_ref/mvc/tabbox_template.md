@@ -107,7 +107,7 @@ in a template:
 
 To work around, you have to store the value in, say, component's custom
 attributes
-([org.zkoss.zul.Component#getAttributes()](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Component.html#getAttributes()).
+([org.zkoss.zul.Component#getAttributes()](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Component.html#getAttributes()).
 For example,
 
 ```xml

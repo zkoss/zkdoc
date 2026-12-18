@@ -4,7 +4,7 @@ description: "GoldenLayout is a layout container which layouts panels as docker 
 ---
 
 - **Java API:** [org.zkoss.zkmax.zul.GoldenLayout](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zkmax/zul/GoldenLayout.html)
-- **JavaScript API:** [zkmax.goldenlayout.GoldenLayout](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zkmax.goldenlayout.GoldenLayout.html)
+- **JavaScript API:** [zkmax.goldenlayout.GoldenLayout](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zkmax.layout.GoldenLayout.html)
 
 <!--REQUIRED ZK EDITION: EE -->
 {% include edition-availability.html edition="ee" %}

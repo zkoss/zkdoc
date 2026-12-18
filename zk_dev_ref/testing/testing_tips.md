@@ -53,10 +53,10 @@ widget level (rather than the DOM level).
 To retrieve widgets at the client, you can use one of the following
 JavaScript API:
 
-- [\_global\_.jq](https://www.zkoss.org/javadoc/latest/jsdoc/classes/\_global\_.jq.html)
+- [\_global\_.jq](https://api.jquery.com/jQuery/)
 - [zk.Widget#$(zk.Object, _global_.Map)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#_)
 
-[\_global\_.jq](https://www.zkoss.org/javadoc/latest/jsdoc/classes/\_global\_.jq.html) allows your test code
+[\_global\_.jq](https://api.jquery.com/jQuery/) allows your test code
 to access the components directly, so the test code could depend on a
 component's ID
 ([zk.Widget#id](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html#id)) and the

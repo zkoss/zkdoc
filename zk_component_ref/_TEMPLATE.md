@@ -85,8 +85,8 @@ title: "ComponentName"
 ---
 
 - **Demonstration:** [ComponentName](https://www.zkoss.org/zkdemo/...)
-- **Java API:** [org.zkoss.zul.ComponentName](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/ComponentName.html)
-- **JavaScript API:** [zul.xxx.ComponentName](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zul.xxx.ComponentName.html)
+- **Java API:** `org.zkoss.zul.ComponentName`
+- **JavaScript API:** `zul.xxx.ComponentName`
 
 <!-- EE/PE only — delete for CE components. edition = "ee" or "pe" -->
 {% include edition-availability.html edition="ee" %}
@@ -162,7 +162,7 @@ Support`. Place between the feature sections and Properties.
 
 | Name | Event Type | Description |
 |------|------------|-------------|
-| `onEventName` | [EventClass](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/event/EventClass.html) | What the event signifies and when it fires. |
+| `onEventName` | `EventClass` | What the event signifies and when it fires. |
 
 # Supported Molds
 

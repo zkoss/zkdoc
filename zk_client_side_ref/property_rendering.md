@@ -206,7 +206,7 @@ will be removed and re-created).
 Sometimes the value is not ready when `smartUpdate` is called, and it is
 better to retrieve when rendering the components. To defer the
 evaluation of a value, you can implement
-[org.zkoss.zk.ui.util.DeferredValue](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/util/DeferredValue.html).
+[org.zkoss.zk.ui.util.DeferredValue](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/au/DeferredValue.html).
 
 For example,
 [org.zkoss.zk.ui.Execution#encodeURL(java.lang.String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Execution.html#encodeURL(java.lang.String))

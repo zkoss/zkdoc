@@ -9,7 +9,7 @@ creating an automated test at the client-side, selecting the right DOM node
 is useful to check that the browser state is correct, and selecting a
 widget can be useful to read states or trigger workflows.
 
-More technical information is available in the [ZK client API](https://www.zkoss.org/javadoc/latest/jsdoc/_global_/jq.html).
+More technical information is available in the [ZK client API](https://www.zkoss.org/javadoc/latest/jsdoc/functions/zk.html).
 
 ## jQuery selectors
 

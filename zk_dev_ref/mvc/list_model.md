@@ -223,7 +223,7 @@ implement a class for the
 to tell the data model which items are selectable and what it will
 perform a "select all" function with. The following implementation
 extends
-[org.zkoss.zul.AbstractListModel.DefaultSelectionControl](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/AbstractListModel/DefaultSelectionControl.html)
+[org.zkoss.zul.AbstractListModel.DefaultSelectionControl](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/AbstractListModel.DefaultSelectionControl.html)
 and serves as a simple example to change "selectable" items.
 
 Please note that if your data model is much larger, you may implement it
@@ -240,8 +240,8 @@ model.setSelectionControl(new AbstractListModel.DefaultSelectionControl(model) {
 
 ## Custom ListModel Supports Selection
 
-`Interface: `[`org.zkoss.zul.ext.Selectable`](https://www.zkoss.org/javadoc/latest/zk/`org/zkoss/zul/ext/Selectable`.html)  
-`Implementation: Implemented by `[`org.zkoss.zul.AbstractListModel`](https://www.zkoss.org/javadoc/latest/zk/`org/zkoss/zul/AbstractListModel`.html)
+`Interface: `[`org.zkoss.zul.ext.Selectable`](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/ext/Selectable.html)  
+`Implementation: Implemented by `[`org.zkoss.zul.AbstractListModel`](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/AbstractListModel.html)
 
 If your data model also provides the collection of selected elements,
 you shall also implement
@@ -272,7 +272,7 @@ extends one of these classes.
 
 # Sorting
 
-`Interface: `[`org.zkoss.zul.ext.Sortable`](https://www.zkoss.org/javadoc/latest/zk/`org/zkoss/zul/ext/Sortable`.html)  
+`Interface: `[`org.zkoss.zul.ext.Sortable`](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/ext/Sortable.html)  
 `Implementation: You have to implement it explicitly`
 
 To support sorting, the model must implement

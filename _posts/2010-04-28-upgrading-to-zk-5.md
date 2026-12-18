@@ -97,4 +97,4 @@ The upgrade to ZK 5 introduced desired features justifying the migration effort.
 ## Resources
 
 - [ZK 5: Upgrade Notes](https://www.zkoss.org/wiki/Small_Talks/2009/December/ZK_5:_Upgrade_Notes){:target="_blank"} -- Essential pre-migration reading
-- [ZK 5.0 Javadoc](https://www.zkoss.org/javadoc/latest/){:target="_blank"} -- API reference
+- ZK 5.0 Javadoc -- API reference

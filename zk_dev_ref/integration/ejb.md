@@ -19,7 +19,7 @@ any EJB guide).
 # Use JndiVariableResolver to Resolve EJB in EL Expressions
 
 Referencing an EJB in an EL expression is straightforward: specifying
-[org.zkoss.zkplus.jndi.JndiVariableResolver](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zkplus/jndi/JndiVariableResolver.html) in [the variable-resolver directive](/zuml_ref/processing_instructions/variable_resolver).
+`org.zkoss.zkplus.jndi.JndiVariableResolver` in [the variable-resolver directive](/zuml_ref/processing_instructions/variable_resolver).
 For example,
 
 ```xml
@@ -45,7 +45,7 @@ about JNDI to it such as:
 </window>
 ```
 
-[org.zkoss.zkplus.jndi.JndiVariableResolver](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zkplus/jndi/JndiVariableResolver.html) will
+`org.zkoss.zkplus.jndi.JndiVariableResolver` will
 resolve variables in the following order:
 
 1.  java:comp/env
@@ -126,7 +126,7 @@ JNDI. For example,
 ```
 
 Then, we could retrieve the entity manager factory by use of
-[org.zkoss.zkplus.jndi.JndiVariableResolver](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zkplus/jndi/JndiVariableResolver.html).
+`org.zkoss.zkplus.jndi.JndiVariableResolver`.
 
 # Source Code
 

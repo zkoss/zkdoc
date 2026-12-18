@@ -2,7 +2,7 @@
 title: "DOM Events"
 ---
 
-A DOM event ([jq.Event](https://www.zkoss.org/javadoc/latest/jsdoc/classes/jq.Event.html)) is the
+A DOM event ([jq.Event](https://api.jquery.com/category/events/event-object/)) is the
 DOM-level event that is usually triggered by the browser. It is usually
 listened by the implementation of a widget, rather than the client
 application.
@@ -18,7 +18,7 @@ For more information, please refer to [the previous section]({{site.baseurl}}/zk
 
 There are two different approaches to listen a DOM event:
 [zk.Widget#domListen_(_global_.DOMElement, _global_.String, zk.Object)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html)
-and jQuery ([\_global\_.jq](https://www.zkoss.org/javadoc/latest/jsdoc/classes/\_global\_.jq.html)).
+and jQuery ([\_global\_.jq](https://api.jquery.com/jQuery/)).
 
 ## Use domListen\_ and domUnlisten\_
 
@@ -47,7 +47,7 @@ _doChange: function (evt) { //event listener
 ```
 
 Unlike jQuery's event listener
-([\_global\_.jq](https://www.zkoss.org/javadoc/latest/jsdoc/classes/\_global\_.jq.html)),
+([\_global\_.jq](https://api.jquery.com/jQuery/)),
 [zk.Widget#domListen_(_global_.DOMElement, _global_.String, zk.Object)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html)
 will be ignored if the widget is under control of ZK Weaver (a WYSIWYG
 editor), i.e., in the so-called *Design Mode*. In most cases, a widget
@@ -56,7 +56,7 @@ Weaver to avoid any conflict.
 
 ## Use jQuery
 
-The use of jQuery ([\_global\_.jq](https://www.zkoss.org/javadoc/latest/jsdoc/classes/\_global\_.jq.html))
+The use of jQuery ([\_global\_.jq](https://api.jquery.com/jQuery/))
 is similar except using one of the event listening methods found in
 [jQuery](http://api.jquery.com/category/events/).
 
@@ -75,7 +75,7 @@ _resetForm: function (evt) { //event listener
 ```
 
 where we use
-[zk.Object#proxy(_global_.Function)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Object.html#proxy(_global_.Function))
+[zk.Object#proxy(_global_.Function)](https://www.zkoss.org/javadoc/latest/jsdoc/types/zk.Object.html#proxy(_global_.Function))
 to proxy a function such that `this` will refer to the widget when the
 method is called. Also notice that the event name used with jQuery does
 not start with `on`.

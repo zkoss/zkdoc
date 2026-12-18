@@ -247,14 +247,14 @@ The order of precedence for listeners from the highest to the lowest is
 as follows.
 
 1.  Event listeners implemented with
-    [org.zkoss.zk.ui.event.Express](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/event/Express.html),
+    `org.zkoss.zk.ui.event.Express`,
     and registered by
     [org.zkoss.zk.ui.Component#addEventListener(java.lang.String, org.zkoss.zk.ui.event.EventListener)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Component.html#addEventListener(java.lang.String,org.zkoss.zk.ui.event.EventListener))
 2.  Event handlers defined in a ZUML document
 3.  Event listeners registered by
     [org.zkoss.zk.ui.Component#addEventListener(java.lang.String, org.zkoss.zk.ui.event.EventListener)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Component.html#addEventListener(java.lang.String,org.zkoss.zk.ui.event.EventListener))
     (and without
-    [org.zkoss.zk.ui.event.Express](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/event/Express.html))
+    `org.zkoss.zk.ui.event.Express`)
     - It includes the method of a composer wired by
       [org.zkoss.zk.ui.util.GenericForwardComposer](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/util/GenericForwardComposer.html)
       because the event listener is used.

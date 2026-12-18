@@ -141,7 +141,7 @@ In addition, you can use jQuery to select a DOM element of a widget[^3].
 For example `jq("@window")` will select DOM elements of all window
 widgets. And, `jq("$win1")` will select the DOM elements of all widgets
 whose ID is `win1`. (see
-[\_global\_.jq](https://www.zkoss.org/javadoc/latest/jsdoc/classes/\_global\_.jq.html)).
+[\_global\_.jq](https://api.jquery.com/jQuery/)).
 
 ```xml
 <window xmlns:w="http://www.zkoss.org/2005/zk/client">
@@ -246,7 +246,7 @@ ZK Client Engine loads a JavaScript package only when it is required. It
 minimizes the memory footprint at the client. However, this also means
 that you cannot run your JavaScript code until the required packages
 have been loaded. It can be done by the use of
-[\_global\_.zk#load(_global_.String, _global_.Function)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/\_global\_.zk.html#load(_global_.String, _global_.Function)).
+[\_global\_.zk#load(_global_.String, _global_.Function)](https://www.zkoss.org/javadoc/latest/jsdoc/functions/zk.html#load(_global_.String, _global_.Function)).
 For example, suppose you're not sure if the `zul.wnd` and `zul.grid`
 package has been loaded, when you are going to instantiate
 [zul.wnd.Window](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zul.wnd.Window.html) and
@@ -261,15 +261,15 @@ zk.load("zul.wnd,zul.grid", function () { //load zul.wnd and zul.grid if they ar
 ```
 
 where
-[\_global\_.zk#load(_global_.String, _global_.Function)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/\_global\_.zk.html#load(_global_.String, _global_.Function))
+[\_global\_.zk#load(_global_.String, _global_.Function)](https://www.zkoss.org/javadoc/latest/jsdoc/functions/zk.html#load(_global_.String, _global_.Function))
 loads the `zul.wnd` and `zul.grid` packages and then invokes the
 function when they have been loaded.
 
 Notice that there is another method for similar purpose called
-[\_global\_.zk#aferLoad(_global_.String, _global_.Function)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/\_global\_.zk.html#aferLoad(_global_.String, _global_.Function)).
+[\_global\_.zk#aferLoad(_global_.String, _global_.Function)](https://www.zkoss.org/javadoc/latest/jsdoc/functions/zk.html#aferLoad(_global_.String, _global_.Function)).
 Unlike
-[\_global\_.zk#load(_global_.String, _global_.Function)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/\_global\_.zk.html#load(_global_.String, _global_.Function)),
-[\_global\_.zk#afterLoad(_global_.String, _global_.Function)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/\_global\_.zk.html#afterLoad(_global_.String, _global_.Function))
+[\_global\_.zk#load(_global_.String, _global_.Function)](https://www.zkoss.org/javadoc/latest/jsdoc/functions/zk.html#load(_global_.String, _global_.Function)),
+[\_global\_.zk#afterLoad(_global_.String, _global_.Function)](https://www.zkoss.org/javadoc/latest/jsdoc/functions/zk.html#afterLoad(_global_.String, _global_.Function))
 won't load the packages. Rather, it queues the given function and
 invokes it when the packages have been loaded. It is useful when you
 want to override the default behavior of a widget. We will discuss it

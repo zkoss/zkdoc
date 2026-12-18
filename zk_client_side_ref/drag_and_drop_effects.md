@@ -98,13 +98,13 @@ need to override a Widget's `getDragMessage_()` and return a text, see
 
 # Application Scope Customization
 
-[zk.DnD](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.DnD.html) provides a collection of
+[zk.DnD](https://www.zkoss.org/javadoc/latest/jsdoc/functions/zk.html#DnD) provides a collection of
 drag-and-drop utilities. By customizing it, all widgets in the whole
 application will be affected.
 
 For example, if you would like to customize ghosting" of the DOM
 element being dragged, you can override
-[zk.DnD#ghost(zk.Draggable, _global_.Offset, _global_.String)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.DnD.html#ghost(zk.Draggable, _global_.Offset, _global_.String))
+[zk.DnD#ghost(zk.Draggable, _global_.Offset, _global_.String)](https://www.zkoss.org/javadoc/latest/jsdoc/functions/zk.html#DnD)
 as follows.
 
 ```javascript
@@ -116,7 +116,7 @@ zk.DnD.ghost = function (drag, ofs, msg) {
 }
 ```
 
-[^1]: [\_global\_.zk#override(java.lang.Object, _global_.Map, _global_.Map)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/\_global\_.zk.html#override(java.lang.Object, _global_.Map, _global_.Map))
+[^1]: [\_global\_.zk#override(java.lang.Object, _global_.Map, _global_.Map)](https://www.zkoss.org/javadoc/latest/jsdoc/functions/zk.html#override(java.lang.Object, _global_.Map, _global_.Map))
     is a utility to simplify the overriding of a method.
 
 [^2]: It is also a browser-level customization

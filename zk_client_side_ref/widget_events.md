@@ -5,7 +5,7 @@ title: "Widget Events"
 A widget event is the widget-level event
 ([zk.Event](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Event.html)).
 
-Like [org.zkoss.zk.event.Event](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/event/Event.html) at the server side, the
+Like [org.zkoss.zk.event.Event](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/event/Event.html) at the server side, the
 widget event can be anything, and can be triggered by a widget or an
 application to notify a widget-level or application-level event, such as
 that a window has been moved.
@@ -13,7 +13,7 @@ that a window has been moved.
 In addition, ZK Client Engine intercepts most DOM events and encapsulate
 them into widgets events, such that it is easier and more efficient for
 component developers to handle events at widget-level (rather than
-DOM-level, [jq.Event](https://www.zkoss.org/javadoc/latest/jsdoc/classes/jq.Event.html)).
+DOM-level, [jq.Event](https://api.jquery.com/category/events/event-object/)).
 
 # Lifecycle-related Widget Events
 
@@ -133,7 +133,7 @@ and
 [zk.Widget#doMouseUp_(zk.Event)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html)
 are called against the same widget, no matter where the mouse-up event
 happens. This is also known as capturing. It can be done by setting
-[\_global\_.zk#mouseCapture](https://www.zkoss.org/javadoc/latest/jsdoc/classes/\_global\_.zk.html#mouseCapture)
+[\_global\_.zk#mouseCapture](https://www.zkoss.org/javadoc/latest/jsdoc/functions/zk.html#mouseCapture)
 as follows.
 
 ```javascript
@@ -155,7 +155,7 @@ and
 [zk.Widget#onKeyUp_(zk.Event)](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zk.Widget.html)
 to be called against the same widget, no matter where the key-up event
 happens. It is also known as capturing. It can be done by setting
-[\_global\_.zk#keyCapture](https://www.zkoss.org/javadoc/latest/jsdoc/classes/\_global\_.zk.html#keyCapture)
+[\_global\_.zk#keyCapture](https://www.zkoss.org/javadoc/latest/jsdoc/functions/zk.html#keyCapture)
 as follows.
 
 ```javascript

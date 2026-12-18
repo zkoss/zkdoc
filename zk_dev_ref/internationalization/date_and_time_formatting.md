@@ -22,7 +22,7 @@ The format of date and time is decided in the following sequence.
 2.  It checks if an attribute called
     `org.zkoss.web.preferred.dateFormatInfo` is defined in the servlet
     context (i.e.,
-    [org.zkoss.zk.ui.Application](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Application.html)). If
+    [org.zkoss.zk.ui.WebApp](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/WebApp.html)). If
     so, it will be used by assuming the value is an instance or a class
     of
     [org.zkoss.text.DateFormatInfo](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/text/DateFormatInfo.html).

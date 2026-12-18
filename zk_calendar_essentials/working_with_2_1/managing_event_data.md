@@ -2,14 +2,14 @@
 title: "Managing Event Data"
 ---
 
-The [org.zkoss.calendar.impl.SimpleCalendarEvent](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/calendar/impl/SimpleCalendarEvent.html) is a
+The [org.zkoss.calendar.impl.SimpleCalendarEvent](https://www.zkoss.org/javadoc/latest/zkcal/org/zkoss/calendar/impl/SimpleCalendarEvent.html) is a
 out-of-box, default implementation of the interface
-[org.zkoss.calendar.api.CalendarEvent](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/calendar/api/CalendarEvent.html)
+[org.zkoss.calendar.api.CalendarEvent](https://www.zkoss.org/javadoc/latest/zkcal/org/zkoss/calendar/api/CalendarEvent.html)
 which we can use directly in ZK Calendar applications.
 
 # How to use SimpleCalendarEvent
 
-Using [org.zkoss.calendar.impl.SimpleCalendarEvent](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/calendar/impl/SimpleCalendarEvent.html) is
+Using [org.zkoss.calendar.impl.SimpleCalendarEvent](https://www.zkoss.org/javadoc/latest/zkcal/org/zkoss/calendar/impl/SimpleCalendarEvent.html) is
 a simple affair. The code below demonstrates how to construct an
 instance and provide it with necessary data.
 
@@ -42,7 +42,7 @@ by the CSS specification.
 It is important when working with the calendar to effectively manage the
 event data of the calendar. The event data is contained in a class which
 implements
-[org.zkoss.calendar.api.CalendarEvent](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/calendar/api/CalendarEvent.html).
+[org.zkoss.calendar.api.CalendarEvent](https://www.zkoss.org/javadoc/latest/zkcal/org/zkoss/calendar/api/CalendarEvent.html).
 
 An implementing Object should provide the following functions:
 
@@ -61,7 +61,7 @@ An implementing Object should provide the following functions:
 
 The code snippet below details a basic class which would fulfill the
 contract of the
-[org.zkoss.calendar.api.CalendarEvent](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/calendar/api/CalendarEvent.html)
+[org.zkoss.calendar.api.CalendarEvent](https://www.zkoss.org/javadoc/latest/zkcal/org/zkoss/calendar/api/CalendarEvent.html)
 interface.
 
 ```java
@@ -112,5 +112,5 @@ public class MyCalendarEvent implements CalendarEvent {
 In a real implementation, the above class is useless as it does not
 contain any meaningful data. We could expand on the class so it could
 save state information. However, ZK Calendar already provides a class
-named [org.zkoss.calendar.impl.SimpleCalendarEvent](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/calendar/impl/SimpleCalendarEvent.html)
+named [org.zkoss.calendar.impl.SimpleCalendarEvent](https://www.zkoss.org/javadoc/latest/zkcal/org/zkoss/calendar/impl/SimpleCalendarEvent.html)
 which provides the relevant functionality for you.

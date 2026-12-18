@@ -197,7 +197,7 @@ win2.appendChild(b); //implies detach b from win1
 To detach a Component from the page, you can either invoke
 `comp.setParent(null)` if it is not a root component or
 `comp.setPage(null)` if it is a root component.
-[org.zkoss.zk.zk.ui.Component#detach()](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/zk/ui/Component.html#detach())
+[org.zkoss.zk.zk.ui.Component#detach()](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Component.html#detach())
 is a shortcut to detach a component without knowing if it is a root
 component.
 

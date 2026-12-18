@@ -107,7 +107,7 @@ When using `SelectorComposer`, wired components are not rewired by default after
 ```
 
 When implementing from
-[org.zkoss.zk.ui.Composer](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Composer.html) directly,
+[org.zkoss.zk.ui.Composer](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/util/Composer.html) directly,
 the composer could be non-serializable if you don't keep a reference in
 any UI object. In other words, the composer will be dropped after
 [org.zkoss.zk.ui.util.Composer#doAfterCompose(org.zkoss.zk.ui.Component)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/util/Composer.html#doAfterCompose(org.zkoss.zk.ui.Component))

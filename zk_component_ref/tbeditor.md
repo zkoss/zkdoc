@@ -5,7 +5,7 @@ description: "Tbeditor is a rich text editor to be used inside web pages. It's a
 
 - **Demonstration:** [Tbeditor](https://www.zkoss.org/zkdemo/input/rich_text)
 - **Java API:** [Tbeditor](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zkmax/zul/Tbeditor.html)
-- **JavaScript API:** [Tbeditor](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zkmax.tbeditor.Tbeditor.html)
+- **JavaScript API:** [Tbeditor](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zkmax.inp.Tbeditor.html)
 
 <!--REQUIRED ZK EDITION: EE -->
 {% include edition-availability.html edition="ee" %}
