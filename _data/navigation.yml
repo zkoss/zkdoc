@@ -1949,6 +1949,8 @@ zk_dev_ref:
             url: /zk_dev_ref/integration/zk_filter
           - title: Foreign Templating Framework
             url: /zk_dev_ref/integration/foreign_templating_framework
+          - title: Embedding a Client-Side Library
+            url: /zk_dev_ref/integration/client_side_library
       - title: Middleware Layer
         url: /zk_dev_ref/integration/middleware_layer
         children:
