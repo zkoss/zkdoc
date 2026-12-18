@@ -133,6 +133,51 @@ snippet. To specify a string (as shown above), you have to enclose it
 with ' or " if you want to pass a string. It also means you can pass
 anything, such as `new Date()`.
 
+## Lifecycle Hooks: w:bind_ and w:unbind_ {#lifecycle-hooks}
+
+Use `w:bind_` and `w:unbind_` when a single widget must start or stop a
+third-party JavaScript component as the widget is attached to or
+detached from the DOM. The overridden method works like the widget
+class's own `bind_` and `unbind_`. The original method is available as
+`this.$bind_` and `this.$unbind_`, as described in
+[Override a Widget Method](#override-a-widget-method).
+
+The following example mounts a hypothetical library, `MyLib`, on a `div`.
+`MyLib.mount` and `MyLib.unmount` stand for the library's own API.
+
+```xml
+<zk xmlns:w="http://www.zkoss.org/2005/zk/client">
+  <div id="chartHost" w:bind_='function (desktop, skipper, after) {
+      this.$bind_(desktop, skipper, after);
+      var self = this;
+      after.push(function () {
+          MyLib.mount(self.$n()); //the DOM element exists here
+      });
+    }' w:unbind_='function (skipper, after, keepRod) {
+      MyLib.unmount(this.$n()); //clean up while this.$n() still works
+      this.$unbind_(skipper, after, keepRod);
+    }' />
+</zk>
+```
+
+Notes on the example:
+
+- `bind_` calls the original method first, so the children are bound.
+  The library starts in an `after` callback, which runs after `bind_`
+  returns and before the size is calculated. Do not read the final size
+  there. For size-dependent setup, see
+  [Size-dependent initialization]({{site.baseurl}}/zk_component_dev_essentials/overriding_bind_and_unbind#size-dependent-initialization).
+- `unbind_` stops the library before it calls `this.$unbind_`. After the
+  super call, `this.$n()` returns `undefined`.
+- A rerender of the widget (`replaceHTML`) calls `unbind_` on the old
+  widget and `bind_` on the new one, so `MyLib.mount` and `MyLib.unmount`
+  run again in that cycle.
+
+For the full order of `bind_`, `after` callbacks, and size calculation,
+see [Call order]({{site.baseurl}}/zk_component_dev_essentials/overriding_bind_and_unbind#call-order).
+For the parameters of each method, see
+[Parameters]({{site.baseurl}}/zk_component_dev_essentials/overriding_bind_and_unbind#parameters).
+
 # Specify Your Own Widget Class
 
 You could specify your own implementation instead of the default widget
