@@ -1,7 +1,7 @@
 # Collection and Selection
 
-Property Binding in Collection Type
-===================================
+## Property Binding in Collection Type
+
 Assume that we have following ViewModel which has a collection type property:
 
 ```java
@@ -22,8 +22,8 @@ For a ViewModel's ` Collection` type property, we usually bind it to those compo
 ```
 If the property is one of Java Collection type object like ` List ` or ` Set `, an internal converter will convert the collection object as a [ListModel](http://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/ListModel.html) object automatically for user's convenience. But it has limitations that we will talk them in [later section](#choose-a-components-model-type).
 
-Implicit Iteration Variable
----------------------------
+### Implicit Iteration Variable
+
 After binding collection type property as a data source, we have to specify how to render each object of the model with [&lt;template&gt;]({{site.baseurl}}/zk_dev_ref/mvc/template) and ZK will create components according to the fragment specified in ` <template>` iteratively. There are 2 implicit variables we can use in ` <template>`.
 
 **each**, iteration object variable which references to each object of the model. We can use it to access an object's properties with dot notation, e.g. `each.name`.
@@ -87,8 +87,8 @@ public class TreeVM {
 ```
 -   When using template element, we don't need to put `<treechildren>` inside a `<tree>`.
 
-Collection Property Binding with Dynamic Template
--------------------------------------------------
+### Collection Property Binding with Dynamic Template
+
 Dynamic template allows developers to specify **which template to apply upon different conditions when rendering a container component**, e.g. *grid*. All components that support "model" attribute support dynamic template. You can use this feature in "model" attribute using the following syntax:
 
 `@template( [EL-expression] )`
@@ -139,8 +139,8 @@ We also can use implicit variable, **each** and **forEachStatus**, in EL express
 ```
 -   Line 1: Assume that the object in binding collection has a property "type". Its value could be A or B.
 
-Collection Property in Children Binding
----------------------------------------
+### Collection Property in Children Binding
+
 For those components that do not support "model" attribute, we still can bind them to a collection type property with **children binding** ( please refer to [ Data Binding/Children Binding](./children_binding) to know basic concept.).
 
 For those components that already support "model" attribute, we also can use children binding to change original component's rendering. For example, *Radio*s are arranged horizontally inside a *Radiogroup*, we can use children binding on *Vlayout* to arrange *Radios* vertically.
@@ -159,13 +159,13 @@ For those components that already support "model" attribute, we also can use chi
     </radiogroup>
 </window>
 ```
-### Combine with Dynamic Template
+#### Combine with Dynamic Template
 We can combine children binding with [dynamic template](./property_binding#dynamic-template)
 in order to render different child components upon different conditions.
 
 Here is an example to create a menu bar dynamically. If a menu item has no sub-menu, it creates *Menuitem* otherwise it creates *Menu*.
 
-#### An example of dynamic menu bar
+##### An example of dynamic menu bar
 
 ```xml
 <menubar id="mbar" children="@bind(vm.menuList) @template(empty each.children ? 'menuitem' : 'menu')">
@@ -181,16 +181,16 @@ Here is an example to create a menu bar dynamically. If a menu item has no sub-m
 ```
 The example above is to use a tree like data structure that the sub-template will render the content recursively.
 
-#### Dynamic menu bar screenshot
+<h6 class="no_toc">Dynamic menu bar screenshot</h6>
 
 ![Mvvm-dynamic-menu]({{site.baseurl}}/zk_mvvm_ref/images/mvvm-dynamic-menu.png)
 
-Selection in Collection
-=======================
+## Selection in Collection
+
 *Listbox* and *Tree* store user selection state including single or multiple selection. Single selection is enabled by default. The way to enable multiple selection depends on object's type you bind with "model" attribute. ZK allows us to bind selection state with ViewModel's property.
 
-Single Selection
-----------------
+### Single Selection
+
 For single selection state, ZK provides 2 kind of state. One is selected index and another is selected item of a model. We can create 2 properties in ViewModel for them respectively.
 
 #### Properties for selection
@@ -209,10 +209,10 @@ public class SingleSelectionVM {
 -   Line 5: pickedIndex is an integer for selected index.
 -   Line 6: pickedItem's type should equal to the object's type in collection.
 
-### Binding to Selected Index
+#### Binding to Selected Index
 To save or restore a component's selected index, we should bind **selectedIndex** attribute to a ViewModel's property with `@bind`. If we change the property's value for selection state in ViewModel, the component's selection state will also change.
 
-#### Listbox selectedIndex example
+##### Listbox selectedIndex example
 
 ```xml
 <window apply="org.zkoss.bind.BindComposer"
@@ -233,10 +233,10 @@ To save or restore a component's selected index, we should bind **selectedIndex*
 </window>
 ```
 
-### Binding to Selected Item
+#### Binding to Selected Item
 To save or restore selected item we should bind **selectedItem** to a property whose type equals the object of the Model. In our example, we should bind "selectedItem" to an `Item` object.
 
-#### Listbox selectedItem example
+##### Listbox selectedItem example
 
 ```xml
 <window apply="org.zkoss.bind.BindComposer"
@@ -257,7 +257,7 @@ To save or restore selected item we should bind **selectedItem** to a property w
 ```
 The usage is similar for *Tree*. Most components that support "model" attribute support above 2 properties, but some do not, e.g. *Tree* doesn't support **selectedIndex** attribute. (Please refer to each component's javadoc for supported attributes).
 
-#### ViewModel for tree example
+##### ViewModel for tree example
 
 ```java
 public class TreeSelectionVM {
@@ -267,7 +267,7 @@ public class TreeSelectionVM {
     //omit getter and setter for brevity
 }
 ```
-#### Tree example
+##### Tree example
 
 ```xml
 <window apply="org.zkoss.bind.BindComposer"
@@ -290,7 +290,7 @@ public class TreeSelectionVM {
 </window>
 ```
 
-#### Custom layout for Radiogroup
+##### Custom layout for Radiogroup
 *Radiogroup* arranges its child *Radio* horizontally and users cannot change this arrangement but we could use children binding to arrange *Radio* vertically. In order to make "selectedItem" work correctly, we should put `<radio>` before `<radiogroup>`.
 
 {% include supported-since.html version="6.5.1" %}
@@ -306,10 +306,10 @@ We can bind `selectedItem` with any type of object, not only String.
 <radiogroup id="rg" selectedItem="@bind(vm.pickedItem)"/>
 ```
 
-### Binding to Selected Item with Static UI Data
+#### Binding to Selected Item with Static UI Data
 When using static data, we still can get and save "selectedItem" with similar rule. In the following example, we should bind "selectedItem" with a String property. Because we set String to *Radio*'s value. Their types have to match.
 
-#### Static data model
+##### Static data model
 
 ```xml
 <radiogroup selectedItem="@bind(vm.pickedItemName)">
@@ -322,7 +322,7 @@ When using static data, we still can get and save "selectedItem" with similar ru
 
 In previous section, we have said that type of object "selectedItem" attribute bound should equal the object of the Model. When using static data ( no use model), the select component's value type should equal to the type of property for "selectedItem". Because ZK restores the selection state by comparing "selectedItem"  attribute and selected component's "value" attribute.
 
-### Custom Single Selection
+#### Custom Single Selection
 Because *Tabbox* doesn't support "model" attribute, we should do a little extra work to keep selection state. We can create a ViewModel with a variable for selected item and create a command method to save selected item passed by command binding.
 
 ```java
@@ -364,8 +364,8 @@ object bound with each *Tab*.
 </div>
 ```
 
-Multiple Selections
--------------------
+### Multiple Selections
+
 Some components support multiple selections, but it needs to be enabled before using it. The way to enable multiple selections depends on property's type you bind with "model" attribute. If the property type is Java Collection type such as `List, Set, or Map `, we should specify `multiple="true"` on the component to enable multiple selections. If a property's type is `ListModel` and it implements [Selectable](http://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/ext/Selectable.html), we should call `setMultiple(true)` to enable it.
 
 To keep multiple selections state, we should bind **selectedItems** to a property whose type is `Set`.
@@ -404,7 +404,7 @@ public class MultipleSelectionsVM {
 ```
 -   Line 3: Because `vm.itemList` is Java list object, we can enable multiple selection by set "multiple" to "true".
 
-### Custom Multiple Selections
+#### Custom Multiple Selections
 Some components don't support "selectedItems" attribute like *Checkbox*, we still can keep selection state by passing arguments. Create the following ViewModel contains a set to store selected items and a command that update items in the set according to passed arguments.
 
 ```java
@@ -430,7 +430,7 @@ public class CustomMultipleSelectionsVM {
 
 *Checkbox* doesn't support "model" attribute, so we use children binding to render them upon item list. We also bind "onCheck" attribute to a command and pass selected `Item` object to command method for updating selected set.
 
-#### Selected items for checkboxes
+##### Selected items for checkboxes
 
 ```xml
 <window apply="org.zkoss.bind.BindComposer"
@@ -447,8 +447,8 @@ public class CustomMultipleSelectionsVM {
 ```
 -   Line 6: Pass arguments in command binding to update selected items.
 
-Choose a Component's Model Type
-===============================
+## Choose a Component's Model Type
+
 As we mentioned in previous section, we could bind a Java Collection type property to be a component's model . An internal converter will convert it to [ListModel](http://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/ListModel.html) automatically
 for us. It is convenient but one of its cost is "scroll position lost when collection size changes". If you scroll to an item of index 50 and delete (or add) an item. The component will force to scroll back to first item because it has to re-convert and re-render all items. One simple way to handle this is to set *Listbox* as "paging" mold. Another way is to wrap the collection object with [ListModelList](http://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/ListModelList.html).
 
@@ -460,7 +460,7 @@ But if you have huge amount of data, and getting them takes unbearable long time
 
 \[2\]: If you still specify property notification for `ListModelList` property, *Listbox* renders all items (If ROD is disabled). Then you won't gain performance improvement.
 
-#### Use Java List as a model
+### Use Java List as a model
 
 ```java
 public class ModelTypeVM extends SingleSelectionVM {
@@ -498,7 +498,7 @@ public class ModelTypeVM extends SingleSelectionVM {
 -   Line 9: `itemList` is java.util.List object.
 -   Line 13, 20: Because we change the property "itemList", we should notify binder to reload it.
 
-#### Use ListModelList as a model
+### Use ListModelList as a model
 
 ```java
 public class ModelTypeVM extends SingleSelectionVM {
