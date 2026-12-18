@@ -8,9 +8,12 @@ elements until really required. For example, the DOM elements of
 `comboitem` won't be created until the drop down is shown. It improves
 the performance a lot for a sophisticated user interface.
 
-This feature is transparent to the application developers. All widgets
-are still instantiated (though DOM elements might not), so they can be
-accessed without knowing if this feature is turned on.
+The server-side component tree is not affected: every component exists
+whether or not its DOM elements have been rendered. On the client, the
+widget objects are still created and registered for lookup (for example,
+by `zk.Widget.$`), but their DOM elements may be skipped. Client code that
+depends on the DOM of such a widget must account for this; see
+[Caveats](#caveats).
 
 # Tree
 
@@ -187,6 +190,37 @@ enable it for a subset of the descendants. For example,
   </div>
 </window>
 ```
+
+# Caveats
+{: #caveats}
+
+Client ROD changes which DOM elements exist, not which widgets exist.
+Server commands still reach widgets whose content is not rendered yet, but
+those widgets have no DOM element and no desktop until they are rendered.
+Observed on ZK 11 EE, and consistent with the ZK 10 source.
+
+- **Setters are safe.** A setter that the server calls (a smart update) is
+  stored in the widget and appears when the content is rendered. For
+  example, a style set while a tab is hidden is applied when the tab opens.
+- **`AuInvoke` calls the widget's own method.** A method that uses `$n()`, or
+  a third-party library mounted in `bind_`, runs while there is no element or
+  library instance. A method that does not exist on the widget throws a
+  `TypeError`. There is no fallback to a global function.
+- **Guard custom methods.** Check `this.desktop` or `this.$n()` in the method,
+  and defer the work until `bind_` runs.
+- **Keep the state on the server.** Set the value before the tab opens. A
+  normal setter then renders it when the widget is created.
+- **Store the state on the client.** Keep the value in the widget and apply
+  it in `bind_`, so it takes effect when the content is rendered.
+- **Disable Client ROD for a subtree.** Set `org.zkoss.zul.client.rod` to
+  `false` on the subtree root with `<custom-attributes>`, as shown above.
+  This is a trade-off: content inside a hidden container may measure zero
+  size, because its DOM elements exist before it is shown (inferred from the
+  rendering model, not measured).
+- **Check whether Client ROD is in effect.** `wgt.z_rod` is truthy while
+  the widget is skipped: `true` on the ROD root and `9` on its descendants.
+  `zkmax.rod(wgt)` reports whether ROD is allowed for a widget. See
+  [Verifying Client ROD](#verifying-client-rod).
 
 [^1]: A widget is the (JavaScript) object running at the client to
     represent a component
