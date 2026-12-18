@@ -2,6 +2,8 @@
 title: "Biglistbox Renderer"
 ---
 
+To define the same rendering in ZUML, see [Biglistbox Template]({{site.baseurl}}/zk_dev_ref/mvc/biglistbox_template).
+
 The implementation of a custom renderer for a Biglistbox
 ([org.zkoss.zkmax.zul.MatrixRenderer](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zkmax/zul/MatrixRenderer.html))
 is straightforward[^1]:

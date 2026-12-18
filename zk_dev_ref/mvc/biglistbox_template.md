@@ -3,6 +3,8 @@ title: "Biglistbox Template"
 description: "Biglistbox Template: Similar to Listbox, you can render a biglistbox with a template."
 ---
 
+To render the same data in Java, see [Biglistbox Renderer]({{site.baseurl}}/zk_dev_ref/mvc/biglistbox_renderer).
+
 Similar to
 [Listbox]({{site.baseurl}}/zk_dev_ref/mvc/listbox_template),
 you can render a biglistbox with a template. However, notice that,

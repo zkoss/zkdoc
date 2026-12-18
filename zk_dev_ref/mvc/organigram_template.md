@@ -3,6 +3,8 @@ title: "Organigram Template"
 description: "Organigram Template: Similar to Listbox, you can also define a customer rendering with a template for an organigram:"
 ---
 
+To render the same data in Java, see [Organigram Renderer]({{site.baseurl}}/zk_dev_ref/mvc/organigram_renderer).
+
 Similar to
 [Listbox]({{site.baseurl}}/zk_dev_ref/mvc/listbox_template),
 you can also define a customer rendering with a template for an

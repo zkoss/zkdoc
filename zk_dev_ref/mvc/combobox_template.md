@@ -3,6 +3,8 @@ title: "Combobox Template"
 description: "Combobox Template: Similar to Listbox, you can render a combobox with a template:"
 ---
 
+To render the same data in Java, see [Combobox Renderer]({{site.baseurl}}/zk_dev_ref/mvc/combobox_renderer).
+
 Similar to
 [Listbox]({{site.baseurl}}/zk_dev_ref/mvc/listbox_template),
 you can render a combobox with a template:

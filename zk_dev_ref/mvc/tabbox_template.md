@@ -3,6 +3,8 @@ title: "Tabbox Template"
 description: "Tabbox Template: The template used to control the rendering of each tab and tabpanel must be named model:tab and model:tabpanel and declared right inside…"
 ---
 
+To render the same data in Java, see [Tabbox Renderer]({{site.baseurl}}/zk_dev_ref/mvc/tabbox_renderer).
+
 The template used to control the rendering of each tab and tabpanel must
 be named `model:tab` and `model:tabpanel` and declared right inside the
 `tabbox` element. For example,

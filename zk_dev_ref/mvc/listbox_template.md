@@ -3,6 +3,8 @@ title: "Listbox Template"
 description: "Listbox Template: The template used to control the rendering of each item must be named model and declared right inside the listbox element. For example,"
 ---
 
+To render the same data in Java, see [Listbox Renderer]({{site.baseurl}}/zk_dev_ref/mvc/listbox_renderer).
+
 The template used to control the rendering of each item must be named
 `model` and declared right inside the `listbox` element. For example,
 

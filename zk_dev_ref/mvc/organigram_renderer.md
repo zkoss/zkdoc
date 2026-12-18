@@ -2,6 +2,8 @@
 title: "Organigram Renderer"
 ---
 
+To define the same rendering in ZUML, see [Organigram Template]({{site.baseurl}}/zk_dev_ref/mvc/organigram_template).
+
 When an organigram ([org.zkoss.zkmax.zul.Organigram](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zkmax/zul/Organigram.html))
 is assigned with a model, a default renderer is assigned too[^1]. The
 default renderer will assume that each Orgitem has one Orgnode, and it

@@ -3,6 +3,8 @@ title: "Tabbox Renderer"
 description: "Tabbox Renderer: Here we describe how to implement a custom renderer for a tabbox (org.zkoss.zul.TabboxRenderer)."
 ---
 
+To define the same rendering in ZUML, see [Tabbox Template]({{site.baseurl}}/zk_dev_ref/mvc/tabbox_template).
+
 Here we describe how to implement a custom renderer for a tabbox
 ([org.zkoss.zul.TabboxRenderer](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/TabboxRenderer.html)). For
 the concepts about component, model and renderer, please refer to [the Model-driven Display section]({{site.baseurl}}/zk_dev_ref/mvc/list_model#model-driven-rendering).

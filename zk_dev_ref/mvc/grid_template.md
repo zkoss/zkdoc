@@ -3,6 +3,8 @@ title: "Grid Template"
 description: "Grid Template: Similar to Listbox, you can define a customer rendering with a template for a grid:"
 ---
 
+To render the same data in Java, see [Grid Renderer]({{site.baseurl}}/zk_dev_ref/mvc/grid_renderer).
+
 Similar to
 [Listbox]({{site.baseurl}}/zk_dev_ref/mvc/listbox_template),
 you can define a customer rendering with a template for a grid:

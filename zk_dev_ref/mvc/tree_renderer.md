@@ -3,6 +3,8 @@ title: "Tree Renderer"
 description: "Tree Renderer: When a tree (org.zkoss.zul.Tree) is assigned with a model, a default renderer is assigned too."
 ---
 
+To define the same rendering in ZUML, see [Tree Template]({{site.baseurl}}/zk_dev_ref/mvc/tree_template).
+
 When a tree ([org.zkoss.zul.Tree](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Tree.html)) is assigned with a
 model, a default renderer is assigned too. The default renderer will
 assume that each tree item has only one column, and it converts the data

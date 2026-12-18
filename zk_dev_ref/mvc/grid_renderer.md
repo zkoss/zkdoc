@@ -1,3 +1,5 @@
+To define the same rendering in ZUML, see [Grid Template]({{site.baseurl}}/zk_dev_ref/mvc/grid_template).
+
 When a [org.zkoss.zul.Grid](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Grid.html) is assigned with a model, a
 default renderer is assigned too (see [the Model-driven Display ]({{site.baseurl}}/zk_dev_ref/mvc/list_model#model-driven-rendering)).
 The default renderer will assume that each row has only one column, and
