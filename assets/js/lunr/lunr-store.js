@@ -81,7 +81,16 @@ var store = [
       }{%- unless forloop.last and l -%},{%- endunless -%}
     {%- endfor -%}
   {%- endfor -%}{%- if site.lunr.search_within_pages -%},
-  {%- assign pages = site.pages | where_exp:'doc','doc.search != false' | where_exp:'doc','doc.url contains ".html"' -%}
+  {%- comment -%}
+    Index pages whose URL ends in .html, plus Markdown pages with an
+    extensionless permalink (e.g. /zk_webdriver/examples), which a plain
+    ".html" filter drops. Files in _config.yml `exclude` never reach
+    site.pages, so they stay out of the index.
+  {%- endcomment -%}
+  {%- assign _searchable = site.pages | where_exp:'doc','doc.search != false' -%}
+  {%- assign _htmlPages = _searchable | where_exp:'doc','doc.url contains ".html"' -%}
+  {%- assign _mdPages = _searchable | where_exp:'doc','doc.name contains ".md"' -%}
+  {%- assign pages = _htmlPages | concat: _mdPages | uniq -%}
   {%- for doc in pages -%}
     {%- if forloop.last -%}
       {%- assign l = true -%}
