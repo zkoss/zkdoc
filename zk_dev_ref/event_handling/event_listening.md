@@ -243,26 +243,25 @@ Suggestions:
 
 # Precedence of Listeners
 
-{% include RemovedSince.html version=10.0.0 %}
-
 The order of precedence for listeners from the highest to the lowest is
 as follows.
 
-1.  Event listeners implemented with
-    `org.zkoss.zk.ui.event.Express`,
-    and registered by
-    [org.zkoss.zk.ui.Component#addEventListener(java.lang.String, org.zkoss.zk.ui.event.EventListener)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Component.html#addEventListener(java.lang.String,org.zkoss.zk.ui.event.EventListener))
+1.  Event listeners registered by
+    [org.zkoss.zk.ui.Component#addEventListener(int, java.lang.String, org.zkoss.zk.ui.event.EventListener)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Component.html#addEventListener(int,java.lang.String,org.zkoss.zk.ui.event.EventListener))
+    with a priority of 1000 or higher. A higher priority runs earlier.
 2.  Event handlers defined in a ZUML document
 3.  Event listeners registered by
     [org.zkoss.zk.ui.Component#addEventListener(java.lang.String, org.zkoss.zk.ui.event.EventListener)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Component.html#addEventListener(java.lang.String,org.zkoss.zk.ui.event.EventListener))
-    (and without
-    `org.zkoss.zk.ui.event.Express`)
+    (priority 0), or by `addEventListener(int, String, EventListener)` with
+    a priority lower than 1000
     - It includes the method of a composer wired by
       [org.zkoss.zk.ui.util.GenericForwardComposer](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/util/GenericForwardComposer.html)
       because the event listener is used.
 4.  Event handlers defined as a class's method
 5.  Event listeners registered to a page by
     [org.zkoss.zk.ui.Page#addEventListener(java.lang.String, org.zkoss.zk.ui.event.EventListener)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Page.html#addEventListener(java.lang.String,org.zkoss.zk.ui.event.EventListener))
+
+Before ZK 10, an event listener could also implement `org.zkoss.zk.ui.event.Express` to run first; that interface was removed in ZK 10.0.0. Use a priority of 1000 or higher instead.
 
 ## Abort the Invocation Sequence
 

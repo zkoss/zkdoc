@@ -115,7 +115,7 @@ personLocalBean.createDemoData();
 
 # Example: Retrieve EntityManagerFactory
 
-{% include RemovedSince.html version=10.1.0 %}
+Note: `org.zkoss.zkplus.jndi.JndiVariableResolver` was removed in ZK 10.1.0.
 
 Persistence units are not bound into JNDI by default, so we have to
 define JBoss specific properties in `persistence.xml` to bind them into
