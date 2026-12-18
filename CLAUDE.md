@@ -243,3 +243,4 @@ Three traps:
 - **Small Talk 的外部連結開新分頁**：`_posts/` 內文連到站外（非 `docs.zkoss.org`）的連結一律加 `{:target="_blank"}`，避免訪客離開本站；`redirect_to` 指向站外的文章，由 `_includes/archive-single.html` 在列表上直接以新分頁開啟。
 - **整頁新功能只標一個 since**：整頁介紹某版本新增的功能時，只在頁首放一個 `supported-since.html`；頁內段落不要再重複同一版本的標籤。比整頁更晚才加入的段落才另外標。一頁內有多個段落各自描述不同版本才支援的功能時，各標各的 since 是正常的，不要做成「每頁只能有一個 since」的機械檢查。Why: 使用者 2026-12-09 指出這類頁面常見，該檢查會誤報。
 - **Version Upgrade Guide 只列不相容變更**：`zk_dev_ref/upgrade_tips/version_upgrade.md` 的 Breaking Changes 表比照 ZK repo release note，每點只寫「什麼壞了、要做什麼」。新功能或特殊用法（如局部 density）不在此重述，連到專屬頁面；不要寫使用者本來就不必做的事（例如自行載入圖示字型），也不要提已停止支援的主題。
+- **上線直接推 master，不開 PR**：本 repo 的修改預設不開 PR。先在本機跑完 `cd tool && npm run verify`，等使用者看過預覽說可以，再把 commit 排成一條線（不留合併 commit）推上 `origin master`；push 前仍要先問使用者。Why: master 沒有分支保護，過去的 PR 也沒有 review，開 PR 不會多一道審查，只會多一個步驟；使用者 2026-12-18 定為預設做法。
