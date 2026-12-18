@@ -197,7 +197,6 @@ enable it for a subset of the descendants. For example,
 Client ROD changes which DOM elements exist, not which widgets exist.
 Server commands still reach widgets whose content is not rendered yet, but
 those widgets have no DOM element and no desktop until they are rendered.
-Observed on ZK 11 EE, and consistent with the ZK 10 source.
 
 - **Setters are safe.** A setter that the server calls (a smart update) is
   stored in the widget and appears when the content is rendered. For
@@ -214,9 +213,10 @@ Observed on ZK 11 EE, and consistent with the ZK 10 source.
   it in `bind_`, so it takes effect when the content is rendered.
 - **Disable Client ROD for a subtree.** Set `org.zkoss.zul.client.rod` to
   `false` on the subtree root with `<custom-attributes>`, as shown above.
-  This is a trade-off: content inside a hidden container may measure zero
-  size, because its DOM elements exist before it is shown (inferred from the
-  rendering model, not measured).
+  This is a trade-off. With Client ROD off, the content of an unselected tab
+  is rendered inside a hidden tab panel (`display:none`). Code that measures
+  elements during `bind_` gets zero sizes until the tab is shown, so
+  size-dependent code should wait for `onSize`.
 - **Check whether Client ROD is in effect.** `wgt.z_rod` is truthy while
   the widget is skipped: `true` on the ROD root and `9` on its descendants.
   `zkmax.rod(wgt)` reports whether ROD is allowed for a widget. See
