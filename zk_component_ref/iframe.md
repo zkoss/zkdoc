@@ -189,6 +189,112 @@ Notice that the registration of onload with the client-attribute
 namespace is DOM-level, so the `this` variable references to the DOM
 element (rather than the widget).
 
+# When is the iframe content reloaded?
+
+The browser loads the iframe content as a separate page. ZK does not
+reload it on every update. The browser reloads the page only when the
+`iframe` element is replaced or its `src` changes, so you can keep the
+content stable by controlling those two things.
+
+## Cases That Reload the Content
+
+| Situation | Reloads? |
+|---|---|
+| The `src` changes to a different URL | Yes |
+| The `src` is set to the same value again | No |
+| A new `iframe` component is created | Yes |
+| The `iframe`, or one of its parents, is re-rendered (`invalidate()`, an `include` whose `src` changes, a rebuilt MVVM template) | Yes |
+| The whole page is loaded again | Yes |
+| The `iframe` is hidden or shown, for example by switching tabs in a `tabbox` | No |
+
+- **Changing `src`:** The browser navigates the iframe to the new URL.
+  Setting the same value again sends no change to the browser.
+- **Creating a new `iframe`:** A new DOM element always starts a new load.
+- **Re-rendering:** ZK replaces the DOM of the component with fresh HTML,
+  so the new `iframe` element loads its content again. The `outer`
+  command in the AU response marks this replacement. Some setters on
+  other components also re-render them on the client. For example,
+  `tabbox` rerenders itself when `tabscroll` changes, which reloads every
+  `iframe` inside its tab panels.
+- **Hiding and showing:** A tab panel that is not selected is only hidden
+  with the CSS `display` property. The `iframe` element stays in the DOM,
+  so the content keeps its state and does not reload.
+
+## Avoid Unwanted Reloads
+
+### Keep One iframe and Pass Parameters with postMessage
+
+Changing `src` to pass new parameters reloads the whole page. Instead,
+keep one `iframe` with a fixed `src` and send the parameters as messages
+with `window.postMessage`. The embedded page receives the message and
+updates itself without a reload.
+
+Name the `iframe` so the ZK page can find its window:
+
+```xml
+<iframe name="reportFrame" src="https://reports.example.com/viewer"
+    style="width:100%; height:500px;"/>
+```
+
+On the ZK side, send the parameters with `Clients.evalJavaScript`. Use the
+origin of the embedded application as the `targetOrigin` instead of `"*"`,
+so that the browser delivers the message only to that origin:
+
+```java
+String js = "document.querySelector('iframe[name=\"reportFrame\"]')"
+        + ".contentWindow.postMessage({type: 'myLib.params', params: {year: 2026}},"
+        + " 'https://reports.example.com');";
+Clients.evalJavaScript(js);
+```
+
+In the embedded page, check `event.origin` before you use the data.
+Ignore every message from an origin you do not trust:
+
+```html
+<script>
+  var ZK_ORIGIN = 'https://zk.example.com'; // origin of the ZK application
+  window.addEventListener('message', function (event) {
+    if (event.origin !== ZK_ORIGIN || event.source !== window.parent)
+      return; // ignore messages from other sites
+    if (event.data && event.data.type === 'myLib.params')
+      applyParams(event.data.params); // update the page without reloading it
+  });
+</script>
+```
+
+The embedded page can be slower to load than the first message. If it
+is, the message is lost. Let the embedded page post a ready message to
+its parent when it starts, and send the current parameters again when
+that message arrives. Remember that a re-rendered `iframe` loads a new
+page, so the parameters must be sent again after each reload.
+
+### Keep the iframe Out of Re-rendered Components
+
+Place the `iframe` in a part of the page that ZK does not re-render. Do
+not put it inside an `include` whose `src` changes, a template that is
+applied again, or a component that is invalidated often. Update the
+other parts of the page around it instead. If a `tabbox` must change
+its `orient`, `tabscroll`, `maximalHeight`, or `panelSpacing`, it
+re-renders, so keep an `iframe` out of that `tabbox` or accept the
+reload.
+
+### Find the Cause in the AU Response
+
+When an `iframe` reloads unexpectedly, look at the AU response in the
+browser developer tools (the Network tab, the `/zkau` request). Find the
+command that touches the `iframe`:
+
+- `outer`: ZK re-rendered the `iframe` or one of its parents. Find the
+  component whose UUID is in the command, then trace which
+  `invalidate()` call or `include` change caused it.
+- `setAttr` with `src`: the `src` changed.
+- `addChd` or `rm`: a component was created or removed around the
+  `iframe`.
+
+See [Re-render Components]({{site.baseurl}}/zk_dev_ref/debugging#re-render-components)
+in the ZK Developer's Reference for an example of the `outer` command
+and how to read it.
+
 # Properties
 
 ## Autohide
