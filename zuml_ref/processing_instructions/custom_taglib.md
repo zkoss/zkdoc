@@ -90,7 +90,7 @@ Then, you can declare them in a zul:
 
 # Solving config.xml Dependence
 
-### The config-name Element
+## The config-name Element
 
 **Syntax:**
 
@@ -101,7 +101,7 @@ Then, you can declare them in a zul:
 It specifies the configuration's name. The name must be unique if it is
 referenced by other configuration files (with [the depends element](#the-depends-element)).
 
-### The depends Element
+## The depends Element
 
 **Syntax:**
 

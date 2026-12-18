@@ -3,14 +3,13 @@ To get an in-depth understanding of the following paragraphs, it is recommended 
 
 The [ global command binding usage section](../data_binding/global_command_binding#usage) demonstrates how you can communicate between multiple ViewModels. We can also use the same mechanism to perform communication between a composer and a ViewModel, but of course, usage is a little different.
 
-Posting a Command from a Composer to a ViewModel
-================================================
+# Posting a Command from a Composer to a ViewModel
 
 We know that global command is triggered by [ binder sending events into event queue](../data_binding/binder), hence, ViewModels attached with binders are able to communicate with each other by global command. However, a composer doesn't have a binder to send a global command, therefore, we provide a utility class, **[BindUtils](http://www.zkoss.org/javadoc/latest/zk/org/zkoss/bind/BindUtils.html)**, that can do this job. You can use it in a composer.
 
 For example, after adding a product, you want to tell ` ShoppingCartViewModel ` to refresh shopping cart's items. Assuming that we do not change the default setting such that ShoppingCartViewModel's binder (receiver) subscribes to the default event queue.
 
-#### Send a global command in a composer (Sender)
+## Send a global command in a composer (Sender)
 
 ```java
 public class MyComposer extends SelectorComposer {
@@ -29,7 +28,7 @@ public class MyComposer extends SelectorComposer {
 
 In the `ShoppingCartViewModel`, we should declare a global command method named `updateShoppingCart` to receive this command request and refresh cart items. The code snippet below shows this.
 
-#### Global command in a ViewModel (Receiver)
+## Global command in a ViewModel (Receiver)
 
 ```java
 public class ShoppingCartViewModel {
@@ -45,13 +44,12 @@ public class ShoppingCartViewModel {
 -   As [a binder subscribes to desktop scope event queue by default](../data_binding/binder), we only need to declare a global command.
 -   To receive parameters with global command, please refer to [advanced/Parameters\#A\_Global\_Command\_Example](./parameters#a-global-command-example).
 
-Posting a Command from a ViewModel to a Composer
-================================================
+# Posting a Command from a ViewModel to a Composer
 As a ViewModel has a binder attached to it, triggering a global command doesn't need [BindUtils](http://www.zkoss.org/javadoc/latest/zk/org/zkoss/bind/BindUtils.html), we can simply use global command binding.
 
 Assuming that we want to inform a composer to update shopping cart's items.
 
-#### Bind global command in a ZUL (Sender)
+## Bind global command in a ZUL (Sender)
 
 ```xml
 <window apply="org.zkoss.bind.BindComposer" binder="@init(queueName='myqueue')"
@@ -63,7 +61,7 @@ Assuming that we want to inform a composer to update shopping cart's items.
 
 As mentioned earlier, global command is sent by event queue, the composer (receiver) should subscribe to the same scope event queue to receive this global command.
 
-#### To subscribe global command (Receiver) to the event queue
+## To subscribe global command (Receiver) to the event queue
 
 ```java
 public class MyComposesr extends SelectorComposer<Component> {

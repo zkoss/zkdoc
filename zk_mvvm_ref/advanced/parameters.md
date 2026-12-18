@@ -1,7 +1,6 @@
 # Parameters
 
-Retrieve Binding Parameter
-==========================
+# Retrieve Binding Parameter
 ZK allows you to **pass any object or value that can be referenced by EL** on a ZUL to command method through command binding annotation. Your command method's signature should have a corresponding parameter that is
 annotated with`@BindingParam` with the same type and key.
 
@@ -21,15 +20,14 @@ The expression is optional. It's used only when you want to pass parameters to c
 We can use simplified syntax to pass parameter by sequential order.
 ** @('commandName', [EL-expression1], [EL-expression2]) **
 
-A Local Command Example
------------------------
+## A Local Command Example
 Assume we have data in grid. It's common to put a button at the end of a row to manipulate it, like delete or update. We usually need index or domain object of a row to perform a action like update.
 
 ![Mvvm-binding-parameters]({{site.baseurl}}/zk_mvvm_ref/images/mvvm-binding-parameters.png)
 
 Here is the zul of above screenshot:
 
-#### Example to pass parameters
+### Example to pass parameters
 
 ```xml
 <grid id="outergrid" width="700px" model="@bind(vm.items)">
@@ -54,7 +52,7 @@ Here is the zul of above screenshot:
 -   Line 13: We retrieve row index (Integer class) by iteration status variable and pass it with key "index".
 -   Line 14: We retrieve domain object (Item class) by iteration variable and pass it with key "item".
 
-#### Command methods in the ViewModel
+### Command methods in the ViewModel
 
 ```java
 @Command
@@ -72,8 +70,7 @@ public void delete(@BindingParam("item") Item item ) {
 -   Line 2: Command method showIndex() should have a Integer in its argument list. We also have to specify the key "index" in`@BindingParam`.
 -   Line 7: The same as delete(), it should have a parameter with Item class in its argument list. We also have to specify the key "item" in`@BindingParam`.
 
-A Global Command Example
-------------------------
+## A Global Command Example
 Passing parameter in global command binding can share data among ViewModels.
 
 The following code passes selected item to another ViewModel.
@@ -90,11 +87,10 @@ public void detail(@BindingParam("name") String name) {
 }
 ```
 
-Parameter Default Value
------------------------
+## Parameter Default Value
 You could choose not to pass parameter for a command method that has parameters. The parameter will become null if you don't pass it, but you can choose to give it a default value with`@Default`. This annotation can be used with other parameter related annotations.
 
-#### Specify parameter's default value
+### Specify parameter's default value
 
 ```java
 @Command
@@ -117,7 +113,7 @@ public void showIndex(@BindingParam("index") @Default("0") Integer index) {
 
 You can even pass UI components. This resort can make you manipulate UI components directly but also adds a coupling between ViewModel and View which weaken the strength of MVVM pattern.
 
-#### Example to pass a UI component
+### Example to pass a UI component
 
 ```xml
 <listbox model="@load(vm.items)" selectedItem="@bind(vm.selected)" hflex="true" height="300px">
@@ -137,7 +133,7 @@ You can even pass UI components. This resort can make you manipulate UI componen
 ```
 -   We pass listitem by implicit object "self".
 
-#### Command method to receive UI component
+### Command method to receive UI component
 
 ```java
 @Command
@@ -146,13 +142,11 @@ public void popupMessage(@BindingParam("target") Component target, @BindingParam
 }
 ```
 
-Retrieve Context Object
-=======================
+# Retrieve Context Object
 We can retrieve a value or implicit objects from various context scopes in **initial methods** (methods with **` @Init `**) and **command methods** (methods with **` @Command `**) by applying parameter related annotation on these method's parameters. We list all available HTTP context objects retrieved by parameters annotations related annotations in sections under [Parameters](../syntax/parameters)
 
-Retrieve HTTP Context Object
-----------------------------
-#### Example to get browser information
+## Retrieve HTTP Context Object
+### Example to get browser information
 
 ```java
 public class HttpParamVM {
@@ -167,7 +161,7 @@ public class HttpParamVM {
 ```
 You can apply multiple parameter-related annotations on one method's parameter, and the binder will retrieve the value among multiple context scopes in specified order. It continues to find in next context scope until it retrieves first non-null object.
 
-#### Multiple context scope retrieval example
+### Multiple context scope retrieval example
 
 ```java
 @Init
@@ -177,13 +171,12 @@ public void init(@CookieParam("nosuch") @HeaderParam("user-agent") String guess)
 ```
 -   In above example, it searches in HTTP request cookie first. If not found a non-null object, it continue to retrieve in HTTP request header.
 
-Retrieve ZK Context Object
---------------------------
+## Retrieve ZK Context Object
 You can also receive ZK context object by `@ContextObject` with various `org.zkoss.bind.annotation.ContextType ` including [Execution](http://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Execution.html), [Desktop](http://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Desktop.html), [Session](http://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Session.html), [BindContext](http://www.zkoss.org/javadoc/latest/zk/org/zkoss/bind/BindContext.html), [Binder](http://www.zkoss.org/javadoc/latest/zk/org/zkoss/bind/Binder.html), etc. We list all available context objects you can retrieve by`@ContextObject` in [Syntax/ViewModel/Parameters/@ContextParam](../syntax/contextparam)
 
 We retrieve current binding source component and ViewModel's view component at initial method and command method.
 
-#### Example to retrieve ZK context object
+### Example to retrieve ZK context object
 
 ```java
 @Init
@@ -204,7 +197,7 @@ public void showId(@ContextParam(ContextType.COMPONENT) Component component,
 ```
 We create 2 labels that bound to current binding component's id and view component's id.
 
-#### A zul bound to above ViewModel
+### A zul bound to above ViewModel
 
 ```xml
 <vbox id="vbox" apply="org.zkoss.bind.BindComposer" viewModel="@id('vm') @init('eg.ContextParamVM')">
@@ -216,8 +209,7 @@ We create 2 labels that bound to current binding component's id and view compone
 -   When the page is loaded, component's and view's id are both "vbox". For init(), its current binding source component is vbox. As we apply @init on vbox, it's always the ViewModel's view component.
 -   After clicking the button, component's id becomes "cmd" because command binding's binding source component is the button and view's id doesn't change.
 
-Retrieve Event Object
----------------------
+## Retrieve Event Object
 {% include supported-since.html version="6.0.1" %}
 {% include edition-availability.html edition="ee" %}
 
@@ -237,7 +229,7 @@ Here we have a *label* to show what a user is typing in the *textbox*. The user'
 </vbox>
 ```
 
-#### ViewModel for the zul above
+### ViewModel for the zul above
 
 ```java
 public class EventViewModel {

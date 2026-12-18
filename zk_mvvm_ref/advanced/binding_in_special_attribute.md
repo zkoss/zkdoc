@@ -1,15 +1,13 @@
 # Binding in Special Attribute
 
-Special Attribute Issue
-=======================
+# Special Attribute Issue
 ZK Bind is a post-processing work on components after they have been created and it can control most attributes to change a component's status. However, there are [some special attributes]({{site.baseurl}}/zuml_ref/attributes) such as `if` and
 `forEach` in which ZK Bind can't work on because these attributes' value are determined and fixed when components are created. Therefore, binding these special attributes takes no effect on components, but you may want to use the functions that these special attributes provide, here we demonstrate alternative methods in MVVM approach.
 
-The "if" Versus the "visible"
-=============================
+# The "if" Versus the "visible"
 Assume that you want to show a "Delete" button only to a user who has administrative permission. There are several usages:
 
-#### specialAttribte.zul
+## specialAttribte.zul
 
 ```xml
 <!-- wrong usage, no effect -->
@@ -25,11 +23,10 @@ Assume that you want to show a "Delete" button only to a user who has administra
 -   Line 4: The button's creation is determined when a user visits the page and won't appear unless the user becomes a administrator andivsits the page again.
 -   Line 6,7: It is what we recommend for most cases. You can bind on `visible`, and it brings you almost the same effect as `if`. The `disabled` also has similar effect.
 
-The "forEach" Versus Children Binding
-=====================================
+# The "forEach" Versus Children Binding
 The `forEach` attribute also has the same issue.
 
-#### specialAttribute.zul
+## specialAttribute.zul
 
 ```xml
 <!-- "forEach" versus children binding  -->
@@ -48,14 +45,13 @@ The `forEach` attribute also has the same issue.
 -   Line 5: The checkboxes are created at the beginning when a user visits the page and won't change even if we change `vm.personLIst`.
 -   Line 7: [ Children binding](../data_binding/children_binding) is used when you want to dynamically create and destroy components.
 
-Binding values to client attribute
-=====================================
+# Binding values to client attribute
 ZK component may receive client attributes using the xml namespace "[client/attribute](/zuml_ref/client_attribute)".
 Client-attributes are added to the rendering information of components, and must be follow the same rules as the special attributes.
 
 The client attribute must be initialized using the `${value}` syntax, and doesn't support `@init`, `@load` or `@bind`.
 
-#### specialAttribute.zul
+## specialAttribute.zul
 
 ```xml
 <div xmlns:ca="client/attribute">

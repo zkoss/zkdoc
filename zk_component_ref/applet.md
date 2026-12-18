@@ -21,7 +21,7 @@ to specify them.
   ca:whatever_name="whatever_value"/>
 ```
 
-### Archive and Codebase
+## Archive and Codebase
 
 Since 5.0.3, both `archive` and `codebase` properties are encoded with
 the application's context path and URL rewriting, so you don't and

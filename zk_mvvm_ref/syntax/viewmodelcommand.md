@@ -20,7 +20,7 @@ The optional annotation's element is a String for command's name and that name i
 We can also use parameter related annotations on initial method's parameters; please refer to subsections of [ Parameters](./parameters) for more information.
 
 # Example
-#### Method name as command name
+## Method name as command name
 
 ```java
 @Command
@@ -30,7 +30,7 @@ public void search() {
     selected = null;
 }
 ```
-#### Specify command name
+## Specify command name
 
 ```java
 @Command("delete")

@@ -24,7 +24,7 @@ throws java.io.IOException {
 }
 ```
 
-#### Why renderProperties and smartUpdate?
+## Why renderProperties and smartUpdate?
 
 A common question is why
 [org.zkoss.zk.ui.AbstractComponent#renderProperties(org.zkoss.zk.ui.sys.ContentRenderer)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/AbstractComponent.html#renderProperties(org.zkoss.zk.ui.sys.ContentRenderer))

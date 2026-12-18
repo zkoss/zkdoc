@@ -1,12 +1,10 @@
 # EL Expression
 
-EL Expression in Data Binding
-=============================
+# EL Expression in Data Binding
 In ZK bind annotation, we adopt EL expression to specify a binding target and reference an implicit object. The binding target is mostly a ViewModel's (nested) properties. You can use EL expression in a ZUL
 which is described in the section [ZK Developer's Reference/UIComposing/ZUML/EL Expressions]({{site.baseurl}}/zk_dev_ref/ui_composing/el_expressions). But using EL in ZK bind annotation is a little bit different in format and evaluation.
 
-Basic Format
-------------
+## Basic Format
 [ All ZK bind annotation](../syntax/data_binding) has the general format:
 
 ```xml
@@ -22,8 +20,7 @@ We just need to write one key-value pair and omit default key name. We often use
 
 Although all ZK bind annotation has the general format, the way how a binder parse and evaluates the EL expression is different among different annotations. We'll describe the differences in the following sections.
 
-Run-time Evaluation
--------------------
+## Run-time Evaluation
 A binder usually evaluates an EL expression each time when it wants to access the target object. Hence The evaluation result might be different from time to time.
 
 ### Command binding according to run-time value
@@ -42,8 +39,7 @@ A binder usually evaluates an EL expression each time when it wants to access th
 ```
 - If evaluation result of `vm.currentField` is firstName, the binder loads `vm.person.firstName`. So which property of `vm.person` that a binder loads depends on `vm.currentField`'s evaluation result.
 
-Call ViewModel Methods
-----------------------
+## Call ViewModel Methods
 You can use EL expression to call a method in a ViewModel.
 ### Call concat() of a ViewModel
 
@@ -51,8 +47,7 @@ You can use EL expression to call a method in a ViewModel.
 <label value="@load(vm.concat(vm.foo, 'postfix'))"/>
 ```
 
-Call Tag Library's Methods
---------------------------
+## Call Tag Library's Methods
 We could call [tag library's methods in a zul with EL expression]({{site.baseurl}}/zuml_ref/processing_instructions/taglib) equally, we can also call them in a data binding expression and this calling can be nested. The syntax is as follows:
 
 ```xml
@@ -65,8 +60,7 @@ We could call [tag library's methods in a zul with EL expression]({{site.baseurl
 * Line 3: core's cat method.
 * Line 4: Nested calling with core's cat3 method and formatNumber.
 
-Call Xel Methods
-----------------------
+## Call Xel Methods
 The [xel method]({{site.baseurl}}/zuml_ref/processing_instructions/xel_method) allows developers to call a Java class's static method in EL expression without defining a tag library. You can also use this feature in data binding expression
 
 ```xml
@@ -79,8 +73,7 @@ The [xel method]({{site.baseurl}}/zuml_ref/processing_instructions/xel_method) a
     <label value="@load(x:max(vm.value1, vm.value2))"/>
 ```
 
-Tips
-----------------
+## Tips
 Some EL characters are illegal in XML attribute or ZK annotation, you should replace them with other EL operators.
 
 | Character | Replacement |

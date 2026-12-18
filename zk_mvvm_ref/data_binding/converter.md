@@ -1,8 +1,7 @@
 # Converter
 Converter performs two way conversion between ViewModel's property and UI component attribute value. It converts data to component attribute when loading ViewModel's property to components and converts back when saving to ViewModel. It's quite common requirement to display data in different format in different context. Using converter developers can achieve this without actually changing the real data in a ViewModel.
 
-Implement a Converter
-=====================
+# Implement a Converter
 Developers can create a custom converter by implementing the [Converter](http://www.zkoss.org/javadoc/latest/zk/org/zkoss/bind/Converter.html) interface. The method
 `coerceToUi() ` is invoked when loading ViewModel's property to component and its return type should correspond to bound component attribute's value<sub>[1]</sub>. The ` coerceToBean() ` is invoked when saving. If you only need to one way conversion, you can leave unused method empty.
 
@@ -54,11 +53,10 @@ According to above code, we can pass a “format” parameter to 'formattedDate'
 <label value="@load(item.creationDate) @converter(vm.myConverter, format='yyyy/MM/dd')"/>
 ```
 
-Use Custom Converter
-====================
+# Use Custom Converter
 The most common way to apply a converter is to bind a component attribute to **ViewModel's property which is a custom converter** or you can also specify custom * converter's full-qualified class name*.
 
-#### Return a converter as a property
+## Return a converter as a property
 
 ```java
 public class MyViewModel{
@@ -69,7 +67,7 @@ public class MyViewModel{
     }
 }
 ```
-#### Example to use custom converter
+## Example to use custom converter
 
 ```xml
 <label value="@load(vm.message) @converter(vm.myConverter)"/>
@@ -77,8 +75,7 @@ public class MyViewModel{
 <label value="@load(vm.message) @converter('com.foo.MyConverter')"/>
 ```
 
-Register Application Level Converters
-=====================================
+# Register Application Level Converters
 > Available for ZK: EE
 
 {% include supported-since.html version="6.0.1" %}
@@ -100,8 +97,7 @@ Then use them by converter name.
 
 \[1\]: Application level converter only has one instance and is shared between all binders.
 
-Use Built-in Converter
-======================
+# Use Built-in Converter
 ZK have provided some built-in application level converters that are commonly used. You can use them with name and parameters: **`@converter('converterName', parameterKey='value')`**.
 
 Currently, built-in converter we provide are :
@@ -123,8 +119,7 @@ Currently, built-in converter we provide are :
 ```
 - You should specify time pattern in format parameter's value for formattedTime converter, the value is only related to hour/minute/second/millisecond value of Date object.
 
-Use Converter in Children Binding
-=================================
+# Use Converter in Children Binding
 {% include supported-since.html version="6.0.1" %}
 
 Children-binding also supports converters, and it has a [default converter](./children_binding) (If user doesn't assign one) to convert user provided object into a ` Collection ` object. Users can use a customized converter like other binding. If you implement a converter for children

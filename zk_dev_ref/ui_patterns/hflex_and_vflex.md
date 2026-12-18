@@ -264,7 +264,7 @@ The result is
 Notice that we also specify `hflex="1"` to the textbox, so it will take
 up the whole space.
 
-### Alignment
+## Alignment
 
 When we create a form, we will put some input elements in a Grid. We can
 set hflex="min" to Grid and each Column to keep Grid with minimal size.
@@ -324,7 +324,7 @@ class="sourceCode xml"><code class="sourceCode xml"><span id="cb1-1"><a href="#c
 </tbody>
 </table>
 
-### Cell colspan
+## Cell colspan
 
 Sometimes we need to put some elements in cross column, we can put it in
 a Cell and set hflex="1" to the element.

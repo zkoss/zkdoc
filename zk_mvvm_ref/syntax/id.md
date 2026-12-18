@@ -18,7 +18,7 @@ When we use it in "form" attribute, it gives an id to reference form's middle ob
 
 # Example
 
-#### Usage in viewModel attribute
+## Usage in viewModel attribute
 
 ```xml
 <window apply="org.zkoss.bind.BindComposer" viewModel="@id('vm') @init('foo.ChildrenMenuVM')"

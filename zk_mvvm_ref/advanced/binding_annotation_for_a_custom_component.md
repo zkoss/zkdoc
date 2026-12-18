@@ -3,8 +3,7 @@ When we apply data binding expression on a component's attribute, ZK automatical
 
 Before we declare data binding annotation for a new custom component, only load binding will work. We need to declare explicitly to let save binding work. This section describes about how to declare it.
 
-Create a Custom Component
-=========================
+# Create a Custom Component
 
 In order to explain how to declare data binding definition, we create a macro component with a custom class as an example. (Please [ refer here]({{site.baseurl}}/zk_dev_ref/ui_composing/implement_custom_java_class) for details.) The macro component is named "EditableLabel". It's a label with in-place editor. This component display a label first. When we double click it, it switch to a textbox for editing and change label's value.
 
@@ -51,7 +50,7 @@ public class EditableLabel extends HtmlMacroComponent {
 
 -   Line 34: This component sends custom event to notify that *Label*'s value is changed.
 
-#### editablelabel.zul
+## editablelabel.zul
 
 ```xml
 <zk>
@@ -60,8 +59,7 @@ public class EditableLabel extends HtmlMacroComponent {
 </zk>
 ```
 
-Declare Data Binding in Language Addon XML
-==========================================
+# Declare Data Binding in Language Addon XML
 
 In order to let BindComposer knows how to process a custom component's data binding expression, we should declare data binding definition. For complete XML's element and attributes, please refer to [ Data Binding]({{site.baseurl}}/zk_component_ref/data_binding) and [ Language Definition]({{site.baseurl}}/zk_client_side_ref/language_definition). Here we only cover mostly commonly used attributes.
 
@@ -96,8 +94,7 @@ For our example, the key point is to declare when to save component's "value" pr
 -   Line 10: Specify which property of this component that ZK should save.
 -   Line 16-17: Specify the event name that when the component sends it, ZK should save the specified property.
 
-Declare Data Binding by Java Annotation
-=======================================
+# Declare Data Binding by Java Annotation
 
 We can also declare data binding definition by Java annotation, [ComponentAnnotation](http://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/annotation/ComponentAnnotation.html). It's an alternative to XML file. In order to make the custom component be available for all pages, we still need to declare it in lang-addon.xml which we mentioned above.
 

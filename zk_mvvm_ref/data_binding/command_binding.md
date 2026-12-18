@@ -1,7 +1,6 @@
 # Command Binding
 
-Overview
-========
+# Overview
 Command binding is a mechanism for hooking up a UI component's event such as button's onClick to [ViewModel's Command](../viewmodel/commands) without writing code. This binding is established by`@command` with the command's name in a ZUL. We can only bind one event to only one Command but can bind multiple events to the same Command.
 
 Command's name is the name of ViewModel's method with Java annotation`@Command` by default. You can also specify a Command's name in`@Command`'s element.
@@ -80,8 +79,7 @@ public class OrderVM {
 }
 ```
 
-Empty Command
--------------
+## Empty Command
 If we specify command name with an **empty string literal** or evaluation result of EL inside ` @command() ` is **null**, the binder will ignore that command. It's handy if you want to do nothing in some cases. For example:
 
 ####Empty command
@@ -92,15 +90,14 @@ If we specify command name with an **empty string literal** or evaluation result
 <button onClick="@command(empty vm.selection ? 'save' : null"/>
 ```
 
-Default Command
----------------
+## Default Command
 {% include supported-since.html version="6.5.1" %}
 
 We can apply **`@DefaultCommand`** to mark a method as a default command method which is invoked only if a command binding doesn't match any other command methods. When a binder receives a command, it starts to find ViewModel's command methods by matching its name. Only if the binder cannot find a matched method, it invokes default command method.
 
 Assume that there are only two command methos in the below ViewModel. If we trigger a command “exit”, a binder invokes the default command method `defaultAction()` because it cannot find a command method named “exit”.
 
-#### ViewModel with default command method
+### ViewModel with default command method
 
 ```java
 public class OrderVM {
@@ -117,17 +114,16 @@ public class OrderVM {
 }
 ```
 
-Command Execution
-=================
+# Command Execution
 A command execution is a mechanism of ZK Bind where it performs a method call on the ViewModel. It binds to a component's event and when a binding event comes, binder will follow the life-cycle to complete the execution. There are 6 phases in the `COMMAND` execution: `VALIDATION`, `SAVE-BEFORE`, `LOAD-BEFORE`, `EXECUTE`, `SAVE-AFTER`, `LOAD-AFTER`.
 
-### Saving and Loading in Command Execution
+## Saving and Loading in Command Execution
 You could save multiple values to ViewModel at the same time before or after the `EXECUTE` phase (i.e., call the ViewModel's command method) by using the `@save(expression, before|after='a-command')` syntax (use this syntax, the value will not be saved immediately after being edited by user). You can also load values to a component before or after the `EXECUTE` phase by using the `@load(expression, before|after='a-command')` syntax.
 
-### Validation in Command Execution
+## Validation in Command Execution
 Validation is also included in the command execution. It is performed in the `VALIDATION` phase before any other phases. If there are multiple save bindings that depend on the same command, all validators of binding will be called in the `VALIDATION` phase. If a validator said invalid, the execution will be broken, and ignored in the remaining phases.
 
-### Phases of Command Execution
+## Phases of Command Execution
 Following is the phases of a Command Execution:
 
 ![MVVM Command Execution](/zk_mvvm_ref/images/mvvm-command-execution.png)

@@ -46,7 +46,7 @@ public class VM{
        <button label="change" onClick="@command('doCountChange')" />
 </window>
 ```
-#### Combine with `@NotifyCommand` :
+## Combine with `@NotifyCommand` :
 
 ```java
 @NotifyCommand(value="upateData", onChange="_vm_.count")

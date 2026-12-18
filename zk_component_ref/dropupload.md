@@ -262,7 +262,7 @@ attribute as demonstrated below:
 <dropupload viewerClass="foo.MyFileViewer" content="custom viewer" detection="none" />
 ```
 
-### Uploader
+## Uploader
 
 Below is a summarised description table of the *Uploader* when passed a
 selected file from the user.

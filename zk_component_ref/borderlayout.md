@@ -101,7 +101,7 @@ that East and West also takes on the height of Center.
 </borderlayout>
 ```
 
-### flex
+## flex
 
 > **Note:** The `flex` attribute of a layout region was removed in ZK 10.0.0 (`LayoutRegion#setFlex`). Set `vflex="1"` on the child component instead, as shown below.
 
@@ -134,7 +134,7 @@ child component.
 </borderlayout>
 ```
 
-### Scrolling
+## Scrolling
 
 - The height of Center depends on Borderlayout but not on its child,
   therefore, the height of Center will not be expanded by the growing
@@ -182,7 +182,7 @@ configuration in zk.xml.
 **Note:** the value of org.zkoss.zul.nativebar is true by default ({%
 include supported-since.html version="7.0.2" %}
 
-### Grown by children
+## Grown by children
 
 - To make Borderlayout dependable on the size of its child components,
   [vflex feature]({{site.baseurl}}/zk_dev_ref/ui_patterns/hflex_and_vflex#minimum-flexibility)
@@ -211,7 +211,7 @@ include supported-since.html version="7.0.2" %}
 </borderlayout>
 ```
 
-### Borderlayout in a container
+## Borderlayout in a container
 
 - Almost all containers' heights depend on their child components,
   however, the height of Borderlayout does not expand accordingly to the

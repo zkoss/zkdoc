@@ -14,7 +14,7 @@ The evaluation result of EL expression should be the name of a template which is
 
 # Example
 
-#### Dynamic template upon iteration status variable
+## Dynamic template upon iteration status variable
 
 ```xml
 <combobox model="@bind(item.options ) @template(forEachStatus.index eq 0 or forEachStatus.index eq 2 ? 'model1' : 'model2')">
@@ -27,7 +27,7 @@ The evaluation result of EL expression should be the name of a template which is
 </combobox>
 ```
 
-#### Recursive usage
+## Recursive usage
 
 ```xml
 <vlayout id="vlayout" children="@load(vm.nodes) @template('greenBox')">

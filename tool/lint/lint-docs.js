@@ -18,6 +18,7 @@
  *   ZK007  front-matter-title    — page without front matter, or front matter without title
  *   ZK008  zkmax-ee-badge        — zkmax (EE-only) component page without the EE edition badge
  *   ZK009  javadoc-link-format   — malformed zkoss javadoc URL (space, backtick, \_, no .html)
+ *   ZK010  heading-outline       — setext heading, or a heading that skips a level (breaks the TOC)
  */
 
 const fs = require('fs');
@@ -34,6 +35,7 @@ const { check: checkZK006 } = require('./rules/supported-events');
 const { check: checkZK007 } = require('./rules/front-matter-title');
 const { check: checkZK008 } = require('./rules/zkmax-ee-badge');
 const { check: checkZK009 } = require('./rules/javadoc-link-format');
+const { check: checkZK010 } = require('./rules/heading-outline');
 
 const REPO_ROOT = path.resolve(__dirname, '..', '..');
 const INCLUDES_DIR = path.join(REPO_ROOT, '_includes');
@@ -90,6 +92,7 @@ function lintFile(lines, rel, declaredIds) {
         ...checkZK007(lines, rel),
         ...checkZK008(lines, rel),
         ...checkZK009(lines),
+        ...checkZK010(lines),
     ];
     return { all, fixable: issues002 };
 }

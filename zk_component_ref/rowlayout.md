@@ -37,7 +37,7 @@ Next, use rowchildren component to place components into an integral
 number of these columns. You can also optionally specify how many
 columns to skip ahead.
 
-### Equally Divided
+## Equally Divided
 
 ```xml
     <rowlayout ncols="12">
@@ -49,7 +49,7 @@ columns to skip ahead.
     </rowlayout>
 ```
 
-### Position Offset
+## Position Offset
 
 ```xml
     <rowlayout ncols="12">
@@ -59,7 +59,7 @@ columns to skip ahead.
     </rowlayout>
 ```
 
-### Column Spacing
+## Column Spacing
 
 ```xml
     <rowlayout ncols="12" spacing="100%">

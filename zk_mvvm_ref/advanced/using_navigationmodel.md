@@ -3,10 +3,9 @@
 
 By the help of **[NavigationModel](http://www.zkoss.org/javadoc/latest/zk/org/zkoss/zuti/zul/NavigationModel.html)** and `<apply>`, we can construct a multi-level navigation and load template of each level to be applied with ease.
 
-Construct a Model
-=================
+# Construct a Model
 
-#### Create a navigation object
+## Create a navigation object
 
 ```java
 public class MyObject {
@@ -21,7 +20,7 @@ public class MyObject {
 }
 ```
 
-#### Create a NavigationModel in the ViewModel
+## Create a NavigationModel in the ViewModel
 
 ```java
 public class MyVM {
@@ -43,7 +42,7 @@ public class MyVM {
 - We declared a `NavigationModel` for storing many `MyObject`.
 - The path string `AAA/AAA1` means level 1 is AAA and level 2 is AAA1.
 
-#### Nested level in ZUML
+## Nested level in ZUML
 
 ```xml
 <apply level="@load(vm.navModel.root)">
@@ -54,12 +53,11 @@ public class MyVM {
 </apply>
 ```
 
-Render a level
-==============
+# Render a level
 
 In each level, we defined different properties like `level` or `level2` to store the **[NavigationLevel](http://www.zkoss.org/javadoc/latest/zk/org/zkoss/zuti/zul/NavigationLevel.html)** object. So we can get the current navigated object by calling `getCurrent()`.
 
-#### ZUML
+## ZUML
 
 ```xml
 <apply level="@load(vm.navModel.root)">
@@ -67,19 +65,18 @@ In each level, we defined different properties like `level` or `level2` to store
 </apply>
 ```
 
-Navigate a level
-================
+# Navigate a level
 
 You can bind a `@command` which is calling `navigateTo` for navigating items.
 
-#### ZUML
+## ZUML
 
 ```xml
 <a label="Navigate to BBB"
    onClick="@command('navTo', level=level, key='BBB')" />
 ```
 
-#### ViewModel
+## ViewModel
 
 ```java
 @Command
@@ -98,12 +95,11 @@ public void navByPath(@BindingParam("path") String path) {
 }
 ```
 
-Iterate a level
-===============
+# Iterate a level
 
 To list all items in a level, use `getItems()` or `getItemIterator()` to a list of `Pair` objects which x is key and y is value.
 
-#### ZUML
+## ZUML
 
 ```xml
 <forEach items="@load(level.items)">

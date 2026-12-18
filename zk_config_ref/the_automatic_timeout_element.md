@@ -40,7 +40,7 @@ specify the correct device. For example,
 Please refer to [ZK Developer's Reference/UI Patterns/Session Timeout Management]({{site.baseurl}}/zk_dev_ref/ui_patterns/session_timeout_management)
 for more information.
 
-### Page-level Automatic Timeout
+## Page-level Automatic Timeout
 
 If you want to specify whether or not to automatically timeout for
 particular pages, you can use [ the page directive](/zuml_ref/processing_instructions/page#automatictimeout).

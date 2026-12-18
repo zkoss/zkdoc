@@ -16,14 +16,14 @@ You give annotation element's value with a String, and ZK will cast to the corre
 
 # Example
 
-#### Pass parameter from a zul
+## Pass parameter from a zul
 
 ```xml
 <button id="first" onClick="@command('cmd', arg2=100)"/>
 <button id="second" onClick="@command('cmd')"/>
 ```
 
-#### Example to assign default value
+## Example to assign default value
 
 ```java
 @Command

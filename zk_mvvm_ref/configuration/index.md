@@ -1,7 +1,6 @@
 # Configuration
 
-Register Application Level Converters
-=====================================
+# Register Application Level Converters
 > Available for ZK: EE
 
 {% include supported-since.html version="6.0.1" %}
@@ -24,8 +23,7 @@ Then use them by converter name.
 
 \[1\]: Application level converter only has one instance and is shared between all binders.
 
-Register Application Level Validators
-=====================================
+# Register Application Level Validators
 > Available for ZK: EE
 
 {% include supported-since.html version="6.0.1" %}
@@ -48,8 +46,7 @@ Then use them by validator name.
 
 \[1\]: Application level validator only has one instance and is shared between all binders.
 
-Print ZK Bind Debugging Information
-===================================
+# Print ZK Bind Debugging Information
 
 {% include supported-since.html version="6.5.2" %}
 
@@ -127,8 +124,7 @@ The printed message looks like:
 [6431]    *[load:prop-load] vm.element.name > value A-GCMD1 <label uuid="j5VUf" id="" />
 ```
 
-Debugging Tool: ZK Binding Tracker
-----------------------------------
+## Debugging Tool: ZK Binding Tracker
 
 The above configuration will print messages on the server's console, and it is system-wide, which means debugging information of all pages will be printed and it might become hard to read. We therefore hereby present you a tool: **ZK Binding Tracker** which is a Chrome extension that can be installed on your Chrome browser. It can display the debugging information for the current ZUL page in rich format.
 

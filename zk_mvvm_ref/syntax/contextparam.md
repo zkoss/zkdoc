@@ -6,7 +6,7 @@
 @ContextParam(ContextType.PAGE)
 ```
 
-#### Enumeration of all context
+## Enumeration of all context
 
 ```java
 enum ContextType {
@@ -35,7 +35,7 @@ The annotation is applied to initial (or command) method's parameter. Methods ca
 
 # Example
 
-#### Retrieve various context object in a ViewModel
+## Retrieve various context object in a ViewModel
 
 ```java
 @Init
@@ -63,7 +63,7 @@ The following is another example.
 </vbox>
 ```
 
-#### A ViewModel used by above zul
+## A ViewModel used by above zul
 
 ```java
 public class ContextParamVM {

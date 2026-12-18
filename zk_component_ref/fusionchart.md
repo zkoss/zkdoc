@@ -248,7 +248,7 @@ public class LinechartComposer extends SelectorComposer<Div> {
 }
 ```
 
-#### Line Chart Configurations
+### Line Chart Configurations
 
 ```java
         CategoryChartConfig config = new CategoryChartConfig();

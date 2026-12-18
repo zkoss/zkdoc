@@ -9,7 +9,7 @@ Default: `false`
 {% include supported-since.html version="10.3.0" %}
 Specifies whether to enable modern XMLHttpRequest event handling (`onload`, `onerror`, `ontimeout`, and `onabort`) for Comet server push. 
 By default, this is disabled (`false`), and ZK uses the legacy `onreadystatechange` handler. When enabled, it provides better event classification and allows easier client-side extensibility by introducing a dedicated `_createXHR` method that can be overridden to customize XHR requests.
-### Client-Side Customization
+## Client-Side Customization
 When enabled, you can customize XHR creation by overriding the `_createXHR` method:
 
 ```javascript

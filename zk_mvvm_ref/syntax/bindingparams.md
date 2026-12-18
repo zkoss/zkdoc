@@ -23,7 +23,7 @@ Though both annotations can be applied to an object, it is slightly different be
 
 # Example
 
-#### A plain old Java object (POJO)
+## A plain old Java object (POJO)
 
 ```java
 public class Message {
@@ -48,7 +48,7 @@ public class Message {
 }
 ```
 
-#### Command binding that pass parameters
+## Command binding that pass parameters
 
 ```xml
 <listbox model="@load(vm.items)" selectedItem="@bind(vm.selected)" hflex="true" height="300px">
@@ -67,7 +67,7 @@ public class Message {
 </listbox>
 ```
 
-#### Command method in ViewModel with binding parameter
+## Command method in ViewModel with binding parameter
 
 ```java
 @Command

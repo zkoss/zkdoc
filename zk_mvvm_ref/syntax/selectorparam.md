@@ -52,7 +52,7 @@ The value can be omitted if name is the same as the annotated parameter.
 </vbox>
 ```
 
-#### Example to pass components by selector
+## Example to pass components by selector
 
 ```java
 public class SelectorParamVM {

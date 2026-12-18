@@ -26,7 +26,7 @@ It could be any name; it's used as a key for parameter related Java annotation i
 
 # Example
 
-#### Use built-in validator named beanValidator
+## Use built-in validator named beanValidator
 
 ```xml
 <window id="win" apply="org.zkoss.bind.BindComposer" viewModel="@id('vm') @init(foo.MyViewModel)">
@@ -34,7 +34,7 @@ It could be any name; it's used as a key for parameter related Java annotation i
 </window>
 ```
 
-#### Use custom validator
+## Use custom validator
 
 ```xml
 <datebox id="cdbox" value="@bind(fx.creationDate) @validator(vm.creationDateValidator)"/>

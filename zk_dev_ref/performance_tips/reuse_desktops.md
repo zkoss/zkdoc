@@ -21,7 +21,7 @@ the following to `zk.xml`
 </listener>
 ```
 
-### org.zkoss.zkmax.ui.util.DesktopRecycle
+## org.zkoss.zkmax.ui.util.DesktopRecycle
 
 ZK provides a default implementation, the
 [org.zkoss.zkmax.ui.util.DesktopRecycle](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zkmax/ui/util/DesktopRecycle.html) class, to
@@ -45,7 +45,7 @@ public class MyRecycle extends org.zkoss.zkmax.ui.util.DesktopRecycle {
 }
 ```
 
-### Implement Your Own Desktop Recycle
+## Implement Your Own Desktop Recycle
 
 It is straightforward to implement the
 [org.zkoss.zk.ui.util.DesktopRecycle](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/util/DesktopRecycle.html)

@@ -1,13 +1,11 @@
 # Global Command Binding
 
-Overview
-========
+# Overview
 **Global Command Binding** is similar to command binding but the invoking method is a global command, a public method with `@GlobalCommand` in ViewModels. The local command can only be triggered by events of a ViewModel's Root View Component and its child components. The main difference from a command binding is the event doesn't have to belong to the ViewModel's root view component or its child component. **By default we can bind an event to any ViewModel's global command within the same desktop**. When we trigger a global command, all matched global commands in all ViewModels of the same desktop will be executed.
 
 ![MVVM Global Command Overview]({{site.baseurl}}/zk_mvvm_ref/images/mvvm-global-command-overview.png)
 
-Default Global Command
-----------------------
+## Default Global Command
 {% include supported-since.html version="6.5.1" %}
 
 Global command also supports **`@DefaultGlobalCommand`** to mark a method as a default global command method which is invoked only if a global command binding doesn't match any other global command methods. When a binder receives a global command, it starts to find ViewModel's command methods by matching its name. Only if the binder cannot find a matched method, it invokes default global command method.
@@ -17,7 +15,7 @@ ViewModel. If we trigger a global command "exit", a binder invokes the
 default global command method `defaultAction()` because it cannot find a
 command method named "exit".
 
-#### ViewModel with default command method
+### ViewModel with default command method
 
 ```java
 public class OrderVM {
@@ -34,18 +32,16 @@ public class OrderVM {
 }
 ```
 
-Usage
-=====
+# Usage
 
-Notification
-------------
+## Notification
 Assume we have 2 areas on a page, one is the main area for adding items and another is the list area for displaying items. Each area is bound to a ViewModel. Two ViewModels can access the same item list from a single data source, for simplification we use a static list as a data source. The main issue is how to notify another ViewModel to refresh the item list after we click the "Add" button (add a new item). We can achieve it by binding the "Add" button's onClick event to a global command of the list area's ViewModel and in that global command we refresh the item list and notify related properties to change to update View.
 
 The interface looks like this:
 
 ![MVVM Global Command Simple]({{site.baseurl}}/zk_mvvm_ref/images/mvvm-global-command-simple.png)
 
-#### A zul with 2 ViewModels
+### A zul with 2 ViewModels
 
 ```xml
 <hlayout>
@@ -85,7 +81,7 @@ The interface looks like this:
 ```
 -   We bind onClick event to a local command "add" and a global command "refresh".
 
-#### AddViewModel.java
+### AddViewModel.java
 
 ```java
 public class MainViewModel {
@@ -102,7 +98,7 @@ public class MainViewModel {
 }
 ```
 
-#### ListViewModel.java
+### ListViewModel.java
 
 ```java
 public class ListViewModel {
@@ -122,7 +118,7 @@ public class ListViewModel {
 -   Declare a global command and notify the change. (line 6-7)
 -   The command method reloads items and set current time as last update time. (line 8-11)
 
-#### A new item "hat" is added
+### A new item "hat" is added
 
 ![MVVM Global Command Simple Add]({{site.baseurl}}/zk_mvvm_ref/images/mvvm-global-command-simple-add.png)
 
@@ -132,8 +128,7 @@ In above example, we bind onClick event to local and global commands, the global
 
 ![MVVM Global Command Simple Fail]({{site.baseurl}}/zk_mvvm_ref/images/mvvm-global-command-simple-fail.png)
 
-One to Many Communication
--------------------------
+## One to Many Communication
 We can also communicate with multiple ViewModels at one event firing by a global command binding. If an event bound to a global command, "show", ZK willl execute all global commands with the name "show" in all ViewModels in the same desktop. Another difference from local command is that you can bind an event to a global command without the command existence. If the global command you bound doesn't exist, it has no response and doesn't throw any exception. The relationship between event and global command is like **publisher-subscriber**. Publisher publishes an event, only those ViewModels who subscribes it execute the corresponding global command.
 
 Based on the previous example, assume that we want to hide and show 2 areas simultaneously with menuitems. We can bind a menuitem's onClick event to a global command named "show', and 2 ViewModels implements the "show" command to show itself. So does "hide" command.
@@ -142,7 +137,7 @@ The UI is:
 
 ![MVVM Global Command Menu]({{site.baseurl}}/zk_mvvm_ref/images/mvvm-global-command-menu.png)
 
-#### One to many communication
+### One to many communication
 
 ```xml
 <vlayout >
@@ -157,7 +152,7 @@ The UI is:
 ```
 -   Add a menubar with 2 menuitem: show and hide that are bound to global commands.
 
-#### ViewModel implement show & hide command
+### ViewModel implement show & hide command
 
 ```java
 public class MainViewModel {
@@ -181,14 +176,12 @@ public class MainViewModel {
 
 When clicking hide menuitem, both ViewModel's global command "hide" will be executed thus 2 areas disappear.
 
-Command Execution
-=================
+# Command Execution
 Global command's execution is quite simple. It just executes a command method and then reloads those properties that specified in `@NotifyChange` annotation. But if you bind an event to a local and global command at the same time, binder always **executes local command first**. If any reason blocks the local command's execution, e.g. validation fails, it  won't execute the global command.
 
 ![MVVM Global Command Execution]({{site.baseurl}}/zk_mvvm_ref/images/mvvm-global-command-execution.png)
 
-Background Concept
-==================
+# Background Concept
 When we apply a [BindComposer](http://www.zkoss.org/javadoc/latest/zk/org/zkoss/bind/BindComposer.html) to an component, it automatically creates a binder for us. As the ViewModel is a POJO, binder is like a broker to communicate with others. By default all binders subscribe to a default desktop-scoped event queue, thus this is a common communication mechanism among binders.
 
 When we trigger a global command by an event, a binder posts an event to the queue it subscribes. All binders (including the binder that posts the event) that subscribe to the same queue in the same scope will receive this event and try to look up requested global command in their associated ViewModel. If a binder finds a matched global command, it will execute it. Otherwise, it ignores the event without throwing any exception.
@@ -199,8 +192,7 @@ In above image, when we trigger a global command "show" in View A, binder A post
 
 ZK allows you to change the name and scope of the event queue a binder subscribes to. Please refer to [Data Binding/Binder](./binder).
 
-Trigger a Command Dynamically
-=============================
+# Trigger a Command Dynamically
 Except triggering a global command in a ZUL, we can also do it by calling API. For above example, we can trigger global command in the local command "add" and the code is as follows:
 
 ```java

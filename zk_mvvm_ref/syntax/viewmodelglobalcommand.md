@@ -22,7 +22,7 @@ We can use parameter related annotations on command method's parameters; please 
 
 # Example
 
-#### Method name as command name
+## Method name as command name
 
 ```java
 @GlobalCommand
@@ -30,7 +30,7 @@ public void show() {
     // method body
 }
 ```
-#### Specify command name
+## Specify command name
 
 ```java
 @GlobalCommand("delete")

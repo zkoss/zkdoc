@@ -7,7 +7,7 @@ description: "Tabpanel: A tabpanel serves as the content container for a single 
 - **Java API:** [org.zkoss.zul.Tabpanel](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zul/Tabpanel.html)
 - **JavaScript API:** [zul.tab.Tabpanel](https://www.zkoss.org/javadoc/latest/jsdoc/classes/zul.tab.Tabpanel.html)
 
-### Employment/Purpose
+## Employment/Purpose
 
 A `tabpanel` serves as the content container for a single tab within a tabbox. It is used to organize and display a group of components under a specific tab. Each `tabpanel` is associated with a specific tab within the tabbox, with the first `tabpanel` corresponding to the first tab, the second `tabpanel` corresponding to the second tab, and so on.
 

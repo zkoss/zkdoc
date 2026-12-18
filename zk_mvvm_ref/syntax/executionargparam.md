@@ -28,7 +28,7 @@ The value can be omitted if name is the same as the annotated parameter.
 
 Assume we want to pass an argument to an included ZUL that uses a ViewModel: ` ExecutionParamVM`.
 
-#### outer ZUL
+## outer ZUL
 
 ```xml
 <window >
@@ -51,7 +51,7 @@ public class ExecutionParamVM {
 }
 ```
 
-#### executionparam-inner.zul
+## executionparam-inner.zul
 
 ```xml
 <vbox apply="org.zkoss.bind.BindComposer" viewModel="@id('vm') @init('foo.ExecutionParamVM')">

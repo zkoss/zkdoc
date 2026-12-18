@@ -1,7 +1,6 @@
 # Children Binding
 
-Create Children Dynamically with Template
-=========================================
+# Create Children Dynamically with Template
 Children binding allows us to bind child components to a collection then we can create a group of similar components dynamically upon the collection with `<template>`. Typically we also can do this by listbox or grid, but they have fixed structure and layout. With this feature we can create child components more flexible, like: a group of checkbox that options comes from a list, or dynamically generated menuitems.
 
 Steps to use this feature:
@@ -11,7 +10,7 @@ Steps to use this feature:
 
 \[1\]: It must be a ` List ` object under CE edition.
 
-#### Basic usage example
+## Basic usage example
 
 ```xml
 <window apply="org.zkoss.bind.BindComposer" viewModel="@id('vm') @init('foo.ChildrenSimpleVM')">
@@ -37,15 +36,14 @@ Steps to use this feature:
 </window>
 ```
 
-#### Basic usage screenshot
+## Basic usage screenshot
 ![MVVM Children Binding]({{site.baseurl}}/zk_mvvm_ref/images/mvvm-children-binding.png)
 
-Combine with Dynamic Template
-=============================
+# Combine with Dynamic Template
 If you combine this feature with dynamic template, you can even render different child components upon different conditions.
 
 Here is an example to create a dynamic menu bar. If a menu item has no sub-menu, we use menuitem otherwise we use menu.
-#### An example of dynamic menu bar
+## An example of dynamic menu bar
 
 ```xml
 <menubar id="mbar" children="@bind(vm.nodes) @template(empty each.children ? 'menuitem' : 'menu')">
@@ -59,12 +57,11 @@ Here is an example to create a dynamic menu bar. If a menu item has no sub-menu,
     </template>
 </menubar>
 ```
-#### Dynamic menu bar screenshot
+## Dynamic menu bar screenshot
 
 ![MVVM Dynamic Menu]({{site.baseurl}}/zk_mvvm_ref/images/mvvm-dynamic-menu.png)
 
-Default Converter for Children Binding
-======================================
+# Default Converter for Children Binding
 > Avaliable for ZK: EE
 
 {% include supported-since.html version="6.0.1" %}

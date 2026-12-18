@@ -5,14 +5,14 @@ title: "Configure ZK Pivottable JSP Tag"
 Before using pivottable in your JSP pages, you would need to download a
 few library jars, and make some configuration changes to your project.
 
-### Downloads
+## Downloads
 
 - Download [ZK Framework](http://www.zkoss.org/download/zk.dsp)
   binaries.
 - Download [ZK Pivottable](http://www.zkoss.org/download/zkpivottable.dsp) binaries.
 - Download [ZK JSP Tags Library](http://www.zkoss.org/download/zkjsp.dsp) binaries.
 
-### Configuration
+## Configuration
 
 1.  Configure your JSP web application to use ZK Framework, ZK
     Pivottable, ZK JSP Tags Library

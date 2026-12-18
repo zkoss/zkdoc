@@ -15,7 +15,7 @@ The LabelImageElement is an HTML element that combines label and image content. 
 
 The preload image feature enables images to load before rendering, applicable to all LabelImageElement and Image component instances. By default, image preloading is disabled. Enable it explicitly by setting the `org.zkoss.zul.image.preload` custom attribute to `true`.
 
-### Enable Preload on a Specific Component
+## Enable Preload on a Specific Component
 
 ```xml
 <button image="xxx.png">
@@ -23,7 +23,7 @@ The preload image feature enables images to load before rendering, applicable to
 </button>
 ```
 
-### Enable Preload at Window Level
+## Enable Preload at Window Level
 
 ```xml
 <window>
@@ -35,7 +35,7 @@ The preload image feature enables images to load before rendering, applicable to
 
 In both examples, the `custom-attributes` are recursively checked based on the [`org.zkoss.zk.ui.ext.Scope`](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/ext/Scope.html) specification.
 
-### Configure Globally via zk.xml
+## Configure Globally via zk.xml
 
 {% include supported-since.html version="6.5.2" %}
 

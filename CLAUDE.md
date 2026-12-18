@@ -97,7 +97,7 @@ All tool scripts should have header comments to explain their purpose and usage.
 
 #### Linting Tool (`tool/lint/`)
 Two-tier Liquid-aware Markdown linter. All linter code lives under `tool/lint/`:
-- `lint-docs.js` — Tier 1: fast source-level lint with custom rules ZK001–ZK009
+- `lint-docs.js` — Tier 1: fast source-level lint with custom rules ZK001–ZK010
   - ZK001 `liquid-in-table-cell`: detects `{% include X %}` inside table cells where X emits block HTML
   - ZK002 `blank-line-issues`: blank lines in tables, missing blanks around fences, 2+ consecutive blanks
   - ZK003–ZK009: missing alt text, impossible anchors, Small Talk external links without `{:target="_blank"}`, component pages without Supported Events, pages without front matter `title`, zkmax components without the EE badge, malformed javadoc URLs (full table in `tool/lint/README.md`)

@@ -274,7 +274,7 @@ then we can invoke them by command binding:
         </hlayout>
 ```
 
-### Input Validation
+## Input Validation
 
 Under MVVM approach, ZK provides a **validator** to help developers
 perform user input validation. Validator is a reusable element that
@@ -333,7 +333,7 @@ Then apply this validator with data binding expression.
 Hence, if `vm.todoValidator` fails validation, ZK won't execute
 `updateTodo` command. Then binder won't save value to `selectedTodo`.
 
-### Complete a Todo
+## Complete a Todo
 
 We want clicking a *Checkbox* in front of each todo item to complete a
 todo item. First, we implement business logic to complete a todo item.

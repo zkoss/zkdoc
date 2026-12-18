@@ -27,12 +27,13 @@ Fast, runs on raw `.md` files. Custom rules understand Liquid syntax.
 | front-matter-title | ZK007 | Page without front matter, with invalid YAML, or without `title` (`_includes/` skipped) |
 | zkmax-ee-badge | ZK008 | Page of a zkmax (EE-only) component without `{% include edition-availability.html edition="ee" %}` |
 | javadoc-link-format | ZK009 | Malformed `zkoss.org/javadoc` URL: a space, a backtick, an escaped `\_`, or a missing `.html` |
+| heading-outline | ZK010 | Setext heading (`===`/`---` underline), or a heading that skips a level (`#` then `###`); both break the right-hand TOC. Several `#` headings per page are allowed |
 
 ZK006 and ZK008 decide which pages are component pages from the committed
 `tool/component-facts/component-facts.json` (page `zk_component_ref/<name>.md` at the book root;
 `tablet_devices/` variants are not matched), so they need no ZK source checkout.
 
-ZK001 and ZK003–ZK009 are report-only. ZK002 supports `--fix` (whitespace only, never touches content).
+ZK001 and ZK003–ZK010 are report-only. ZK002 supports `--fix` (whitespace only, never touches content).
 Remediate ZK003 with `npm run fix-alt-text` (dry-run) / `npm run fix-alt-text-apply`.
 
 ZK004 prints a `likely "#..."` suggestion, but it is derived from the fragment text rather

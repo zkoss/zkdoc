@@ -30,7 +30,7 @@ The value can be omitted if name is the same as the annotated parameter.
 
 # Example
 
-#### Command binding that pass parameters*
+## Command binding that pass parameters*
 
 ```xml
 <listbox model="@load(vm.items)" selectedItem="@bind(vm.selected)" hflex="true" height="300px">
@@ -49,7 +49,7 @@ The value can be omitted if name is the same as the annotated parameter.
 </listbox>
 ```
 
-#### Command method in ViewModel with binding parameter
+## Command method in ViewModel with binding parameter
 
 ```java
 @Command
@@ -62,7 +62,7 @@ public void popupMessage(@BindingParam("myKey") String target, @BindingParam Str
 
 {% include supported-since.html version="8.0.0" %}
 
-#### Using client binding to trigger a command
+## Using client binding to trigger a command
 
 ```javascript
 zkbind.$(someone).command('dataChange', {data:{title: "myData"}});

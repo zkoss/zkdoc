@@ -40,21 +40,21 @@ It could be any name; it's used as a key for parameter related Java annotation i
 
 # Example
 
-#### Usage example in viewModel attribute
+## Usage example in viewModel attribute
 
 ```xml
 <window apply="org.zkoss.bind.BindComposer" viewModel="@id('vm') @init('foo.ChildrenMenuVM')">
 </window>
 ```
 
-#### Usage example in form attribute
+## Usage example in form attribute
 
 ```xml
 <vbox form="@id('fx') @init(vm.myForm) @load(vm.person) @save(vm.person, before='save')">
 </vbox>
 ```
 
-#### Pass arguments
+## Pass arguments
 
 ```xml
 <window width="400px" apply="org.zkoss.bind.BindComposer"

@@ -22,7 +22,7 @@ We get started by creating an
 [org.zkoss.chart.model.XYModel](https://www.zkoss.org/javadoc/latest/zkcharts/org/zkoss/chart/model/XYModel.html)
 and put the data we want to handle:
 
-#### ChartData.java
+## ChartData.java
 
 ```java
 public class ChartData {
@@ -48,7 +48,7 @@ public class ChartData {
 
 Declare a POJO VM as well as the property's getter method.
 
-#### ChartVM.java
+## ChartVM.java
 
 ```java
 public class ChartVM {
@@ -61,7 +61,7 @@ public class ChartVM {
 
 Reference the ViewModel in ZUL:
 
-#### chart.zul
+## chart.zul
 
 ```xml
 <window apply="org.zkoss.bind.BindComposer" viewModel="@id('vm') @init('ChartVM')">

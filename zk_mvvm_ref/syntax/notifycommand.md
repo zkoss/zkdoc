@@ -30,7 +30,7 @@ public class VM {
 }
 ```
 
-#### Combine with `@ToClientCommand` :
+## Combine with `@ToClientCommand` :
 
 ```java
 @NotifyCommand(value="upateData", onChange="_vm_.count")

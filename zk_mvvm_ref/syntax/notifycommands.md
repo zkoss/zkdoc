@@ -42,7 +42,7 @@ public class VM {
     }
 }
 ```
-#### Combine with `@ToClientCommand` :
+## Combine with `@ToClientCommand` :
 
 ```java
 @NotifyCommands({

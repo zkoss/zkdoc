@@ -2,14 +2,14 @@
 title: "Using Spring Variable Resolver"
 ---
 
-### Purpose
+## Purpose
 
 Access Spring managed bean within ZK framework
 
 We assume you are already familiar with the Spring Framework - If not
 please **refer to the official and extensive [Spring Framework Documentation](https://docs.spring.io/spring/docs/current/spring-framework-reference/).**
 
-### DelegatingVariableResolver
+## DelegatingVariableResolver
 
 You can access any spring managed beans by its id within ZK, for
 example, on the ZUML page by declaring `variable-resolver` for
@@ -57,7 +57,7 @@ Now using the
 you can access this bean in ZSCRIPT, EL expressions and ZK data binding
 annotations.
 
-#### Access Spring beans in ZSCRIPT
+### Access Spring beans in ZSCRIPT
 
 You can access SimpleBean by its bean id in ZSCRIPT as shown below
 
@@ -73,7 +73,7 @@ You can access SimpleBean by its bean id in ZSCRIPT as shown below
 </zk>
 ```
 
-#### Access Spring beans in EL expressions
+### Access Spring beans in EL expressions
 
 Similarly you can also access Spring managed beans in any EL expressions
 as shown below
@@ -87,7 +87,7 @@ as shown below
 </zk>
 ```
 
-#### Access Spring beans in ZK Databinding annotations
+### Access Spring beans in ZK Databinding annotations
 
 The same
 [org.zkoss.zkplus.spring.DelegatingVariableResolver](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zkplus/spring/DelegatingVariableResolver.html)
@@ -103,7 +103,7 @@ also resolves Spring beans in ZK Databinding expressions:
 </zk>
 ```
 
-### SpringUtil
+## SpringUtil
 
 You can also access Spring beans on a ZUML page without
 [org.zkoss.zkplus.spring.DelegatingVariableResolver](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zkplus/spring/DelegatingVariableResolver.html) by

@@ -9,21 +9,21 @@ In this section we introduce some of the most commonly used Java utility classes
 
 [org.zkoss.zk.ui.Executions](http://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Executions.html)
 
-### getCurrent
+## getCurrent
 
 \[<http://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Executions.html#getCurrent>()
 Executions.getCurrent()\]
 
 Retrieves the current execution (request/response).
 
-### createComponents
+## createComponents
 
 [Executions.createComponents()](http://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Executions.html)
 
 Creates components defined in another zul file and attaches them to the
 current page.
 
-### sendRedirect
+## sendRedirect
 
 [Executions.sendRedirect()](http://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Executions.html)
 
@@ -34,7 +34,7 @@ redirect to the current page.
 
 [org.zkoss.zk.ui.Sessions](http://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Sessions.html)
 
-### getCurrent
+## getCurrent
 
 \[<http://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Sessions.html#getCurrent>()
 Sessions.getCurrent()\]

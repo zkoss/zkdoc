@@ -167,13 +167,13 @@ public class FullnameViewModel {
 
 ## Notify Bean Change
 If you bind a component's attribute to a bean and want to reload it after the bean's property changed, you should apply the following syntax on the setter of that target property:
-#### @NotifyChange(".")
+### @NotifyChange(".")
 Note a dot(.) is a bit different from an asterisk(\*) because an asterisk, `@NotifyChange("*")` , just notify binder to reload those components that bound to the bean's properties, e.g. `@bind(vm.person.firstname)`, `@bind(vm.person.lastname)`, and `@bind(vm.person.fullname)`. The component attribute that bound to the bean itself, i.e. `vm.person`, will **NOT** be reloaded with the `@NotifyChange("*")`. In such case you have to use `@NotifyChange(".")` to tell binder that the bean itself has changed and the component attribute bound to the bean shall be reloaded.
 
 For what use cases you will need this? Most of the time, we bind one component attribute to only one bean property. However, there are cases that you might want to bind the component attribute to a calculation result of multiple bean properties; yet you don't want to put that calculation logic in the bean. Then you can bind the component attribute to the whole bean and have a converter to convert the data upon the bean's multiple properties.
 
 For example, assume there is a web page in a tour website. A customer has to fill the leave and return day of a trip and the duration of the trip shall be automatically calculated and show on the screen after the user fills either fields. Here we choose to use a converter to do the duration calculation instead of implementing the logic in the Trip class as a property. In such scenario, you will need to annotate `@NotifyChange(".")` on both leaveDate and returnDate property setters so when either leaveDate or returnDate property changes, the duration attribute can be updated.
-#### Bind to an object example
+### Bind to an object example
 
 ```xml
 <hlayout>
@@ -187,7 +187,7 @@ Duration including leave and return(day):
 ```
 * Because durationConverter needs to access 2 properties (leaveDate, returnDate), we have to bind label's value to the trip bean itself not an individual property of the bean.
 
-#### @NotifyChange(".") example
+### @NotifyChange(".") example
 
 ```java
 public class DurationViewModel  {
@@ -277,7 +277,7 @@ Sometimes the changed properties we want to notify depends on value at run-time,
 The Object used for the "bean" parameter can be any object used in a load binding. The "property" string refers to the specific property used in the binding. It is possible to target a bean that was used in a binding implicitly. For example, if collection is bound using forEach, the "each" variable will refer to each element of the collection, and can be notified individually.  
 Additionally, it is possible to notify an individual bean, instead of a bean property by using the "dot" syntax. (see example below)
 
-#### Dynamic Notification
+### Dynamic Notification
 
 ```java
 String data;

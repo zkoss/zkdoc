@@ -2,7 +2,7 @@
 title: "WebSphere"
 ---
 
-### IBM WebSphere
+## IBM WebSphere
 
 1.  IBM offers a websphere application server community edition. Please
     go to
@@ -30,9 +30,9 @@ title: "WebSphere"
 > [Sample of web.xml for servlet 2.4](sample_of_web_xml_for_servlet_2_4)
 > and [Sample of web.xml for Servlet 2.3](sample_of_web_xml_for_servlet_2_3).
 
-### IBM WebSphere 7
+## IBM WebSphere 7
 
-#### Import war file
+### Import war file
 
 1\. Applications -\> Application Types -\> WebSphere enterprise
 applications -\> Click install button
@@ -46,7 +46,7 @@ through Steps, in Step 4, input Context Root
 Start application
 ![Wb7 step6 start Application](images/Wb7-step6-startApplication.png)
 
-#### Find web application port
+### Find web application port
 
 1\. Servers -\> Server Types -\> WebSphere application servers -\> Click
 "server1"
@@ -56,6 +56,6 @@ Communcations -\> Click on "Ports"
 Check WC_defaulthost
 ![Wb7 check Application Port 3](images/Wb7-checkApplicationPort-3.png)
 
-#### View Web application
+### View Web application
 
 ![Wb7 zkdemo](images/Wb7-zkdemo.png)

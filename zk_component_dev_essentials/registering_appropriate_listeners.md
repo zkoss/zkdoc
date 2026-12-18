@@ -10,7 +10,7 @@ things:
 1.  Capture clicks on our "target"
 2.  Fire a custom `onClear` event when the target is clicked
 
-### Capturing Clicks on our Target
+## Capturing Clicks on our Target
 
 Firstly, let’s concentrate on capturing clicks on our target div. To do
 so we need to register appropriate listeners in the bind\_ method and
@@ -39,7 +39,7 @@ parent classes can register and remove their events successfully. Now we
 need to move on to firing our custom `"onClear"` event. Let’s
 take a look at how to do this.
 
-### Firing a Custom Event (onClear)
+## Firing a Custom Event (onClear)
 
 The key lies in the registering the callback of the event. In our case
 we registered a callback named `"_doClear"`. In this

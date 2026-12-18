@@ -1,13 +1,11 @@
 # Wire Variables
 
-Wire Variables
-==============
+# Wire Variables
 We can use`@WireVariable` to wire variables **from implicit objects or registered variable resolvers** in a ViewModel as we do in a composer (please refer to [ZK Developer's Reference/mvc/Controller/Wire Variables]({{site.baseurl}}/zk_dev_ref/mvc/wire_variables).
 Because ** [BindComposer](http://www.zkoss.org/javadoc/latest/zk/org/zkoss/bind/BindComposer.html) wires those variables for us before calling initial method **. But it will **not**
 wire components and listeners automatically like a composer. To achieve it, please refer to [Advance/Wire Components](./wire_components) and [Advance/Wire Event Listeners](./wire_event_listeners).
 
-Wire from Implicit Objects
---------------------------
+## Wire from Implicit Objects
 Wiring from implicit object is equivalent to calling [Components.getImplicit(org.zkoss.zk.ui.Page, java.lang.String)](http://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Components.html), by the name specified on `@WireVariable`. If the name is absent and the field or method parameter is of type [Execution](http://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Execution.html), [Page](http://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Page.html), [Desktop](http://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Desktop.html), [Session](http://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Session.html), or [WebApp](http://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/WebApp.html), it still will be wired to the correct implicit object. However, in other cases, an exception will be thrown.
 
 ```java
@@ -30,8 +28,7 @@ public class FooViewModel {
 }
 ```
 
-Wire from Variable Resolver
----------------------------
+## Wire from Variable Resolver
 First, you should register variable resolvers. There are two approaches to register a variable resolver: the [VariableResolver](http://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/select/annotation/VariableResolver.html) annotation or [the variable-resolver directive]({{site.baseurl}}/zuml_ref/processing_instructions/variable_resolver). Here is the example of registering variable resolvers with annotations.
 
 ```java
@@ -55,8 +52,7 @@ public class FooViewModel {
 }
 ```
 
-Wire Spring-managed Beans
--------------------------
+## Wire Spring-managed Beans
 If you'd like to wire the Spring-managed beans, you usually register the Spring variable resolver, [DelegatingVariableResolver](http://www.zkoss.org/javadoc/latest/zk/org/zkoss/zkplus/spring/DelegatingVariableResolver.html). Then, you could annotate `@WireVariable` for wiring a Spring managed bean. For example,
 
 ```java
@@ -88,12 +84,10 @@ Then, you could bind it in the ZUL document. For example,
 ```
 You might make a ViewModel as a Spring bean then other beans used by the ViewModel can be injected by Spring, but it is **not recommended**. Please refer to [ZK Developer's Reference/mvc/Controller/Wire Variables\#Warning:\_Not\_a\_good\_idea\_to\_have\_Spring\_managing\_the\_composer]({{site.baseurl}}/zk_dev_ref/mvc/wire_variables#warning-not-a-good-idea-to-have-spring-managing-the-composer) for the reason.
 
-Wire CDI-managed Beans
-======================
+# Wire CDI-managed Beans
 The approach to work with CDI is similar to the approach for Spring, except you should register another variable resolver for CDI: [DelegatingVariableResolver](http://www.zkoss.org/javadoc/latest/zk/org/zkoss/zkplus/cdi/DelegatingVariableResolver.html).
 
-Wiring Sequence
-===============
+# Wiring Sequence
 When wiring variables, the predefined sequence to look for variable resolvers is as follows:
 
 1.  The variable resolver defined in the ZUML document.

@@ -4,8 +4,7 @@
 
 {% include supported-since.html version="6.0.1" %}
 
-Make an expression reference
-============================
+# Make an expression reference
 Reference binding allows us to reference an EL expression with a customized name. We can use this reference in another EL expression nested in the component that is bound to this reference. Typically, we use reference binding to shorten expressions or to modularize the view<sub>[1]</sub>.
 
 Steps to use this feature:
@@ -14,7 +13,7 @@ Steps to use this feature:
 
 \[1\]: When using this feature, you have to avoid binding to a single variable, read [limitation](./property_binding#limitation) for more detail.
 
-#### Basic usage example
+## Basic usage example
 
 ```xml
 <window apply="org.zkoss.bind.BindComposer" viewModel="@id('vm') @init('foo.MyVM')">
@@ -30,7 +29,7 @@ Steps to use this feature:
 ```
 As shown in the example above, we add a reference `@ref` to **vm.person** with a name **p** to `vlayout`. This way, **p** inside the `vlayout` can be used by other EL expressions.
 
-#### Modularize view example
+## Modularize view example
 
 ```xml
 <window apply="org.zkoss.bind.BindComposer" viewModel="@id('vm') @init('foo.MyVM')">
@@ -39,7 +38,7 @@ As shown in the example above, we add a reference `@ref` to **vm.person** with a
 </window>
 ```
 
-#### Modularize view example - person.zul
+## Modularize view example - person.zul
 
 ```xml
 <vlayout>

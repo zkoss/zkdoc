@@ -2,11 +2,11 @@
 title: "Using Custom ZK Scopes For Spring Beans"
 ---
 
-### Purpose
+## Purpose
 
 Use ZK custom scope for Spring beans.
 
-### Example
+## Example
 
 In this example, we will present user to enter a message which can be
 set into a Spring bean in a (custom) desktop scope. In addition to
@@ -15,13 +15,13 @@ desktop scope, ZK Spring also supports `webapp` and `execution` scope
 shared by other pages, controllers, and view models attached to this
 same desktop.
 
-### Configuration
+## Configuration
 
 To enable the custom ZK scopes for your Spring Beans all you need is to
 add the <zksp:zk-config/> element (and namespace declaration) to your
 spring bean configuration file or use Java Config as shown below.
 
-#### Java Config (since 4.0.0)
+### Java Config (since 4.0.0)
 
 ```java
 import org.zkoss.spring.config.ZkScopesConfigurer;
@@ -33,7 +33,7 @@ public class YourApplicationConfiguration {
 }
 ```
 
-#### XML Config
+### XML Config
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
@@ -48,7 +48,7 @@ public class YourApplicationConfiguration {
 </beans>
 ```
 
-#### Previous version 3.2 (or earlier)
+### Previous version 3.2 (or earlier)
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
@@ -66,7 +66,7 @@ public class YourApplicationConfiguration {
 Note that you need to declare ZK Spring Core namespace at the start of
 your configuration file.
 
-### ZUML
+## ZUML
 
 Let's take a look at the main page source
 
@@ -92,7 +92,7 @@ controller.
 time you resolve it by name, even in the same page. However you can
 still reference the exact same instance using [ an implicit variable]({{site.baseurl}}/zk_dev_ref/mvc/composer#retrieve-composer-in-el-expressions).
 
-### Java
+## Java
 
 The SimpleMessageBean is set to "desktop"-scope using the `@Scope`.
 
