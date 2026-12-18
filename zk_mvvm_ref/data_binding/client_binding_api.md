@@ -108,7 +108,7 @@ public class StatusVM {
 
     @Command
     public void updateStatus(@BindingParam("value") boolean value) {
-        EventQueue<Event> eq = EventQueues.lookup("onStatusChange", EventQueues.DESKTOP, false);
+        EventQueue<Event> eq = EventQueues.lookup("onStatusChange", EventQueues.DESKTOP, true);
         eq.publish(new Event("onStatusChange", null, value));
     }
 }
