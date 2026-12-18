@@ -18,6 +18,8 @@ any EJB guide).
 
 # Use JndiVariableResolver to Resolve EJB in EL Expressions
 
+{% include RemovedSince.html version=10.1.0 %}
+
 Referencing an EJB in an EL expression is straightforward: specifying
 `org.zkoss.zkplus.jndi.JndiVariableResolver` in [the variable-resolver directive](/zuml_ref/processing_instructions/variable_resolver).
 For example,
@@ -112,6 +114,8 @@ personLocalBean.createDemoData();
 ```
 
 # Example: Retrieve EntityManagerFactory
+
+{% include RemovedSince.html version=10.1.0 %}
 
 Persistence units are not bound into JNDI by default, so we have to
 define JBoss specific properties in `persistence.xml` to bind them into

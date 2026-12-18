@@ -243,6 +243,8 @@ Suggestions:
 
 # Precedence of Listeners
 
+{% include RemovedSince.html version=10.0.0 %}
+
 The order of precedence for listeners from the highest to the lowest is
 as follows.
 
