@@ -9,11 +9,6 @@
 # actual book directory names / post permalink. External links (Keikai,
 # JavaDoc) and non-content archives are intentionally excluded.
 #
-# NOT listed because their pages are absent from the Lunr index: eval_guide and
-# zk_webdriver use extensionless permalinks (e.g. /zk_webdriver/examples), and
-# lunr-store only indexes pages whose URL contains ".html". A chip for them
-# would always return 0 results. (This is a pre-existing, site-wide search
-# limitation for extensionless permalinks, tracked separately.)
 - prefix: get_started
   title: ZK Getting Started
 - prefix: zk_essentials
@@ -28,6 +23,8 @@
   title: ZUML Reference
 - prefix: small-talk
   title: Small Talks
+- prefix: eval-guide
+  title: Evaluator's Guide
 - prefix: zk_installation_guide
   title: ZK Installation Guide
 - prefix: zk_config_ref
@@ -46,6 +43,8 @@
   title: ZK Calendar Essentials
 - prefix: zk_spring_essentials
   title: ZK Spring Essentials
+- prefix: zk_webdriver
+  title: ZK WebDriver
 - prefix: zats_essentials
   title: ZATS Essentials
 - prefix: zk_jsp_tags_essentials
