@@ -124,6 +124,74 @@ To see more examples, please refer to [ZK8: Simple but Powerful; Using Data-hand
 and [Github](https://github.com/zkoss/zk8-datahandler). You can design
 your own data-attribute handler and contribute this project.
 
+# Java API
+
+{% include supported-since.html version="8.0.0" %}
+
+Java code can set the same DOM attributes with two methods of
+[Component](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Component.html).
+They differ in the name they take and in when they update the client.
+
+| Method | Name argument | DOM attribute generated |
+|--------|---------------|-------------------------|
+| [setClientAttribute(String, String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Component.html#setClientAttribute(java.lang.String,java.lang.String)) | Full name, such as `aria-label` or `data-mask` | The name as given |
+| [setClientDataAttribute(String, String)](https://www.zkoss.org/javadoc/latest/zk/org/zkoss/zk/ui/Component.html#setClientDataAttribute(java.lang.String,java.lang.String)) | Short name, without `data-` | `data-` + name |
+
+The ZUL attributes map to these methods as follows:
+
+- `ca:name="value"` is the same as `setClientAttribute("name", "value")`.
+- `<attribute ca:name="ns:whatever">` is the same as `setClientAttribute("ns:whatever", ...)`, which is how you set names that contain a colon.
+- `ca:data-mask="..."` is the same as `setClientAttribute("data-mask", ...)`, which is the same DOM result as `setClientDataAttribute("mask", ...)`.
+
+```java
+Div div = new Div();
+div.setClientAttribute("aria-label", "Order summary");  // aria-label="Order summary"
+div.setClientDataAttribute("mask", "00:00:00");         // data-mask="00:00:00"
+```
+
+```xml
+<div xmlns:ca="client/attribute" ca:aria-label="Order summary" ca:data-mask="00:00:00"/>
+```
+
+## Do not repeat the data- prefix
+
+`setClientDataAttribute` adds `data-` for you. Passing the prefix again
+produces a double prefix, so the DOM attribute is not the one you meant:
+
+```java
+div.setClientDataAttribute("data-mask", "00:00:00");  // data-data-mask="00:00:00"
+```
+
+In ZUL, the prefix is written in full (`ca:data-mask`), because the
+client attribute namespace does not add it.
+
+## Updating the attribute after rendering
+
+Neither method sends a partial (smart) update to the client. A change
+reaches the DOM only when the component is rendered again, so the
+invalidate behavior decides when that happens:
+
+- `setClientAttribute` never invalidates the component. If the widget is
+  already on the client, call `invalidate()` yourself after the change.
+- `setClientDataAttribute` invalidates the component only when the
+  attribute already had a value. The first call on a rendered component
+  does not invalidate, so call `invalidate()` yourself in that case.
+  Setting the value to `null` invalidates only when a value existed.
+
+```java
+div.setClientDataAttribute("mask", "00:00:00");  // first call: no invalidate
+// ... later, when the value changes:
+div.setClientDataAttribute("mask", "11:11:11");  // invalidates, the component is redrawn
+```
+
+**Recommendation:** declare attributes that do not change in the ZUL page, or
+set them right after creating the component. For a value that changes at run
+time, call `setClientAttribute` followed by `invalidate()`. This works whether
+or not the attribute already had a value. `setClientDataAttribute` is enough
+only when the attribute already had a value, because that is the only case in
+which it invalidates. Either way, the update redraws the whole component, so
+change the value only when it really differs from the current one.
+
 # Version History
 
 | Version | Date      | Content                                                                           |
