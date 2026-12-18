@@ -157,7 +157,7 @@ The `extract-zul-components.js` script extracts all usable ZK components from th
 The site uses a customized version of Minimal Mistakes:
 - Local theme path: Uses local development version
 - Custom skin: "zk"
-- Logo: `/assets/images/ZK-logo.svg`
+- Logo: `/assets/images/zk-logo-zk11.png` (served by the theme)
 - Search: Google Custom Search Engine integration
 - Analytics: Google Analytics configured
 - theme files are at /Users/hawk/Documents/workspace/KEIKAI-SPACE/minimal-mistakes
@@ -171,6 +171,8 @@ The site uses a customized version of Minimal Mistakes:
 - Element dimensions that should scale with text
 - Border widths (except 1px hairlines)
 - Box shadows (blur, spread values)
+
+**Exception: the masthead (site header) uses fixed `px`.** It follows the company-wide "ZK site header standard" (66px bar, 34px logo, 36px controls), which must look the same on every ZK site at every width, while this site's root font size changes per breakpoint. Only its side padding uses `1rem`, to stay aligned with `#main`. The values live in the `$zkh-*` variables in the theme's `_variables.scss`.
 
 **Use standard Minimal Mistakes breakpoints** (defined in `_sass/minimal-mistakes/_variables.scss`):
 - `$small`: 600px
