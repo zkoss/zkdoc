@@ -72,7 +72,7 @@ Marble and IceBlue are two **parallel themes**, not an upgrade path from one to 
 
 ## Staying on IceBlue
 
-If your application needs to keep IceBlue, see [Switching Themes](/zk_dev_ref/theming_and_styling/switching_themes) for how to include and select a theme, and [org.zkoss.theme.preferred](/zk_config_ref/org_zkoss_theme_preferred) for the library property.
+If your application needs to keep IceBlue, see [IceBlue in ZK 11 and Later](/zk_dev_ref/theming_and_styling/zk_official_themes#iceblue-in-zk-11-and-later) for the theme dependency and the `zk.xml` setting.
 
 ## CSS Variables Compatibility Note
 

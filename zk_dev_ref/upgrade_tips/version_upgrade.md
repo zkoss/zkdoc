@@ -50,14 +50,7 @@ Keep all ZK modules and the selected theme compatible with the target version. T
 
 ## Keep IceBlue in ZK 11
 
-Add the `org.zkoss.theme:iceblue` dependency matching your ZK version and select it in `WEB-INF/zk.xml`.
-
-```xml
-<library-property>
-    <name>org.zkoss.theme.preferred</name>
-    <value>iceblue</value>
-</library-property>
-```
+To keep IceBlue, add the IceBlue theme dependency and select it in `WEB-INF/zk.xml`. See [IceBlue in ZK 11 and Later]({{site.baseurl}}/zk_dev_ref/theming_and_styling/zk_official_themes#iceblue-in-zk-11-and-later) for the dependency, the `zk.xml` setting, and the compact variant.
 
 [Check all security fixes in the tracker](https://tracker.zkoss.org/issues/?jql=labels_%3D_security)
 

@@ -19,7 +19,7 @@ ZK includes a default theme with the framework. Use the table to find the defaul
 
 Marble is the built-in default theme starting with ZK 11. It follows Material Design 3. The guide covers brand colors, compact density, component style variables, and utility classes. [Marble Theme guide]({{site.baseurl}}/zk_style_customization_guide/marble_theme).
 
-If you upgrade from ZK 8.5–10.x and want to keep the IceBlue appearance, add the matching theme dependency and select IceBlue in `zk.xml`. [Keep IceBlue in ZK 11]({{site.baseurl}}/zk_dev_ref/upgrade_tips/version_upgrade#keep-iceblue-in-zk-11).
+If you upgrade from ZK 8.5–10.x and want to keep the IceBlue appearance, add the matching theme dependency and select IceBlue in `zk.xml`. [IceBlue in ZK 11 and Later](#iceblue-in-zk-11-and-later).
 
 # ZK Theme Pack
 
@@ -126,6 +126,36 @@ Append the name with **\_c** gives you the theme name of the compact
 variant. For example:
 
 iceblue ---\> **iceblue_c**
+
+### IceBlue in ZK 11 and Later
+
+Marble is the default theme since ZK 11, and the IceBlue theme is no longer included by default. To keep the IceBlue appearance, do both of the following:
+
+1. Add the IceBlue theme dependency that matches your ZK version.
+2. Select `iceblue` in `WEB-INF/zk.xml` with the `org.zkoss.theme.preferred` library property.
+
+Add the dependency to your `pom.xml`:
+
+```xml
+<dependency>
+    <groupId>org.zkoss.theme</groupId>
+    <artifactId>iceblue</artifactId>
+    <version>${zk.version}</version>
+</dependency>
+```
+
+Then select the theme in `WEB-INF/zk.xml`:
+
+```xml
+<library-property>
+    <name>org.zkoss.theme.preferred</name>
+    <value>iceblue</value>
+</library-property>
+```
+
+To use the compact variant, add the `iceblue_c` artifact and set the value to `iceblue_c`.
+
+The IceBlue dependency also provides the FontAwesome and ZK85Icons icon fonts, which the `zul` artifact no longer includes in ZK 11. Marble does not need them.
 
 # Switching Themes
 
