@@ -146,6 +146,7 @@ Search ZK documentation for relevant content using semantic search.
 - `results`: Matching excerpts, most relevant first. Each item has `content`, `file_path` (the absolute path of the page in the local documentation copy, `ZK_MCP_SRC_DIR`), `title`, `category` (the `category` you passed in, or empty) and `relevance_score` (0 to 1, higher is more relevant).
 - `total_found`: Number of results returned.
 - `query_time_ms`: Time the search took, in milliseconds.
+- `update_notice` (optional): Present only when a newer `zk-doc-mcp-server` release is on PyPI. It tells the user the new version and how to upgrade (see [Update Notice](#update-notice)). The field is absent when the server is up to date, and also when PyPI cannot be reached.
 
 **Response while indexing is in progress:**
 
@@ -237,6 +238,20 @@ The example shows two of the 11 settings. Each entry in `settings` has:
 
 `summary.configured_settings` counts the settings whose current value differs from the default.
 
+The response also has a `version` block:
+
+```json
+"version": {
+  "current": "0.11.0",
+  "latest": "0.11.0",
+  "update_notice": null
+}
+```
+
+- `current`: The version of the running server.
+- `latest`: The newest version on PyPI that the server found when it started, or `null` if the check has not finished or PyPI could not be reached.
+- `update_notice`: The same message that search responses carry (see [Update Notice](#update-notice)), or `null` when the server is up to date.
+
 **Usage in Claude Code:**
 
 ```
@@ -255,6 +270,10 @@ Use the show_settings tool from zk-doc server
 - Confirm the vector database location
 - Debug configuration issues
 - Discover available configuration options
+
+### Update Notice
+
+MCP has no way to push a message to the user, so the server checks PyPI once when it starts, in the background, with a 2-second timeout. If a newer release exists, the server adds an `update_notice` field to `search_zk_docs` responses and a `version.update_notice` value to `show_settings` responses. The AI assistant reads the field and can pass the upgrade message on. The check runs only at startup, so restart the server after you upgrade to clear the notice.
 
 ## Configuration
 
