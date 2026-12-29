@@ -15,4 +15,5 @@ If you haven't installed the following applications on your computer, please dow
 |----------------|-------------------------|
 | ZK 8 and lower | JDK 1.6 and higher       |
 | ZK 9           | JDK 1.8 and higher (not all features, e.g. Module System since JDK 9, are available) |
-| ZK 10          | JDK 11                   |
+| ZK 10          | JDK 11 and higher        |
+| ZK 11          | JDK 17 and higher        |

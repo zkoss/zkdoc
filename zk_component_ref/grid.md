@@ -1452,7 +1452,7 @@ Any value other than the three above throws `WrongValueException`.
 
 **Default Value:** `null` (inherits from the [`org.zkoss.zul.grid.responsive.columns`](/zk_config_ref/org_zkoss_zul_grid_responsive_columns) library property; framework default resolved by the client is `"sm-1 md-none"`)
 
-Sets the responsive columns token string used in stacking mode. The value is a whitespace-separated list of Bootstrap-style breakpoint tokens in the form `<breakpoint>-<value>`, where breakpoint is one of `sm`, `md`, `lg`, `xl`, `xxl` and value is either a positive integer (number of cards per row in stacking layout) or `none` (switch back to table layout at and above this breakpoint). The string is stored verbatim; parsing and cascade resolution happen on the client side. Invalid tokens are silently dropped by the client resolver.
+Sets the responsive columns token string used in stacking mode. The value is a whitespace-separated list of Bootstrap-style breakpoint tokens in the form `<breakpoint>-<value>`, where breakpoint is one of `sm`, `md`, `lg`, `xl` and value is either a positive integer (number of cards per row in stacking layout) or `none` (switch back to table layout at and above this breakpoint). The string is stored verbatim; parsing and cascade resolution happen on the client side. Invalid tokens are silently dropped by the client resolver.
 
 This attribute has no effect unless `responsive="stacking"` is also set (or inherited).
 

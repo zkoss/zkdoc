@@ -6,8 +6,7 @@ Before switching to a non-default theme, please ensure your application
 doesn't require to include an extra jar file (it's bundled in ZK
 framework jars).
 
-Since 10, breeze is no longer supported, you can use `iceblue_c`, if you
-migrate from an old theme:
+If you migrate from an old theme, you can use `iceblue_c`:
 
 ```xml
 <dependency>
@@ -17,13 +16,12 @@ migrate from an old theme:
 </dependency>
 ```
 
-For example, since 8.6, the default theme is iceblue. If you want to use
-**breeze**, you need to include its jar first:
+{% include supported-since.html version="11.0.0" %} The default theme is Marble. To use **iceblue** instead, include its jar first:
 
 ```xml
 <dependency>
     <groupId>org.zkoss.theme</groupId>
-    <artifactId>breeze</artifactId>
+    <artifactId>iceblue</artifactId>
     <version>${zk.version}</version>
 </dependency>
 ```

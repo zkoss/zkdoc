@@ -2,7 +2,7 @@
 title: "ZK LESS Variables"
 ---
 
-LESS variables defined here are for ZK's default theme - Breeze. You can
+LESS variables defined here are for the Breeze theme, which was ZK's default theme in ZK 6.5 to 8.0 ([ZK Official Themes]({{site.baseurl}}/zk_dev_ref/theming_and_styling/zk_official_themes)). You can
 change these variables when customizing a theme with a new look and
 feel.
 

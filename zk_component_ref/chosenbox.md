@@ -108,7 +108,7 @@ See also:
 
 ## Contains Filtering
 
-{% include supported-since.html version="11.0.0" %}
+{% include supported-since.html version="10.3.0" %}
 {% include edition-availability.html edition="ee" %}
 
 The default text filter matches the beginning of an option. Set the inherited custom attribute `org.zkoss.zul.chosenbox.filterLogic` to `contains` to match text anywhere in an option instead:
@@ -121,7 +121,13 @@ The default text filter matches the beginning of an option. Set the inherited cu
 
 For example, typing `land` can match both `Finland` and `Iceland`. The default value is `startsWith`. This is a custom attribute, not a `filterLogic` ZUL property.
 
-For a `ListSubModel`, the model still decides which candidates to return. Use a contains-aware submodel or comparator as well; the Chosenbox setting cannot restore candidates already excluded by a prefix-only submodel. See [Combobox autocomplete by ListSubModel]({{site.baseurl}}/zk_component_ref/combobox#autocomplete-by-listsubmodel).
+{% include supported-since.html version="11.0.0" %}
+
+### Contains Search with a ListSubModel
+
+With a `ListSubModel` and `contains`, typing shows the items that contain the text anywhere. For example, `land` shows `Finland` and `Iceland`. The number of matches is limited to the submodel's row limit, which is the `nRows` given to `ListModels.toListSubModel` (15 by default). The list shown before the user types does not change.
+
+A custom `ListSubModel` does not do the matching for a `contains` search, so its own matching logic is not used. Each keystroke scans the whole model on the server, so for a very large model, `startsWith` may suit you better. See [Combobox autocomplete by ListSubModel]({{site.baseurl}}/zk_component_ref/combobox#autocomplete-by-listsubmodel).
 
 {% include   CustomItemRendering.md component=chosenbox %}
 

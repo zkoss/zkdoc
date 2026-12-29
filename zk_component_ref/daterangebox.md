@@ -70,6 +70,8 @@ public class BookingVM {
 }
 ```
 
+If the ViewModel moves the whole range, bind the whole-range property (`value`, `valueInLocalDate`, `valueInLocalDateTime`, or `valueInZonedDateTime`) instead of the two separate ones. The binder sets the begin value before the end value. The begin value is checked against the old end value, so a new begin that is later than the old end is rejected with "Begin date must not be later than end date", and the begin value is not applied. The whole-range property checks both ends together, so it accepts the new range.
+
 # Properties
 
 ## Format, Locale, and TimeZone

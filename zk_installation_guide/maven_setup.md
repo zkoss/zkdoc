@@ -162,12 +162,12 @@ users can create global settings for maven.
     <version>0.0.1-SNAPSHOT</version>
     <properties>
         <!-- please check available version in the repository and specify it -->
-        <zk.version>9.1.0</zk.version>
+        <zk.version>11.0.0</zk.version>
         <zkspring.version>3.2.0</zkspring.version>
-        <zats.version>2.0.0</zats.version>
+        <zats.version>3.0.0</zats.version>
         <zkjsp.version>2.6.0</zkjsp.version>
         <zkcalendar.version>2.1.5</zkcalendar.version>
-        <zkgmap.version>3.0.4</zkgmap.version>
+        <zkgmap.version>4.0.3</zkgmap.version>
     </properties>
     <packaging>war</packaging>
     <name>The sample Project</name>
@@ -247,25 +247,13 @@ users can create global settings for maven.
             <version>${zkgmap.version}</version>
         </dependency>
 
-        <!-- ZK additional Theme/s more themes -> https://maven.zkoss.org/repo/zk/ee/org/zkoss/theme/ -->
+        <!-- ZK IceBlue theme. The Theme Pack themes ship inside ZK EE (zkmax) and need this jar on the class path; see zk_dev_ref/theming_and_styling/zk_official_themes -> https://maven.zkoss.org/repo/zk/ee/org/zkoss/theme/ -->
         <dependency>
             <groupId>org.zkoss.theme</groupId>
-            <artifactId>breeze</artifactId>
-            <version>${zk.version}</version>
-        </dependency>
-        <dependency>
-            <groupId>org.zkoss.theme</groupId>
-            <artifactId>deepsea</artifactId>
+            <artifactId>iceblue</artifactId>
             <version>${zk.version}</version>
         </dependency>
  
-        <!-- or add the whole theme pack
-        <dependency>
-            <groupId>org.zkoss.theme</groupId>
-            <artifactId>theme-pack</artifactId>
-            <version>${zk.version}</version>
-        </dependency>
-         -->
         <!-- ZATS Mimic -->
         <dependency>
             <groupId>org.zkoss.zats</groupId>

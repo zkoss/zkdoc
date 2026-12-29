@@ -3,7 +3,7 @@
 In this guide, we will demonstrate how to create a new look and feel of
 ZK components with [Atlantic](http://github.com/zkoss/atlantic) theme as
 an example. Atlantic theme incorporates the flat design which is very
-different from the default trendy design(e.g. Breeze theme). Here we
+different from the trendy design of the Breeze theme. Here we
 will explain the theme creation procedures step by step.
 
 # Prerequisites

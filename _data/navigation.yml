@@ -1338,6 +1338,8 @@ zk_config_ref:
             url: /zk_config_ref/org_zkoss_zul_grid_responsive
           - title: org.zkoss.zul.grid.responsive.columns
             url: /zk_config_ref/org_zkoss_zul_grid_responsive_columns
+          - title: org.zkoss.zul.frozen.smooth
+            url: /zk_config_ref/org_zkoss_zul_frozen_smooth
           - title: org.zkoss.zul.listbox.checkmarkDeselectOthers
             url: /zk_config_ref/org_zkoss_zul_listbox_checkmarkdeselectothers
           - title: org.zkoss.zul.listbox.rightSelect

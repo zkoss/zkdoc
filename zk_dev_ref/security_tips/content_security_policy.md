@@ -59,9 +59,14 @@ script-src 'self' www.google-analytics.com;
 
 We don't suggest applying too strict CSP to ZK, because internally ZK
 still needs to use some 'unsafe-eval' and 'unsafe-inline' declarations
-when loading scripts and CSS files. However, you can still use CSP in ZK
+when loading scripts and CSS files in ZK 10 and earlier. However, you can still use CSP in ZK
 to enhance supported parts and make your application safer than before.
-Here's an example of a relaxed policy used in a ZK application:
+
+{% include supported-since.html version="11.0.0" %}
+
+You can avoid `'unsafe-inline'` in `script-src`. Set `csp-enabled` and `csp-strict-dynamic-enabled` to `true` in `zk.xml`, and ZK generates a nonce-based `script-src` that does not include `'unsafe-inline'`. `style-src` still needs `'unsafe-inline'`, because ZK emits inline style attributes that a nonce cannot authorize. See [Automatic CSP through ZK Configuration]({{site.baseurl}}/zk_dev_ref/security_tips/automatic_csp_through_zk_configuration).
+
+For ZK 10 and earlier, here's an example of a relaxed policy used in a ZK application:
 
 ```xml
 <?header name="Content-Security-Policy-Report-Only"

@@ -47,10 +47,7 @@ stated explicitly, it is shipped in all distributions.
 
 | Filename       | Description                                            | License | Shipped |
 |----------------|--------------------------------------------------------|---------|---------|
-| breeze.jar     | Required if you want to use the Breeze theme.          | LGPL    | All     |
 | iceblue_c.jar  | Required if you want to use the Iceblue Compact theme. | LGPL    | All     |
-| sapphire.jar   | Required if you want to use the Sapphire theme.        | LGPL    | All     |
-| silvertail.jar | Required if you want to use the Silvertail theme.      | LGPL    | All     |
 
 #### /dist/lib/zkforge
 
@@ -87,13 +84,14 @@ whether to copy depending on your requirements.
 | javassist.jar | Required by zkbind, zel, and zkmax module. | MPL / LGPL / Apache | 3.18.2.GA | All |
 | jcommon.jar<br>jfreechart.jar | Required if you want to use ZUL's chart component. | LGPL | 1.0.23<br>1.0.19 | ZK PE and EE only |
 | gson.jar | Required by zkmax components (Fragment, GoldenLayout) and default JSON converter. | Apache | 2.7 | All |
-| jasperreports.jar<br>itext.jar<br>commons-collections4.jar<br>commons-logging.jar | Required if you want to use the jasperreport component. | LGPL (jasperreports) | 6.14.0<br>2.1.7js8<br>4.4<br>1.1.1 | ZK PE and EE only |
 | bsh.jar | Required if you want scripting in Java interpreter (BeanShell). | LGPL | 2.0b6 | All |
 | Filters.jar | Required if you want to use the captcha component. | Apache | 2.0.235 | ZK PE and EE only |
-| closure-compiler.jar | Required only if you want to use the sourcemap support while in debugging [ZK-3677](https://tracker.zkoss.org//browse/ZK-3677). **No need for production.** (See [ZK-4712](https://tracker.zkoss.org/browse/ZK-4712)) | Apache | v20200426 | All |
 | slf4j-api.jar | Required by most of the ZK modules as a logging facade. | MIT | 1.7.30 | All |
 | zsoup.jar | Required by zhtml module. | MIT | 1.8.2.5 | All |
 
+- {% include supported-since.html version="11.0.0" %} `jasperreports.jar`, `openpdf.jar`, `commons-collections4.jar` and `commons-logging.jar` are not shipped in PE and EE. Add them yourself if you use the jasperreport component.
+- {% include supported-since.html version="11.0.0" %} `jackson-databind.jar` is not shipped in CE and PE; EE still ships it, together with `jackson-core.jar` and `jackson-annotations.jar`. Add it yourself if you use it on CE or PE.
+- {% include supported-since.html version="11.0.0" %} `closure-compiler.jar` is not shipped in any edition. It has been unused since ZK 10.0.0, so declare it yourself if your application uses it.
 - The interpreters for Groovy (groovy.jar), Ruby (jruby.jar), Python
   (jython.jar), JavaScript (js.jar), MVEL (mvel.jar) and OGNL (ognl.jar)
   are not shipped with the binary distribution since ZK 6. You could get

@@ -9,10 +9,10 @@ ZK components. For installation, please refer to [ZK Installation Guide](/zk_ins
 [ZK Essentials]({{site.baseurl}}/zk_essentials/). For a
 full description of component properties and methods please visit [ZK Developer's Reference]({{site.baseurl}}/zk_dev_ref/overture/overture).
 
-[ZK Themes](http://code.google.com/p/zkthemes/) is an open source
-project that has a collection of various themes, including breeze,
-silvertail and sapphire. You could derive your own theme from any of
-them and it is also a good source to know how a custom theme works.
+The [ZK Theme Template](https://github.com/zkoss/zkThemeTemplate) is a
+good starting point for a custom theme. Its master branch is based on
+IceBlue, so you can derive your own theme from it and learn how a custom
+theme works.
 
 For more details about customize theme and how to apply customize CSS,
 please refer to [ Theming and Styling]({{site.baseurl}}/zk_dev_ref/theming_and_styling/theming_and_styling).

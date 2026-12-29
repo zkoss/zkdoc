@@ -79,6 +79,16 @@ scroll starting position.
 
 The frozen columns remain in place while the other columns move with native CSS scrolling. ZK 11 moves this feature from EE to CE, making it available in every edition.
 
+Smooth scrolling is the default. To scroll by whole columns instead, set the custom attribute `org.zkoss.zul.frozen.smooth` to `false` on the component or one of its ancestors:
+
+```xml
+<grid>
+    <custom-attributes org.zkoss.zul.frozen.smooth="false"/>
+</grid>
+```
+
+On mobile devices, the columns always scroll smoothly, whatever this setting is. See [org.zkoss.zul.frozen.smooth]({{site.baseurl}}/zk_config_ref/org_zkoss_zul_frozen_smooth) for the library property.
+
 # Column scrolling
 
  The frozen columns positions are maintained, and
