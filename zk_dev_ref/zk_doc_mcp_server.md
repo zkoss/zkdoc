@@ -102,7 +102,7 @@ Add the MCP server to your Gemini configuration file (typically `~/.gemini/setti
 }
 ```
 
-The `@latest` suffix makes `uvx` check PyPI each time the server starts, so you always run the newest release. Without it, `uvx` keeps using the version it cached on the first run.
+The `@latest` suffix makes `uvx` check PyPI for the newest release every time the server starts, even if you also installed the package with `uv tool install`.
 If you already added the server without `@latest`, update its configuration; in Claude Code, run `claude mcp remove zk-doc` and then the `claude mcp add` command above. The first start after an upgrade may rebuild the search index, which takes a few minutes.
 
 ### Start using it
