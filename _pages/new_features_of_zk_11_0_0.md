@@ -161,7 +161,14 @@ ZK 11 provides a CycloneDX JSON Software Bill of Materials (SBOM) for dependency
 
 ## Before Upgrading
 
-ZK 11 requires Java 17 or later, but upgrading the JDK does not by itself require migrating from `javax.servlet` to `jakarta.servlet`. Marble becomes the default theme, so review custom styling and choose whether to adopt Marble or keep IceBlue. Custom themes also need a review of theme-source imports and renamed CSS variables. If you currently use the Theme Pack or its WCAG themes, review the updated dependencies and configuration in the ZK 11 upgrade guide. Test a representative application before rollout. Review the [ZK 11 upgrade guidance](/zk_dev_ref/upgrade_tips/version_upgrade#breaking-changes-in-zk-110) and the [CSS variable migration guide](/zk_style_customization_guide/migration_guides/css_variables_10_3_to_11).
+When upgrading to ZK 11, keep the following in mind:
+
+- **Java version:** ZK 11 requires Java 17 or later.
+- **Default theme:** Marble is now the default. Existing applications can choose to adopt Marble or continue using IceBlue.
+- **Custom styling:** Review theme-source imports and renamed CSS variables if you have customized your application's theme.
+- **Theme Pack:** Existing Theme Pack users should review the updated dependencies and configuration.
+
+Before upgrading your production environment, test a representative application and consult the [ZK 11 upgrade guide](/zk_dev_ref/upgrade_tips/version_upgrade#breaking-changes-in-zk-110) and the [CSS variable migration guide](/zk_style_customization_guide/migration_guides/css_variables_10_3_to_11).
 
 ## Summary
 
