@@ -8,7 +8,7 @@ ZK includes a default theme with the framework. Use the table to find the defaul
 
 | ZK version | Default theme | Add-on themes |
 |---|---|---|
-| ZK 11 and later | [Marble](#marble) | IceBlue, IceBlue Compact |
+| ZK 11 and later | [Marble](#marble) | IceBlue, IceBlue Compact, ZK Theme Pack and ZK Theme Pack Compact (built into ZK EE) |
 | ZK 10.x | IceBlue | IceBlue Compact, ZK Theme Pack, ZK Theme Pack Compact |
 | ZK 8.6–9.x | IceBlue | IceBlue Compact, Sapphire, Silvertail, Atlantic, ZK Theme Pack, ZK Theme Pack Compact |
 | ZK 8.5 | IceBlue | Sapphire, Silvertail, Atlantic, ZK Theme Pack |
@@ -17,17 +17,19 @@ ZK includes a default theme with the framework. Use the table to find the defaul
 
 # Marble
 
-Marble is the built-in default theme starting with ZK 11. It follows Material Design 3. The guide covers brand colors, compact density, component style variables, and utility classes. [Marble Theme guide]({{site.baseurl}}/zk_style_customization_guide/marble_theme).
+Marble is the built-in default theme starting with ZK 11. It follows Material Design 3. The guide covers brand colors, the dark color scheme, compact density, component style variables, and utility classes. [Marble Theme guide]({{site.baseurl}}/zk_style_customization_guide/marble_theme).
 
 If you upgrade from ZK 8.5–10.x and want to keep the IceBlue appearance, add the matching theme dependency and select IceBlue in `zk.xml`. [IceBlue in ZK 11 and Later](#iceblue-in-zk-11-and-later).
 
 # ZK Theme Pack
 
-ZK Theme Pack provides light, dark, and mix-and-match palettes based on IceBlue. Use a Theme Pack version that matches your ZK release. [Theme Pack live demo](https://www.zkoss.org/zkthemepackdemo/).
+ZK Theme Pack provides light, dark, and mix-and-match palettes based on IceBlue. In ZK 11 and later, it is part of ZK EE. For ZK 10.x and earlier, use a Theme Pack version that matches your ZK release. [Theme Pack live demo](https://www.zkoss.org/zkthemepackdemo/).
 
 ## How to Apply
 
-Add the [Theme Pack dependency](#theme-artifact) and select a theme by name in `zk.xml`. [Installation example](#installation).
+Add the [dependency for your ZK version](#theme-artifact) and select a theme by name in `zk.xml`. [Installation example](#installation).
+
+![The same screen in four Theme Pack themes on ZK 11: Olive, Ruby, Deep Sea, and WCAG Navy]({{site.baseurl}}/zk_dev_ref/images/zk11_theme_pack.png)
 
 ## Lite themes
 
@@ -68,7 +70,7 @@ ZK 8.6 introduced compact variants of the Theme Pack palettes. They retain the p
 
 # Installation
 
-1. Add the add-on theme as a Maven dependency or place its downloaded JAR in `WEB-INF/lib`. The ZK Theme Pack is available from [Premium Downloads](https://www.zkoss.org/download/premium#theme) and the [licensed ZK Maven repository]({{site.baseurl}}/zk_installation_guide/maven_setup#login-authentication).
+1. Add the [theme artifact](#theme-artifact) for your ZK version as a Maven dependency, or place its JAR in `WEB-INF/lib`. For ZK 10.x and earlier, the ZK Theme Pack is available from [Premium Downloads](https://www.zkoss.org/download/premium#theme) and the [licensed ZK Maven repository]({{site.baseurl}}/zk_installation_guide/maven_setup#login-authentication).
 2. Set `org.zkoss.theme.preferred` in `WEB-INF/zk.xml`. This example selects Deep Sea from the Theme Pack.
 
 ```xml
@@ -80,7 +82,19 @@ ZK 8.6 introduced compact variants of the Theme Pack palettes. They retain the p
 
 ## Theme Artifact
 
-Use this dependency for the full ZK Theme Pack. For ZK 8.6.0.1 and earlier, use the `org.zkoss.theme` group ID.
+**ZK 11 and later:** the Theme Pack themes are built into ZK EE (`zkmax`), and each one is IceBlue with its own palette. Add the IceBlue theme of the same ZK version. For the compact variants, add `iceblue_c`.
+
+```xml
+<dependency>
+    <groupId>org.zkoss.theme</groupId>
+    <artifactId>iceblue</artifactId>
+    <version>${zk.version}</version>
+</dependency>
+```
+
+If the required IceBlue JAR is missing, ZK logs a warning and uses the default theme. Remove any `org.zkoss.themepack` dependency when you upgrade.
+
+**ZK 10.x and earlier:** use this dependency for the full ZK Theme Pack. For ZK 8.6.0.1 and earlier, use the `org.zkoss.theme` group ID.
 
 ```xml
 <dependency>

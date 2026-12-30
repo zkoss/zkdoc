@@ -91,7 +91,10 @@ Each component has its own set of variables for fine-grained control. For exampl
 
 # Dark Theme
 
-For a dark color scheme, use the dark themes in ZK Theme Pack (EE). They are ready-made palettes, so you do not need to override ZK's color variables yourself. See [Dark themes]({{site.baseurl}}/zk_dev_ref/theming_and_styling/zk_official_themes#dark-themes).
+You do not need to override ZK's color variables yourself to get a dark color scheme:
+
+- **Marble (ZK 11 and later):** use its built-in dark color scheme. See [Dark Color Scheme]({{site.baseurl}}/zk_style_customization_guide/marble_theme#dark-color-scheme).
+- **IceBlue:** use a dark theme in ZK Theme Pack (EE). See [Dark themes]({{site.baseurl}}/zk_dev_ref/theming_and_styling/zk_official_themes#dark-themes).
 
 # Variable Reference
 

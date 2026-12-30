@@ -17,6 +17,7 @@ Marble is ZK's default look and feel since 11.0, styled after Material Design 3.
 |----------------|-----|
 | Recolor the whole application from one brand color | [Brand Color](#brand-color) |
 | Make the whole application, or one region, more compact | [Density](#density) |
+| Use a dark color scheme, or follow the operating system's setting | [Dark Color Scheme](#dark-color-scheme) |
 | Restyle one kind of component, for example make all buttons pill-shaped | [Component Theme Variables](#component-theme-variables) |
 | Add spacing, layout or visibility rules in ZUL without writing CSS | [Utility Classes](#utility-classes) |
 
@@ -24,7 +25,6 @@ Marble also supports Windows high-contrast mode, the reduced-motion setting and 
 
 ## Current Limitations
 
-- **Light mode only:** Marble has no dark mode.
 - **RTL not complete:** ZK supports `dir="rtl"`, but Marble's CSS does not fully support right-to-left layouts yet. For example, directional icons such as chevrons and arrows are not flipped.
 
 ---
@@ -394,6 +394,73 @@ The minimum height of a textarea (`textarea.z-textbox`) is a fixed `80px`, not a
 Compact heights are below the Material Design 3 minimum touch target of 44 to 48px. Compact mode is meant for dense desktop screens, not touch devices.
 
 On phones and tablets, the EE tablet bundle (`zkmax/css/tablet.css.dsp`) enlarges controls with the `--zk-touch-*` tokens (EE), such as `--zk-touch-target-min: 44px` and `--zk-touch-target-comfortable: 48px`. The bundle is enabled only when the browser User-Agent is iOS or Android, and setting the library property `org.zkoss.zkmax.tablet.ui.disabled` to `true` turns it off. Resizing a desktop window does not trigger it.
+
+---
+
+# Dark Color Scheme
+
+Marble has a light and a dark color scheme. Light is the default, whatever the operating system prefers.
+
+![The same order screen in Marble's light and dark color schemes, side by side]({{site.baseurl}}/zk_style_customization_guide/images/marble_dark_theme.png)
+
+The scheme is a `data-color-scheme` attribute on the document root (`<html>`). It applies to the **whole application only**; setting it on a container inside the page has no effect.
+
+| Value | Color scheme |
+|-------|--------------|
+| `light` (default) | Light |
+| `dark` | Dark |
+| `auto` | Follows the operating system's preference (`prefers-color-scheme`) |
+
+The dark scheme needs Chrome or Edge 123+, Safari 18+, or Firefox 128+. An older browser computes some theme colors incorrectly.
+
+## Ways to Set the Color Scheme
+
+### 1. zk.xml Library Property (Recommended for a Fixed Scheme)
+{: #color-scheme-library-property}
+
+ZK renders the scheme with the page, so the first paint already uses it.
+
+```xml
+<library-property>
+    <name>org.zkoss.theme.marble.colorScheme</name>
+    <value>auto</value>   <!-- light, dark or auto -->
+</library-property>
+```
+
+**Scope:** Like the brand property, it only works when the ZUL page renders the whole HTML document. If you write the `<html>` tag yourself, add the attribute to it, for example `<html data-color-scheme="dark">`.
+
+**See also:** [org.zkoss.theme.marble.colorScheme](/zk_config_ref/org_zkoss_theme_marble_colorscheme)
+
+### 2. Page Root Attributes
+{: #color-scheme-root-attributes}
+
+To set the scheme of one ZUL page:
+
+```xml
+<?root-attributes data-color-scheme="dark"?>
+```
+
+### 3. Runtime Switch with Java
+{: #color-scheme-runtime-switch}
+
+To let users pick a scheme, call `MarbleColorScheme.apply()` inside an event listener or an MVVM command:
+
+```java
+import org.zkoss.zul.theme.MarbleColorScheme;
+
+MarbleColorScheme.apply(MarbleColorScheme.Scheme.DARK);   // or LIGHT, AUTO
+```
+
+ZK stores the choice in the `zkColorScheme` cookie for 30 days, so it survives a page reload. `MarbleColorScheme.getScheme()` returns the scheme set for the current desktop. Under `AUTO`, `getResolvedScheme()` returns the scheme the browser shows, or `null` until the browser has reported it.
+
+## Precedence
+{: #color-scheme-precedence}
+
+From highest to lowest:
+
+1. The page's `<?root-attributes data-color-scheme="…"?>`
+2. The user's choice stored by `MarbleColorScheme.apply()`
+3. The `org.zkoss.theme.marble.colorScheme` library property
 
 ---
 

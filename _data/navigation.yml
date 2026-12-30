@@ -1174,6 +1174,8 @@ zk_config_ref:
             url: /zk_config_ref/org_zkoss_theme_atlantic_usegooglefont_disabled
           - title: org.zkoss.theme.marble.brand
             url: /zk_config_ref/org_zkoss_theme_marble_brand
+          - title: org.zkoss.theme.marble.colorScheme
+            url: /zk_config_ref/org_zkoss_theme_marble_colorscheme
           - title: org.zkoss.theme.marble.density
             url: /zk_config_ref/org_zkoss_theme_marble_density
           - title: org.zkoss.theme.preferred
