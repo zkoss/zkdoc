@@ -22,8 +22,8 @@ For all new downloads and upgrades, we recommend using version 10.3.0.1.
 # Highlighted Features
 
 ## CSP Support, Now Built In One Switch
-<!--REQUIRED ZK EDITION: EE -->
-{% include edition-availability.html edition="ee" %}
+<!--REQUIRED ZK EDITION: CE -->
+{% include edition-availability.html edition="ce" %}
 
 Starting from **ZK 10.3.0**, ZK introduces a **system-level Content Security Policy (CSP) configuration mechanism** to enable, customize, and enforce CSP headers in a structured way. This helps reduce exposure to XSS and aligns applications with modern browser security requirements.
 
