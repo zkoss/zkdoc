@@ -1,11 +1,11 @@
 ---
 author: hawk
-date: 2027-03-01 # PLACEHOLDER: set to the GA announcement date
+date: 2027-01-18
 # Unlisted preview: a page, not a post, so it stays out of the Small Talk list and the
 # previous/next links. When ZK 11.0.0 is released, move this file to
-# _posts/<date>-new_features_of_zk_11_0_0.md, set the date, replace the lines from
-# permalink to sidebar with "redirect_from: /small-talk/preview/new_features_of_zk_11_0_0",
-# and delete this comment.
+# _posts/2027-01-18-new_features_of_zk_11_0_0.md, replace the lines from permalink to
+# sidebar with "redirect_from: /small-talk/preview/new_features_of_zk_11_0_0", and delete
+# this comment.
 permalink: /small-talk/preview/new_features_of_zk_11_0_0
 search: false
 sitemap: false
@@ -20,17 +20,18 @@ description: "ZK 11 brings the Marble theme with a dark color scheme, modern UI 
 
 **Modern. Responsive. Secure.**
 
-ZK 11 is now available. It introduces the Marble theme, now with a dark color scheme, along with new UI components, responsive Grid and Listbox layouts, updated accessibility support for WCAG 2.2 AA, stronger CSP support, and a Software Bill of Materials (SBOM) for dependency reviews. The ZK Theme Pack, which provides ready-made palettes, is part of ZK Enterprise Edition (EE) in ZK 11.
+ZK 11 is now available. It introduces the Marble theme, now with a dark color scheme, along with new UI components, responsive Grid and Listbox layouts, updated accessibility support for WCAG 2.2 AA, stronger CSP support, and a Software Bill of Materials (SBOM) for dependency reviews. The ZK Theme Pack, which provides ready-made palettes, is now included in ZK Enterprise Edition (EE) for all EE customers.
 
 <a class="btn btn--primary" href="https://www.zkoss.org/zkdemo11/" target="_blank" rel="noopener">Explore the Demo</a>
 <a class="btn btn--inverse" href="https://www.zkoss.org/product/zk/releasenote/11.0.0" target="_blank" rel="noopener">View Release Notes</a>
 <a class="btn btn--inverse" href="https://www.zkoss.org/download/zk" target="_blank" rel="noopener">Download ZK 11</a>
 
-## Marble Theme
+## Marble Theme: A Material Design 3 Look by Default
+{: #marble-theme}
 
 {% include edition-availability.html edition="ce" %}
 
-Marble is the new default theme, based on Material Design 3. Set a primary brand color to update related component colors, choose comfortable or compact spacing, and use component-level CSS variables for targeted changes. Built-in utilities let you set margins, padding, gaps, colors, and flex or grid layouts directly in ZUL, reducing one-off CSS rules. Applications that need the previous look can keep the IceBlue theme. See [Marble customization and utility examples](/zk_style_customization_guide/marble_theme).
+Marble, the new default theme, gives ZK applications a Material Design 3 look. Set a primary brand color to update related component colors, choose comfortable or compact spacing, and use component-level CSS variables for targeted changes. Built-in utilities let you set margins, padding, gaps, colors, and flex or grid layouts directly in ZUL, reducing one-off CSS rules. Applications that need the previous look can keep the IceBlue theme. See [Marble customization and utility examples](/zk_style_customization_guide/marble_theme).
 
 ![A ZK inventory screen using Marble, alongside default blue, slate, and copper dashboard color examples.]({{site.baseurl}}/assets/images/small-talk/zk11-beta/marble_theme.png)
 
@@ -67,11 +68,12 @@ See [Dark Color Scheme](/zk_style_customization_guide/marble_theme#dark-color-sc
 
 The ZK Theme Pack also has six dark palettes. They are IceBlue-based themes with their own colors, not a Marble scheme; see [Theme Pack](#theme-pack).
 
-## Theme Pack
+## Theme Pack: Included in ZK EE for All EE Customers
+{: #theme-pack}
 
 {% include edition-availability.html edition="ee" %}
 
-The ZK Theme Pack provides ready-made palettes. You choose one by name, so you do not need to write color overrides. Each Theme Pack theme is an IceBlue theme with its own palette. Add the IceBlue dependency of the same ZK version to your project:
+The ZK Theme Pack is now built into ZK EE, so every EE customer can use its ready-made palettes without a separate Theme Pack jar. You choose a palette by name and do not need to write color overrides. Each Theme Pack theme is an IceBlue theme with its own palette. Add the IceBlue dependency of the same ZK version to your project:
 
 ```xml
 <dependency>
@@ -111,7 +113,7 @@ If the required IceBlue jar is missing, ZK logs a warning and falls back to the 
 
 [Avatar](/zk_component_ref/avatar) and [Avatargroup](/zk_component_ref/avatargroup) show team members or approvers; [Badge](/zk_component_ref/badge) highlights notifications; and [Chip](/zk_component_ref/chip) displays status or removable filters. [Breadcrumb](/zk_component_ref/breadcrumb) handles hierarchical navigation, [Confirmpopup](/zk_component_ref/confirmpopup) asks for confirmation beside an action, and [Carousel](/zk_component_ref/carousel) presents announcements or guided steps. All seven are included in Community Edition and work with standard ZUL, Java, and MVVM bindings. [Explore the new components and examples](/small-talk/2026/11/17/zk_11_sneak_peek_avatars_badges_and_more_for_modern_uis).
 
-![Avatar, Avatargroup, Badge, Chip, Breadcrumb, Confirmpopup, and Carousel examples arranged in a two-column showcase.]({{site.baseurl}}/assets/images/small-talk/zk11-beta/modern_components.png)
+![Avatar, Avatargroup, Badge, Chip, Breadcrumb, Confirmpopup, and Carousel examples arranged in a two-column showcase.]({{site.baseurl}}/assets/images/small-talk/zk11/modern_components.png)
 
 ## Responsive Grid and Listbox
 
@@ -119,7 +121,7 @@ If the required IceBlue jar is missing, ZK logs a warning and falls back to the 
 
 Grid and Listbox can change table rows into labeled cards when their container becomes narrow, whether on a phone or inside a dashboard panel. Configure breakpoints, the number of cards per row, and which fields appear in the stacked view. Existing models, renderers, selection, paging, and MVVM bindings continue to work. [See responsive layouts in action](/small-talk/2026/10/24/zk_11_sneak_peek_responsive_grids_and_listboxes_for_mobile_friendly_data_views).
 
-![The same Grid displayed as a table in a wide container and as labeled cards in a narrow container.]({{site.baseurl}}/assets/images/small-talk/zk11-beta/responsive_grid.png)
+![The same Grid displayed as a table in a wide container and as labeled cards in a narrow container.]({{site.baseurl}}/assets/images/small-talk/zk11/responsive_grid.png)
 
 *One Grid shown as a wide table and as cards in a narrow container.*
 
@@ -129,7 +131,7 @@ Grid and Listbox can change table rows into labeled cards when their container b
 
 Daterangebox selects and edits a complete date range in one control, reducing the work of coordinating two date inputs. It supports multiple calendar panels, calendar-day duration limits, optional endpoints, and time selection. Bind a `DateRange` or the corresponding Java Time range type, or bind the endpoints separately. [See date-range configuration and binding examples](/small-talk/2026/11/01/zk_11_sneak_peek_easier_date_range_selection_with_daterangebox).
 
-![Daterangebox showing the input fields and complete November and December calendars, with November 16–20 selected.]({{site.baseurl}}/assets/images/small-talk/zk11-beta/daterangebox.png)
+![Daterangebox showing the input fields and complete February and March calendars, with February 15–19 selected.]({{site.baseurl}}/assets/images/small-talk/zk11/daterangebox.png){: width="604"}
 
 *The date-range input and its complete two-month popup, with the selected period highlighted.*
 
