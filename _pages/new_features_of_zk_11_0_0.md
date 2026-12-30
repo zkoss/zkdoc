@@ -15,7 +15,7 @@ sidebar:
 version: 11.0.0
 category: small-talk
 title: "New Features of ZK 11.0.0"
-description: "ZK 11 brings the Marble theme with a dark color scheme, modern UI components, responsive Grid and Listbox layouts, WCAG 2.2 AA updates, stronger CSP support, SBOMs, and the ZK Theme Pack."
+description: "ZK 11 brings the Marble theme with a dark color scheme, modern UI components, responsive Grid and Listbox layouts, WCAG 2.2 AA updates, stronger CSP support, and SBOMs"
 ---
 
 **Modern. Responsive. Secure.**
