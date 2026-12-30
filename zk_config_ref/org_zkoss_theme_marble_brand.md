@@ -10,7 +10,7 @@ description: "org.zkoss.theme.marble.brand: Sets the default brand color of the 
 
 Default: none (Marble's default blue)
 
-Sets the default brand color of the [Marble theme]({{site.baseurl}}/zk_style_customization_guide/marble_theme#brand-color) for the whole application. Allowed values (case-insensitive, surrounding spaces are ignored):
+Sets the default brand color of the [Marble theme]({{site.baseurl}}/zk_dev_ref/theming_and_styling/marble_theme#brand-color) for the whole application. Allowed values (case-insensitive, surrounding spaces are ignored):
 
 * a preset name: `default`, `slate` or `copper`.
 * a hex color: `#rgb` or `#rrggbb`.

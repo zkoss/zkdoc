@@ -10,7 +10,7 @@ description: "org.zkoss.theme.marble.density: Sets the default density of the Ma
 
 Default: `comfortable`
 
-Sets the default density of the [Marble theme]({{site.baseurl}}/zk_style_customization_guide/marble_theme#density) for the whole application. Allowed values (case-insensitive, surrounding spaces are ignored):
+Sets the default density of the [Marble theme]({{site.baseurl}}/zk_dev_ref/theming_and_styling/marble_theme#density) for the whole application. Allowed values (case-insensitive, surrounding spaces are ignored):
 
 * `comfortable`: the default density.
 * `compact`: tighter control heights, row heights and cell padding, for data-dense applications.
@@ -37,4 +37,4 @@ From the weakest to the strongest:
 
 This property only takes effect when the ZUL page itself renders the whole HTML document. If the ZUL page is included by another page, embedded in a JSP or another template, or uses zhtml's `<html>` as its root element, the `<html>` tag is written by you. In these cases, add the `data-density="compact"` attribute to your own `<html>` tag.
 
-See [Marble Density]({{site.baseurl}}/zk_style_customization_guide/marble_theme#density) for details.
+See [Marble Density]({{site.baseurl}}/zk_dev_ref/theming_and_styling/marble_theme#density) for details.

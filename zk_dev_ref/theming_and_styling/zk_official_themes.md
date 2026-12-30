@@ -17,7 +17,7 @@ ZK includes a default theme with the framework. Use the table to find the defaul
 
 # Marble
 
-Marble is the built-in default theme starting with ZK 11. It follows Material Design 3. The guide covers brand colors, the dark color scheme, compact density, component style variables, and utility classes. [Marble Theme guide]({{site.baseurl}}/zk_style_customization_guide/marble_theme).
+Marble is the built-in default theme starting with ZK 11. It follows Material Design 3. [Marble Theme]({{site.baseurl}}/zk_dev_ref/theming_and_styling/marble_theme) covers brand colors, the dark color scheme, compact density and utility classes. Component style variables are described in the [Customizing Marble]({{site.baseurl}}/zk_style_customization_guide/marble_theme#component-theme-variables) guide.
 
 If you upgrade from ZK 8.5–10.x and want to keep the IceBlue appearance, add the matching theme dependency and select IceBlue in `zk.xml`. [IceBlue in ZK 11 and Later](#iceblue-in-zk-11-and-later).
 

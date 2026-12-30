@@ -164,7 +164,7 @@ For more details, see the [ZK Maven Setup Guide](https://docs.zkoss.org/zk_insta
 
 ## Resources
 
-- [Marble Theme documentation](https://docs.zkoss.org/zk_style_customization_guide/marble_theme)
+- [Marble Theme documentation](https://docs.zkoss.org/zk_dev_ref/theming_and_styling/marble_theme)
 
 - [ZK Style Customization Guide](https://docs.zkoss.org/zk_style_customization_guide/)
 

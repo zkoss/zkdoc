@@ -10,7 +10,7 @@ description: "org.zkoss.theme.marble.colorScheme: Sets the default color scheme 
 
 Default: `light`
 
-Sets the default color scheme of the [Marble theme]({{site.baseurl}}/zk_style_customization_guide/marble_theme#dark-color-scheme) for the whole application. Allowed values (case-insensitive, surrounding spaces are ignored):
+Sets the default color scheme of the [Marble theme]({{site.baseurl}}/zk_dev_ref/theming_and_styling/marble_theme#dark-color-scheme) for the whole application. Allowed values (case-insensitive, surrounding spaces are ignored):
 
 * `light`: the default scheme, whatever the operating system prefers.
 * `dark`: the dark scheme.
@@ -39,4 +39,4 @@ From the weakest to the strongest:
 
 This property only takes effect when the ZUL page itself renders the whole HTML document. If the ZUL page is included by another page, embedded in a JSP or another template, or uses zhtml's `<html>` as its root element, the `<html>` tag is written by you. In these cases, add the `data-color-scheme="dark"` attribute to your own `<html>` tag.
 
-See [Dark Color Scheme]({{site.baseurl}}/zk_style_customization_guide/marble_theme#dark-color-scheme) for details.
+See [Dark Color Scheme]({{site.baseurl}}/zk_dev_ref/theming_and_styling/marble_theme#dark-color-scheme) for details.

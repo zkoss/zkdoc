@@ -31,7 +31,7 @@ ZK 11 is now available. It introduces the Marble theme, now with a dark color sc
 
 {% include edition-availability.html edition="ce" %}
 
-Marble, the new default theme, gives ZK applications a Material Design 3 look. Set a primary brand color to update related component colors, choose comfortable or compact spacing, and use component-level CSS variables for targeted changes. Built-in utilities let you set margins, padding, gaps, colors, and flex or grid layouts directly in ZUL, reducing one-off CSS rules. Applications that need the previous look can keep the IceBlue theme. See [Marble customization and utility examples](/zk_style_customization_guide/marble_theme).
+Marble, the new default theme, gives ZK applications a Material Design 3 look. Set a primary brand color to update related component colors, choose comfortable or compact spacing, and use component-level CSS variables for targeted changes. Built-in utilities let you set margins, padding, gaps, colors, and flex or grid layouts directly in ZUL, reducing one-off CSS rules. Applications that need the previous look can keep the IceBlue theme. See [Marble customization and utility examples](/zk_dev_ref/theming_and_styling/marble_theme).
 
 ![A ZK inventory screen using Marble, alongside default blue, slate, and copper dashboard color examples.]({{site.baseurl}}/assets/images/small-talk/zk11-beta/marble_theme.png)
 
@@ -64,7 +64,7 @@ To fix the scheme of a single page, add `<?root-attributes data-color-scheme="da
 
 *The same screen in Marble's light and dark color schemes.*
 
-See [Dark Color Scheme](/zk_style_customization_guide/marble_theme#dark-color-scheme) for the precedence rules and the Java API.
+See [Dark Color Scheme](/zk_dev_ref/theming_and_styling/marble_theme#dark-color-scheme) for the precedence rules and the Java API.
 
 The ZK Theme Pack also has six dark palettes. They are IceBlue-based themes with their own colors, not a Marble scheme; see [Theme Pack](#theme-pack).
 

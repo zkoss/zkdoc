@@ -20,7 +20,7 @@ ZK 11 Beta is now available. It introduces the Marble theme with built-in stylin
 
 {% include edition-availability.html edition="ce" %}
 
-Marble is the new default theme, based on Material Design 3. Set a primary brand color to update related component colors, choose comfortable or compact spacing, and use component-level CSS variables for targeted changes. Built-in utilities let you set margins, padding, gaps, colors, and flex or grid layouts directly in ZUL, reducing one-off CSS rules. Existing applications can keep the IceBlue theme while evaluating Marble. See [Marble customization and utility examples](/zk_style_customization_guide/marble_theme).
+Marble is the new default theme, based on Material Design 3. Set a primary brand color to update related component colors, choose comfortable or compact spacing, and use component-level CSS variables for targeted changes. Built-in utilities let you set margins, padding, gaps, colors, and flex or grid layouts directly in ZUL, reducing one-off CSS rules. Existing applications can keep the IceBlue theme while evaluating Marble. See [Marble customization and utility examples](/zk_dev_ref/theming_and_styling/marble_theme).
 
 ![A ZK inventory screen using Marble, alongside default blue, slate, and copper dashboard color examples.](/assets/images/small-talk/zk11-beta/marble_theme.png)
 

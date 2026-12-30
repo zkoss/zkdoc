@@ -980,7 +980,7 @@ zk_style_customization_guide:
     url: /zk_style_customization_guide/introduction
   - title: Example Project
     url: https://github.com/zkoss/zkbooks/tree/master
-  - title: Marble Theme
+  - title: Customizing Marble
     url: /zk_style_customization_guide/marble_theme
   - title: ZK CSS Class Design
     url: /zk_style_customization_guide/zk_css_class_design
@@ -1860,6 +1860,8 @@ zk_dev_ref:
         url: /zk_dev_ref/theming_and_styling/css_classes_and_styles
       - title: ZK Official Themes
         url: /zk_dev_ref/theming_and_styling/zk_official_themes
+      - title: Marble Theme
+        url: /zk_dev_ref/theming_and_styling/marble_theme
       - title: Switching Themes
         url: /zk_dev_ref/theming_and_styling/switching_themes
       - title: Customizing Standard Themes
