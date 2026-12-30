@@ -37,7 +37,7 @@ Marble, the new default theme, gives ZK applications a Material Design 3 look. S
 
 *Marble applied to an inventory interface, with default blue, slate, and copper color examples.*
 
-## Dark Theme
+### Marble Dark Color Scheme
 
 {% include edition-availability.html edition="ce" %}
 
@@ -66,42 +66,14 @@ To fix the scheme of a single page, add `<?root-attributes data-color-scheme="da
 
 See [Dark Color Scheme](/zk_dev_ref/theming_and_styling/marble_theme#dark-color-scheme) for the precedence rules and the Java API.
 
-The ZK Theme Pack also has six dark palettes. They are IceBlue-based themes with their own colors, not a Marble scheme; see [Theme Pack](#theme-pack).
-
-## Theme Pack: Included in ZK EE for All EE Customers
+### IceBlue and Theme Pack Compatibility
 {: #theme-pack}
 
 {% include edition-availability.html edition="ee" %}
 
-The ZK Theme Pack is now built into ZK EE, so every EE customer can use its ready-made palettes without a separate Theme Pack jar. You choose a palette by name and do not need to write color overrides. Each Theme Pack theme is an IceBlue theme with its own palette. Add the IceBlue dependency of the same ZK version to your project:
+Existing applications can continue using IceBlue and its compatible themes in ZK 11. For EE users, the ZK Theme Pack continues to offer 23 ready-to-use themes and 3 accessibility themes, with simplified packaging in ZK 11 — a separate Theme Pack JAR is no longer required.
 
-```xml
-<dependency>
-    <groupId>org.zkoss.theme</groupId>
-    <artifactId>iceblue</artifactId>
-    <version>${zk.version}</version>
-</dependency>
-```
-
-Then select a palette in `zk.xml`:
-
-```xml
-<library-property>
-    <name>org.zkoss.theme.preferred</name>
-    <value>ruby</value>
-</library-property>
-```
-
-Theme names are lowercase without spaces, for example `deepsea` for Deep Sea. The available palettes are:
-
-- **Light:** Poppy, Marigold, Olive, Aurora, and Lavender
-- **Dark:** Ruby, Amber, Emerald, Aquamarine, Montana, and Violet
-- **Mix-and-match:** Cheese and Wine, Winter Spring, Blueberry and Raspberry, Macaron, Deep Sea, Garden Salad, Zen, Mysterious Green, Cardinal, Space Black, Office, and Material
-- **Accessibility:** WCAG Blue (`wcag`), WCAG Navy (`wcag_navy`), and WCAG Purple (`wcag_purple`). For WCAG compliance, also add the za11y module.
-
-Append `_c` to a name, for example `ruby_c`, to get the compact variant. It keeps the palette and uses smaller fonts, padding, and margins. Compact variants need the `iceblue_c` artifact instead of `iceblue`.
-
-If the required IceBlue jar is missing, ZK logs a warning and falls back to the default theme.
+These themes are based on IceBlue and are independent of Marble. See [Theme Pack](/zk_dev_ref/theming_and_styling/zk_official_themes#zk-theme-pack) for available themes and configuration details. 
 
 ![The same order screen in four Theme Pack themes: Olive, Ruby, Deep Sea, and WCAG Navy.]({{site.baseurl}}/assets/images/small-talk/zk11/theme_pack.png)
 
@@ -189,7 +161,7 @@ ZK 11 provides a CycloneDX JSON Software Bill of Materials (SBOM) for dependency
 
 ## Before Upgrading
 
-ZK 11 requires Java 17 or later, but upgrading the JDK does not by itself require migrating from `javax.servlet` to `jakarta.servlet`. Marble becomes the default theme, so review custom styling and choose whether to adopt Marble or keep IceBlue. Custom themes also need a review of theme-source imports and renamed CSS variables. If you used the Theme Pack or WCAG themes, remove the `org.zkoss.themepack` jars and add the IceBlue dependency shown above. Test a representative application before rollout. Review the [ZK 11 upgrade guidance](/zk_dev_ref/upgrade_tips/version_upgrade#breaking-changes-in-zk-110) and the [CSS variable migration guide](/zk_style_customization_guide/migration_guides/css_variables_10_3_to_11).
+ZK 11 requires Java 17 or later, but upgrading the JDK does not by itself require migrating from `javax.servlet` to `jakarta.servlet`. Marble becomes the default theme, so review custom styling and choose whether to adopt Marble or keep IceBlue. Custom themes also need a review of theme-source imports and renamed CSS variables. If you currently use the Theme Pack or its WCAG themes, review the updated dependencies and configuration in the ZK 11 upgrade guide. Test a representative application before rollout. Review the [ZK 11 upgrade guidance](/zk_dev_ref/upgrade_tips/version_upgrade#breaking-changes-in-zk-110) and the [CSS variable migration guide](/zk_style_customization_guide/migration_guides/css_variables_10_3_to_11).
 
 ## Summary
 
