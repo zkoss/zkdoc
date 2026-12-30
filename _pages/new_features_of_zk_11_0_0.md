@@ -1,7 +1,17 @@
 ---
 author: hawk
 date: 2027-03-01 # PLACEHOLDER: set to the GA announcement date
-published: false # keep unpublished until the GA release is announced
+# Unlisted preview: a page, not a post, so it stays out of the Small Talk list and the
+# previous/next links. When ZK 11.0.0 is released, move this file to
+# _posts/<date>-new_features_of_zk_11_0_0.md, set the date, replace the lines from
+# permalink to sidebar with "redirect_from: /small-talk/preview/new_features_of_zk_11_0_0",
+# and delete this comment.
+permalink: /small-talk/preview/new_features_of_zk_11_0_0
+search: false
+sitemap: false
+noindex: true
+sidebar:
+  nav: "small_talk"
 version: 11.0.0
 category: small-talk
 title: "New Features of ZK 11.0.0"
