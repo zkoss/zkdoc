@@ -23,7 +23,7 @@ If you upgrade from ZK 8.5–10.x and want to keep the IceBlue appearance, add t
 
 # ZK Theme Pack
 
-ZK Theme Pack provides light, dark, and mix-and-match palettes based on IceBlue. In ZK 11 and later, it is part of ZK EE. For ZK 10.x and earlier, use a Theme Pack version that matches your ZK release. [Theme Pack live demo](https://www.zkoss.org/zkthemepackdemo/).
+ZK Theme Pack is an Enterprise Edition feature offering 23 ready-to-use themes and 3 accessibility-ready themes, all based on IceBlue. Starting with ZK 11, a separate Theme Pack JAR is no longer required. For ZK 10.x and earlier, use a Theme Pack version that matches your ZK release. [Theme Pack live demo](https://www.zkoss.org/zkthemepackdemo/).
 
 ## How to Apply
 
